@@ -12,10 +12,10 @@
   "ladder": {
     "trophies": 137,
     "best_trophies": 4909,
-    "war_stars": 694,
+    "war_stars": 700,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 6250,
+    "donations": 6496,
     "received": 525
   },
   "ranked": {
@@ -30,24 +30,24 @@
     "best_season": null
   },
   "completion": {
-    "heroes": 90.0,
-    "troops": 87.0,
+    "heroes": 90.4,
+    "troops": 87.2,
     "spells": 76.1,
-    "pets": 73.8,
+    "pets": 74.4,
     "equipment": 67.8
   },
-  "offense_completion_pct": 87.0,
-  "total_levels_remaining": 463,
+  "offense_completion_pct": 87.3,
+  "total_levels_remaining": 459,
   "rush_risk": {
-    "score": 4.4,
+    "score": 4.2,
     "band": "not rushed",
-    "levels_behind_prev_th": 37,
+    "levels_behind_prev_th": 35,
     "worst_offenders": [
       {
         "name": "Barbarian King",
-        "level": 95,
+        "level": 96,
         "prev_th_max": 100,
-        "behind": 5,
+        "behind": 4,
         "category": "heroes"
       },
       {
@@ -84,16 +84,16 @@
     "heroes": {
       "category": "heroes",
       "items_counted": 6,
-      "current_total": 459,
+      "current_total": 461,
       "max_total": 510,
-      "levels_remaining": 51,
-      "completion_pct": 90.0,
+      "levels_remaining": 49,
+      "completion_pct": 90.4,
       "biggest_gaps": [
         {
           "name": "Barbarian King",
-          "level": 95,
+          "level": 96,
           "max": 115,
-          "remaining": 20
+          "remaining": 19
         },
         {
           "name": "Archer Queen",
@@ -103,9 +103,9 @@
         },
         {
           "name": "Grand Warden",
-          "level": 82,
+          "level": 83,
           "max": 90,
-          "remaining": 8
+          "remaining": 7
         },
         {
           "name": "Minion Prince",
@@ -124,10 +124,10 @@
     "troops": {
       "category": "troops",
       "items_counted": 41,
-      "current_total": 334,
+      "current_total": 335,
       "max_total": 384,
-      "levels_remaining": 50,
-      "completion_pct": 87.0,
+      "levels_remaining": 49,
+      "completion_pct": 87.2,
       "biggest_gaps": [
         {
           "name": "Battle Drill",
@@ -142,16 +142,16 @@
           "remaining": 4
         },
         {
-          "name": "Miner",
-          "level": 9,
-          "max": 13,
-          "remaining": 4
-        },
-        {
           "name": "Druid",
           "level": 3,
           "max": 7,
           "remaining": 4
+        },
+        {
+          "name": "Miner",
+          "level": 10,
+          "max": 13,
+          "remaining": 3
         },
         {
           "name": "Siege Barracks",
@@ -204,10 +204,10 @@
     "pets": {
       "category": "pets",
       "items_counted": 12,
-      "current_total": 118,
+      "current_total": 119,
       "max_total": 160,
-      "levels_remaining": 42,
-      "completion_pct": 73.8,
+      "levels_remaining": 41,
+      "completion_pct": 74.4,
       "biggest_gaps": [
         {
           "name": "L.A.S.S.I",
@@ -235,9 +235,9 @@
         },
         {
           "name": "Angry Jelly",
-          "level": 11,
+          "level": 12,
           "max": 15,
-          "remaining": 4
+          "remaining": 3
         }
       ]
     },
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-11-28T15:03:27.762787+00:00",
+  "captured_at": "2026-11-29T15:05:02.750613+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
@@ -290,41 +290,41 @@
     },
     "base": {
       "cost": {
-        "dark_elixir": 11641000,
-        "elixir": 366000000,
+        "dark_elixir": 11301000,
+        "elixir": 353500000,
         "shiny_ore": 571820,
         "glowy_ore": 42500,
         "starry_ore": 3870
       },
-      "build_seconds": 54172800,
-      "build_time_one_builder": "627d"
+      "build_seconds": 52876800,
+      "build_time_one_builder": "612d"
     },
     "adjusted": {
       "cost": {
-        "dark_elixir": 11641000,
-        "elixir": 366000000,
+        "dark_elixir": 11301000,
+        "elixir": 353500000,
         "shiny_ore": 571820,
         "glowy_ore": 42500,
         "starry_ore": 3870
       },
-      "build_seconds": 54172800,
-      "build_time_one_builder": "627d"
+      "build_seconds": 52876800,
+      "build_time_one_builder": "612d"
     },
     "by_category": {
       "heroes": {
         "cost": {
-          "dark_elixir": 3910000
+          "dark_elixir": 3570000
         },
-        "build_seconds": 6912000,
-        "build_time": "80d"
+        "build_seconds": 6220800,
+        "build_time": "72d"
       },
       "troops": {
         "cost": {
-          "elixir": 174000000,
+          "elixir": 161500000,
           "dark_elixir": 487500
         },
-        "build_seconds": 11304000,
-        "build_time": "130d 20h"
+        "build_seconds": 10699200,
+        "build_time": "123d 20h"
       },
       "spells": {
         "cost": {

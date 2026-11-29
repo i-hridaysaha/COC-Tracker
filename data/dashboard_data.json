@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-28T15:03:27.219017+00:00",
+  "captured_at": "2026-11-29T15:05:01.787143+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17792,22 +17792,22 @@
       "town_hall": 18,
       "trophies": 137,
       "best_trophies": 4909,
-      "war_stars": 694,
+      "war_stars": 700,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 6250,
+      "donations": 6496,
       "received": 525,
-      "offense_completion_pct": 87.0,
+      "offense_completion_pct": 87.3,
       "rush": {
-        "score": 4.4,
+        "score": 4.2,
         "band": "not rushed",
-        "levels_behind_prev_th": 37,
+        "levels_behind_prev_th": 35,
         "worst_offenders": [
           {
             "name": "Barbarian King",
-            "level": 95,
+            "level": 96,
             "prev_th_max": 100,
-            "behind": 5,
+            "behind": 4,
             "category": "heroes"
           },
           {
@@ -17841,10 +17841,10 @@
         ]
       },
       "completion": {
-        "heroes": 90.0,
-        "troops": 87.0,
+        "heroes": 90.4,
+        "troops": 87.2,
         "spells": 76.1,
-        "pets": 73.8,
+        "pets": 74.4,
         "equipment": 67.8,
         "defenses": 100.0,
         "resources": 88.3,
@@ -17857,11 +17857,11 @@
         {
           "category": "heroes",
           "name": "Barbarian King",
-          "level": 95,
+          "level": 96,
           "max": 115,
           "is_max": false,
           "cost": {
-            "dark_elixir": 340000
+            "dark_elixir": 350000
           },
           "seconds": 691200
         },
@@ -17888,7 +17888,7 @@
         {
           "category": "heroes",
           "name": "Grand Warden",
-          "level": 82,
+          "level": 83,
           "max": 90,
           "is_max": false,
           "cost": {},
@@ -18048,13 +18048,13 @@
         {
           "category": "troops",
           "name": "Miner",
-          "level": 9,
+          "level": 10,
           "max": 13,
           "is_max": false,
           "cost": {
-            "elixir": 12500000
+            "elixir": 16500000
           },
-          "seconds": 604800
+          "seconds": 849600
         },
         {
           "category": "troops",
@@ -18597,7 +18597,7 @@
         {
           "category": "pets",
           "name": "Angry Jelly",
-          "level": 11,
+          "level": 12,
           "max": 15,
           "is_max": false,
           "cost": {},
@@ -20430,7 +20430,7 @@
           "source": "api",
           "season_start": "2026-11-01 08:00:00+00:00",
           "season_end": "2026-12-01 08:00:00+00:00",
-          "ends_in": "2d 16h",
+          "ends_in": "1d 16h",
           "active": true
         },
         "scheduled": [
@@ -20438,25 +20438,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "2d 16h"
+            "starts_in": "1d 16h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "23d 16h"
+            "starts_in": "22d 16h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 16h"
+            "starts_in": "1d 16h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": true,
-            "ends_in": "1d 15h"
+            "ends_in": "15h 54m"
           }
         ],
         "raid_weekend": {
@@ -20464,7 +20464,7 @@
           "state": "ongoing",
           "start": "2026-11-27 07:00:00+00:00",
           "end": "2026-11-30 07:00:00+00:00",
-          "ends_in": "1d 15h"
+          "ends_in": "15h 54m"
         },
         "cwl": null
       },
@@ -20981,6 +20981,44 @@
           "destruction": "100",
           "is_fresh": "False",
           "duration_sec": "101"
+        },
+        {
+          "date_seen": "2026-11-29",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "War Ended",
+          "war_id": "#9GU0UC9J_vs_#2RQQP82QP_2026-11-2913:06:50",
+          "opponent_clan": "UNIDADE BR",
+          "team_size": "20",
+          "attack_order": "55",
+          "attacker_th": "18",
+          "defender_tag": "#82YQ2V00J",
+          "defender_name": "Fernando",
+          "defender_th": "17",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "False",
+          "duration_sec": "124"
+        },
+        {
+          "date_seen": "2026-11-29",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "War Ended",
+          "war_id": "#9GU0UC9J_vs_#2RQQP82QP_2026-11-2913:06:50",
+          "opponent_clan": "UNIDADE BR",
+          "team_size": "20",
+          "attack_order": "57",
+          "attacker_th": "18",
+          "defender_tag": "#8UQRU8ULG",
+          "defender_name": "jhonny2",
+          "defender_th": "16",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "False",
+          "duration_sec": "89"
         },
         {
           "date_seen": "2026-08-13",

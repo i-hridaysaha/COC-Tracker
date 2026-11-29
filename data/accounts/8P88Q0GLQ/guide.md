@@ -2,10 +2,10 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1438 days, 17:00:00 of build time (one builder), 1,097,225,000 gold, 579,900,000 elixir, 11,641,000 DE, 571,820 shiny, 42,500 glowy, 3,870 starry.
+Total remaining: 1423 days, 17:00:00 of build time (one builder), 1,097,225,000 gold, 567,400,000 elixir, 11,301,000 DE, 571,820 shiny, 42,500 glowy, 3,870 starry.
 
-1. **Barbarian King** (heroes) 95 → 115 — 3,910,000 DE, 80 days
-   _one of your longest builds at 80 days, start early to reach max sooner_
+1. **Barbarian King** (heroes) 96 → 115 — 3,570,000 DE, 72 days
+   _one of your longest builds at 72 days, start early to reach max sooner_
 2. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
    _one of your longest builds at 62 days, start early to reach max sooner_
 3. **L.A.S.S.I** (pets) 5 → 15 — 1,050,000 DE, 52 days, 12:00:00
@@ -30,22 +30,22 @@ Total remaining: 1438 days, 17:00:00 of build time (one builder), 1,097,225,000 
    _one of your longest builds at 32 days, start early to reach max sooner_
 13. **Spring Trap** (traps) 6 → 13 — 45,700,000 gold, 32 days
    _one of your longest builds at 32 days, start early to reach max sooner_
-14. **Miner** (troops) 9 → 13 — 57,000,000 elixir, 31 days, 8:00:00
-   _one of your longest builds at 31 days, 8:00:00, start early to reach max sooner_
+14. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
+   _one of your longest builds at 31 days, start early to reach max sooner_
 15. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
    _one of your longest builds at 31 days, start early to reach max sooner_
 16. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
    _one of your longest builds at 31 days, start early to reach max sooner_
 17. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
    _one of your longest builds at 31 days, start early to reach max sooner_
-18. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
-   _one of your longest builds at 31 days, start early to reach max sooner_
-19. **Bat Spell** (spells) 5 → 9 — 660,000 DE, 28 days, 12:00:00
+18. **Bat Spell** (spells) 5 → 9 — 660,000 DE, 28 days, 12:00:00
    _one of your longest builds at 28 days, 12:00:00, start early to reach max sooner_
-20. **Battle Drill** (troops) 1 → 6 — 41,500,000 elixir, 26 days
+19. **Battle Drill** (troops) 1 → 6 — 41,500,000 elixir, 26 days
    _one of your longest builds at 26 days, start early to reach max sooner_
-21. **Haste Spell** (spells) 4 → 8 — 558,500 DE, 25 days, 12:00:00
+20. **Haste Spell** (spells) 4 → 8 — 558,500 DE, 25 days, 12:00:00
    _one of your longest builds at 25 days, 12:00:00, start early to reach max sooner_
+21. **Miner** (troops) 10 → 13 — 44,500,000 elixir, 24 days, 8:00:00
+   _one of your longest builds at 24 days, 8:00:00, start early to reach max sooner_
 22. **Troop Launcher** (troops) 1 → 4 — 35,500,000 elixir, 24 days
    _one of your longest builds at 24 days, start early to reach max sooner_
 23. **Druid** (troops) 3 → 7 — 487,500 DE, 23 days

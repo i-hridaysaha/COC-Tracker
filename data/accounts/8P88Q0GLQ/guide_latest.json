@@ -3,30 +3,30 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1438 days, 17:00:00",
+  "total_build_time_one_builder": "1423 days, 17:00:00",
   "total_cost": {
-    "dark_elixir": 11641000,
-    "elixir": 579900000,
+    "dark_elixir": 11301000,
+    "elixir": 567400000,
     "gold": 1097225000,
     "shiny_ore": 571820,
     "glowy_ore": 42500,
     "starry_ore": 3870
   },
-  "total_cost_text": "1,097,225,000 gold, 579,900,000 elixir, 11,641,000 DE, 571,820 shiny, 42,500 glowy, 3,870 starry",
+  "total_cost_text": "1,097,225,000 gold, 567,400,000 elixir, 11,301,000 DE, 571,820 shiny, 42,500 glowy, 3,870 starry",
   "items": [
     {
       "rank": 1,
       "category": "heroes",
       "name": "Barbarian King",
-      "from_level": 95,
+      "from_level": 96,
       "to_level": 115,
       "cost": {
-        "dark_elixir": 3910000
+        "dark_elixir": 3570000
       },
-      "cost_text": "3,910,000 DE",
-      "build_time": "80 days",
-      "build_seconds": 6912000,
-      "reason": "one of your longest builds at 80 days, start early to reach max sooner"
+      "cost_text": "3,570,000 DE",
+      "build_time": "72 days",
+      "build_seconds": 6220800,
+      "reason": "one of your longest builds at 72 days, start early to reach max sooner"
     },
     {
       "rank": 2,
@@ -198,17 +198,17 @@
     },
     {
       "rank": 14,
-      "category": "troops",
-      "name": "Miner",
-      "from_level": 9,
+      "category": "traps",
+      "name": "Spring Trap",
+      "from_level": 7,
       "to_level": 13,
       "cost": {
-        "elixir": 57000000
+        "gold": 44000000
       },
-      "cost_text": "57,000,000 elixir",
-      "build_time": "31 days, 8:00:00",
-      "build_seconds": 2707200,
-      "reason": "one of your longest builds at 31 days, 8:00:00, start early to reach max sooner"
+      "cost_text": "44,000,000 gold",
+      "build_time": "31 days",
+      "build_seconds": 2678400,
+      "reason": "one of your longest builds at 31 days, start early to reach max sooner"
     },
     {
       "rank": 15,
@@ -254,20 +254,6 @@
     },
     {
       "rank": 18,
-      "category": "traps",
-      "name": "Spring Trap",
-      "from_level": 7,
-      "to_level": 13,
-      "cost": {
-        "gold": 44000000
-      },
-      "cost_text": "44,000,000 gold",
-      "build_time": "31 days",
-      "build_seconds": 2678400,
-      "reason": "one of your longest builds at 31 days, start early to reach max sooner"
-    },
-    {
-      "rank": 19,
       "category": "spells",
       "name": "Bat Spell",
       "from_level": 5,
@@ -281,7 +267,7 @@
       "reason": "one of your longest builds at 28 days, 12:00:00, start early to reach max sooner"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "category": "troops",
       "name": "Battle Drill",
       "from_level": 1,
@@ -295,7 +281,7 @@
       "reason": "one of your longest builds at 26 days, start early to reach max sooner"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "category": "spells",
       "name": "Haste Spell",
       "from_level": 4,
@@ -307,6 +293,20 @@
       "build_time": "25 days, 12:00:00",
       "build_seconds": 2203200,
       "reason": "one of your longest builds at 25 days, 12:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 21,
+      "category": "troops",
+      "name": "Miner",
+      "from_level": 10,
+      "to_level": 13,
+      "cost": {
+        "elixir": 44500000
+      },
+      "cost_text": "44,500,000 elixir",
+      "build_time": "24 days, 8:00:00",
+      "build_seconds": 2102400,
+      "reason": "one of your longest builds at 24 days, 8:00:00, start early to reach max sooner"
     },
     {
       "rank": 22,
