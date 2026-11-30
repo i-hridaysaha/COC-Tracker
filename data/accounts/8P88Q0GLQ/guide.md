@@ -2,7 +2,7 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1423 days, 17:00:00 of build time (one builder), 1,097,225,000 gold, 567,400,000 elixir, 11,301,000 DE, 571,820 shiny, 42,500 glowy, 3,870 starry.
+Total remaining: 1419 days, 17:00:00 of build time (one builder), 1,097,225,000 gold, 561,400,000 elixir, 11,301,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry.
 
 1. **Barbarian King** (heroes) 96 → 115 — 3,570,000 DE, 72 days
    _one of your longest builds at 72 days, start early to reach max sooner_
@@ -40,18 +40,18 @@ Total remaining: 1423 days, 17:00:00 of build time (one builder), 1,097,225,000 
    _one of your longest builds at 31 days, start early to reach max sooner_
 18. **Bat Spell** (spells) 5 → 9 — 660,000 DE, 28 days, 12:00:00
    _one of your longest builds at 28 days, 12:00:00, start early to reach max sooner_
-19. **Battle Drill** (troops) 1 → 6 — 41,500,000 elixir, 26 days
-   _one of your longest builds at 26 days, start early to reach max sooner_
-20. **Haste Spell** (spells) 4 → 8 — 558,500 DE, 25 days, 12:00:00
+19. **Haste Spell** (spells) 4 → 8 — 558,500 DE, 25 days, 12:00:00
    _one of your longest builds at 25 days, 12:00:00, start early to reach max sooner_
-21. **Miner** (troops) 10 → 13 — 44,500,000 elixir, 24 days, 8:00:00
+20. **Miner** (troops) 10 → 13 — 44,500,000 elixir, 24 days, 8:00:00
    _one of your longest builds at 24 days, 8:00:00, start early to reach max sooner_
-22. **Troop Launcher** (troops) 1 → 4 — 35,500,000 elixir, 24 days
+21. **Troop Launcher** (troops) 1 → 4 — 35,500,000 elixir, 24 days
    _one of your longest builds at 24 days, start early to reach max sooner_
-23. **Druid** (troops) 3 → 7 — 487,500 DE, 23 days
+22. **Druid** (troops) 3 → 7 — 487,500 DE, 23 days
    _one of your longest builds at 23 days, start early to reach max sooner_
-24. **Air Bomb** (traps) 2 → 13 — 38,425,000 gold, 22 days, 23:00:00
+23. **Air Bomb** (traps) 2 → 13 — 38,425,000 gold, 22 days, 23:00:00
    _one of your longest builds at 22 days, 23:00:00, start early to reach max sooner_
+24. **Battle Drill** (troops) 2 → 6 — 35,500,000 elixir, 22 days
+   _one of your longest builds at 22 days, start early to reach max sooner_
 25. **Siege Barracks** (troops) 3 → 6 — 26,000,000 elixir, 19 days
    _one of your longest builds at 19 days, start early to reach max sooner_
 26. **Bomb** (traps) 9 → 14 — 30,300,000 gold, 18 days, 12:00:00
@@ -190,11 +190,11 @@ Total remaining: 1423 days, 17:00:00 of build time (one builder), 1,097,225,000 
    _no build time, a pure resource sink, slot in when a builder is free_
 93. **Invisibility Vial** (equipment) 12 → 18 — 14,700 shiny, 1,200 glowy, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-94. **Fireball** (equipment) 23 → 27 — 13,800 shiny, 1,200 glowy, 270 starry, no build time
+94. **Rocket Spear** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-95. **Rocket Spear** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
+95. **Spiky Ball** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-96. **Spiky Ball** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
+96. **Fireball** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
 97. **Snake Bracelet** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_

@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1423 days, 17:00:00",
+  "total_build_time_one_builder": "1419 days, 17:00:00",
   "total_cost": {
     "dark_elixir": 11301000,
-    "elixir": 567400000,
+    "elixir": 561400000,
     "gold": 1097225000,
-    "shiny_ore": 571820,
-    "glowy_ore": 42500,
-    "starry_ore": 3870
+    "shiny_ore": 561620,
+    "glowy_ore": 41900,
+    "starry_ore": 3750
   },
-  "total_cost_text": "1,097,225,000 gold, 567,400,000 elixir, 11,301,000 DE, 571,820 shiny, 42,500 glowy, 3,870 starry",
+  "total_cost_text": "1,097,225,000 gold, 561,400,000 elixir, 11,301,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry",
   "items": [
     {
       "rank": 1,
@@ -268,20 +268,6 @@
     },
     {
       "rank": 19,
-      "category": "troops",
-      "name": "Battle Drill",
-      "from_level": 1,
-      "to_level": 6,
-      "cost": {
-        "elixir": 41500000
-      },
-      "cost_text": "41,500,000 elixir",
-      "build_time": "26 days",
-      "build_seconds": 2246400,
-      "reason": "one of your longest builds at 26 days, start early to reach max sooner"
-    },
-    {
-      "rank": 20,
       "category": "spells",
       "name": "Haste Spell",
       "from_level": 4,
@@ -295,7 +281,7 @@
       "reason": "one of your longest builds at 25 days, 12:00:00, start early to reach max sooner"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "category": "troops",
       "name": "Miner",
       "from_level": 10,
@@ -309,7 +295,7 @@
       "reason": "one of your longest builds at 24 days, 8:00:00, start early to reach max sooner"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "category": "troops",
       "name": "Troop Launcher",
       "from_level": 1,
@@ -323,7 +309,7 @@
       "reason": "one of your longest builds at 24 days, start early to reach max sooner"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "category": "troops",
       "name": "Druid",
       "from_level": 3,
@@ -337,7 +323,7 @@
       "reason": "one of your longest builds at 23 days, start early to reach max sooner"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "category": "traps",
       "name": "Air Bomb",
       "from_level": 2,
@@ -349,6 +335,20 @@
       "build_time": "22 days, 23:00:00",
       "build_seconds": 1983600,
       "reason": "one of your longest builds at 22 days, 23:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 24,
+      "category": "troops",
+      "name": "Battle Drill",
+      "from_level": 2,
+      "to_level": 6,
+      "cost": {
+        "elixir": 35500000
+      },
+      "cost_text": "35,500,000 elixir",
+      "build_time": "22 days",
+      "build_seconds": 1900800,
+      "reason": "one of your longest builds at 22 days, start early to reach max sooner"
     },
     {
       "rank": 25,
@@ -1342,15 +1342,15 @@
     {
       "rank": 94,
       "category": "equipment",
-      "name": "Fireball",
-      "from_level": 23,
+      "name": "Rocket Spear",
+      "from_level": 26,
       "to_level": 27,
       "cost": {
-        "shiny_ore": 13800,
-        "glowy_ore": 1200,
-        "starry_ore": 270
+        "shiny_ore": 3600,
+        "glowy_ore": 600,
+        "starry_ore": 150
       },
-      "cost_text": "13,800 shiny, 1,200 glowy, 270 starry",
+      "cost_text": "3,600 shiny, 600 glowy, 150 starry",
       "build_time": "no build time",
       "build_seconds": 0,
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
@@ -1358,7 +1358,7 @@
     {
       "rank": 95,
       "category": "equipment",
-      "name": "Rocket Spear",
+      "name": "Spiky Ball",
       "from_level": 26,
       "to_level": 27,
       "cost": {
@@ -1374,7 +1374,7 @@
     {
       "rank": 96,
       "category": "equipment",
-      "name": "Spiky Ball",
+      "name": "Fireball",
       "from_level": 26,
       "to_level": 27,
       "cost": {

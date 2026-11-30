@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 137,
+    "trophies": 0,
     "best_trophies": 4909,
     "war_stars": 700,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 6496,
-    "received": 525
+    "donations": 0,
+    "received": 0
   },
   "ranked": {
-    "trophies": 137,
+    "trophies": 0,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -30,18 +30,18 @@
     "best_season": null
   },
   "completion": {
-    "heroes": 90.4,
-    "troops": 87.2,
+    "heroes": 90.6,
+    "troops": 87.5,
     "spells": 76.1,
     "pets": 74.4,
-    "equipment": 67.8
+    "equipment": 68.1
   },
-  "offense_completion_pct": 87.3,
-  "total_levels_remaining": 459,
+  "offense_completion_pct": 87.5,
+  "total_levels_remaining": 454,
   "rush_risk": {
-    "score": 4.2,
+    "score": 4.1,
     "band": "not rushed",
-    "levels_behind_prev_th": 35,
+    "levels_behind_prev_th": 34,
     "worst_offenders": [
       {
         "name": "Barbarian King",
@@ -52,9 +52,9 @@
       },
       {
         "name": "Battle Drill",
-        "level": 1,
+        "level": 2,
         "prev_th_max": 5,
-        "behind": 4,
+        "behind": 3,
         "category": "troops"
       },
       {
@@ -84,10 +84,10 @@
     "heroes": {
       "category": "heroes",
       "items_counted": 6,
-      "current_total": 461,
+      "current_total": 462,
       "max_total": 510,
-      "levels_remaining": 49,
-      "completion_pct": 90.4,
+      "levels_remaining": 48,
+      "completion_pct": 90.6,
       "biggest_gaps": [
         {
           "name": "Barbarian King",
@@ -97,9 +97,9 @@
         },
         {
           "name": "Archer Queen",
-          "level": 107,
+          "level": 108,
           "max": 115,
-          "remaining": 8
+          "remaining": 7
         },
         {
           "name": "Grand Warden",
@@ -124,17 +124,11 @@
     "troops": {
       "category": "troops",
       "items_counted": 41,
-      "current_total": 335,
+      "current_total": 336,
       "max_total": 384,
-      "levels_remaining": 49,
-      "completion_pct": 87.2,
+      "levels_remaining": 48,
+      "completion_pct": 87.5,
       "biggest_gaps": [
-        {
-          "name": "Battle Drill",
-          "level": 1,
-          "max": 6,
-          "remaining": 5
-        },
         {
           "name": "Barbarian",
           "level": 10,
@@ -145,6 +139,12 @@
           "name": "Druid",
           "level": 3,
           "max": 7,
+          "remaining": 4
+        },
+        {
+          "name": "Battle Drill",
+          "level": 2,
+          "max": 6,
           "remaining": 4
         },
         {
@@ -244,10 +244,10 @@
     "equipment": {
       "category": "equipment",
       "items_counted": 41,
-      "current_total": 604,
+      "current_total": 607,
       "max_total": 891,
-      "levels_remaining": 287,
-      "completion_pct": 67.8,
+      "levels_remaining": 284,
+      "completion_pct": 68.1,
       "biggest_gaps": [
         {
           "name": "Dark Crown",
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-11-29T15:05:02.750613+00:00",
+  "captured_at": "2026-11-30T18:24:47.119919+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
@@ -291,24 +291,24 @@
     "base": {
       "cost": {
         "dark_elixir": 11301000,
-        "elixir": 353500000,
-        "shiny_ore": 571820,
-        "glowy_ore": 42500,
-        "starry_ore": 3870
+        "elixir": 347500000,
+        "shiny_ore": 561620,
+        "glowy_ore": 41900,
+        "starry_ore": 3750
       },
-      "build_seconds": 52876800,
-      "build_time_one_builder": "612d"
+      "build_seconds": 52531200,
+      "build_time_one_builder": "608d"
     },
     "adjusted": {
       "cost": {
         "dark_elixir": 11301000,
-        "elixir": 353500000,
-        "shiny_ore": 571820,
-        "glowy_ore": 42500,
-        "starry_ore": 3870
+        "elixir": 347500000,
+        "shiny_ore": 561620,
+        "glowy_ore": 41900,
+        "starry_ore": 3750
       },
-      "build_seconds": 52876800,
-      "build_time_one_builder": "612d"
+      "build_seconds": 52531200,
+      "build_time_one_builder": "608d"
     },
     "by_category": {
       "heroes": {
@@ -320,11 +320,11 @@
       },
       "troops": {
         "cost": {
-          "elixir": 161500000,
+          "elixir": 155500000,
           "dark_elixir": 487500
         },
-        "build_seconds": 10699200,
-        "build_time": "123d 20h"
+        "build_seconds": 10353600,
+        "build_time": "119d 20h"
       },
       "spells": {
         "cost": {
@@ -343,9 +343,9 @@
       },
       "equipment": {
         "cost": {
-          "shiny_ore": 571820,
-          "glowy_ore": 42500,
-          "starry_ore": 3870
+          "shiny_ore": 561620,
+          "glowy_ore": 41900,
+          "starry_ore": 3750
         },
         "build_seconds": 0,
         "build_time": "0m"
