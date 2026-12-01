@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1419 days, 17:00:00",
+  "total_build_time_one_builder": "1383 days, 20:00:00",
   "total_cost": {
     "dark_elixir": 11301000,
-    "elixir": 561400000,
-    "gold": 1097225000,
+    "elixir": 526900000,
+    "gold": 1071300000,
     "shiny_ore": 561620,
     "glowy_ore": 41900,
     "starry_ore": 3750
   },
-  "total_cost_text": "1,097,225,000 gold, 561,400,000 elixir, 11,301,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry",
+  "total_cost_text": "1,071,300,000 gold, 526,900,000 elixir, 11,301,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry",
   "items": [
     {
       "rank": 1,
@@ -283,20 +283,6 @@
     {
       "rank": 20,
       "category": "troops",
-      "name": "Miner",
-      "from_level": 10,
-      "to_level": 13,
-      "cost": {
-        "elixir": 44500000
-      },
-      "cost_text": "44,500,000 elixir",
-      "build_time": "24 days, 8:00:00",
-      "build_seconds": 2102400,
-      "reason": "one of your longest builds at 24 days, 8:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 21,
-      "category": "troops",
       "name": "Troop Launcher",
       "from_level": 1,
       "to_level": 4,
@@ -309,7 +295,7 @@
       "reason": "one of your longest builds at 24 days, start early to reach max sooner"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "category": "troops",
       "name": "Druid",
       "from_level": 3,
@@ -323,21 +309,21 @@
       "reason": "one of your longest builds at 23 days, start early to reach max sooner"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "category": "traps",
       "name": "Air Bomb",
-      "from_level": 2,
+      "from_level": 5,
       "to_level": 13,
       "cost": {
-        "gold": 38425000
+        "gold": 37500000
       },
-      "cost_text": "38,425,000 gold",
-      "build_time": "22 days, 23:00:00",
-      "build_seconds": 1983600,
-      "reason": "one of your longest builds at 22 days, 23:00:00, start early to reach max sooner"
+      "cost_text": "37,500,000 gold",
+      "build_time": "22 days, 10:00:00",
+      "build_seconds": 1936800,
+      "reason": "one of your longest builds at 22 days, 10:00:00, start early to reach max sooner"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "category": "troops",
       "name": "Battle Drill",
       "from_level": 2,
@@ -351,7 +337,7 @@
       "reason": "one of your longest builds at 22 days, start early to reach max sooner"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "category": "troops",
       "name": "Siege Barracks",
       "from_level": 3,
@@ -363,6 +349,20 @@
       "build_time": "19 days",
       "build_seconds": 1641600,
       "reason": "one of your longest builds at 19 days, start early to reach max sooner"
+    },
+    {
+      "rank": 25,
+      "category": "traps",
+      "name": "Bomb",
+      "from_level": 9,
+      "to_level": 14,
+      "cost": {
+        "gold": 30300000
+      },
+      "cost_text": "30,300,000 gold",
+      "build_time": "18 days, 12:00:00",
+      "build_seconds": 1598400,
+      "reason": "one of your longest builds at 18 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 26,
@@ -436,20 +436,6 @@
     },
     {
       "rank": 31,
-      "category": "traps",
-      "name": "Bomb",
-      "from_level": 9,
-      "to_level": 14,
-      "cost": {
-        "gold": 30300000
-      },
-      "cost_text": "30,300,000 gold",
-      "build_time": "18 days, 12:00:00",
-      "build_seconds": 1598400,
-      "reason": "one of your longest builds at 18 days, 12:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 32,
       "category": "pets",
       "name": "Diggy",
       "from_level": 7,
@@ -461,6 +447,20 @@
       "build_time": "18 days",
       "build_seconds": 1555200,
       "reason": "one of your longest builds at 18 days, start early to reach max sooner"
+    },
+    {
+      "rank": 32,
+      "category": "traps",
+      "name": "Air Bomb",
+      "from_level": 10,
+      "to_level": 13,
+      "cost": {
+        "gold": 29500000
+      },
+      "cost_text": "29,500,000 gold",
+      "build_time": "17 days, 12:00:00",
+      "build_seconds": 1512000,
+      "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 33,
@@ -535,13 +535,13 @@
     {
       "rank": 38,
       "category": "traps",
-      "name": "Air Bomb",
+      "name": "Bomb",
       "from_level": 10,
-      "to_level": 13,
+      "to_level": 14,
       "cost": {
-        "gold": 29500000
+        "gold": 29000000
       },
-      "cost_text": "29,500,000 gold",
+      "cost_text": "29,000,000 gold",
       "build_time": "17 days, 12:00:00",
       "build_seconds": 1512000,
       "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
@@ -549,47 +549,19 @@
     {
       "rank": 39,
       "category": "traps",
-      "name": "Air Bomb",
+      "name": "Bomb",
       "from_level": 10,
-      "to_level": 13,
+      "to_level": 14,
       "cost": {
-        "gold": 29500000
+        "gold": 29000000
       },
-      "cost_text": "29,500,000 gold",
+      "cost_text": "29,000,000 gold",
       "build_time": "17 days, 12:00:00",
       "build_seconds": 1512000,
       "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 40,
-      "category": "traps",
-      "name": "Bomb",
-      "from_level": 10,
-      "to_level": 14,
-      "cost": {
-        "gold": 29000000
-      },
-      "cost_text": "29,000,000 gold",
-      "build_time": "17 days, 12:00:00",
-      "build_seconds": 1512000,
-      "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 41,
-      "category": "traps",
-      "name": "Bomb",
-      "from_level": 10,
-      "to_level": 14,
-      "cost": {
-        "gold": 29000000
-      },
-      "cost_text": "29,000,000 gold",
-      "build_time": "17 days, 12:00:00",
-      "build_seconds": 1512000,
-      "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 42,
       "category": "pets",
       "name": "Frosty",
       "from_level": 13,
@@ -603,7 +575,7 @@
       "reason": "one of your longest builds at 16 days, start early to reach max sooner"
     },
     {
-      "rank": 43,
+      "rank": 41,
       "category": "pets",
       "name": "Poison Lizard",
       "from_level": 13,
@@ -617,7 +589,7 @@
       "reason": "one of your longest builds at 16 days, start early to reach max sooner"
     },
     {
-      "rank": 44,
+      "rank": 42,
       "category": "resources",
       "name": "Dark Elixir Drill",
       "from_level": 6,
@@ -629,6 +601,34 @@
       "build_time": "15 days, 6:00:00",
       "build_seconds": 1317600,
       "reason": "one of your longest builds at 15 days, 6:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 43,
+      "category": "troops",
+      "name": "Miner",
+      "from_level": 11,
+      "to_level": 13,
+      "cost": {
+        "elixir": 28000000
+      },
+      "cost_text": "28,000,000 elixir",
+      "build_time": "14 days, 12:00:00",
+      "build_seconds": 1252800,
+      "reason": "one of your longest builds at 14 days, 12:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 44,
+      "category": "traps",
+      "name": "Air Bomb",
+      "from_level": 11,
+      "to_level": 13,
+      "cost": {
+        "gold": 24500000
+      },
+      "cost_text": "24,500,000 gold",
+      "build_time": "14 days, 12:00:00",
+      "build_seconds": 1252800,
+      "reason": "one of your longest builds at 14 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 45,
@@ -702,20 +702,6 @@
     },
     {
       "rank": 50,
-      "category": "resources",
-      "name": "Gold Storage",
-      "from_level": 18,
-      "to_level": 19,
-      "cost": {
-        "elixir": 18000000
-      },
-      "cost_text": "18,000,000 elixir",
-      "build_time": "12 days, 12:00:00",
-      "build_seconds": 1080000,
-      "reason": "one of your longest builds at 12 days, 12:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 51,
       "category": "troops",
       "name": "Barbarian",
       "from_level": 10,
@@ -727,6 +713,20 @@
       "build_time": "7 days, 12:00:00",
       "build_seconds": 648000,
       "reason": "one of your longest builds at 7 days, 12:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 51,
+      "category": "traps",
+      "name": "Skeleton Trap",
+      "from_level": 4,
+      "to_level": 5,
+      "cost": {
+        "gold": 18000000
+      },
+      "cost_text": "18,000,000 gold",
+      "build_time": "7 days",
+      "build_seconds": 604800,
+      "reason": "one of your longest builds at 7 days, start early to reach max sooner"
     },
     {
       "rank": 52,
@@ -772,20 +772,6 @@
     },
     {
       "rank": 55,
-      "category": "traps",
-      "name": "Skeleton Trap",
-      "from_level": 4,
-      "to_level": 5,
-      "cost": {
-        "gold": 18000000
-      },
-      "cost_text": "18,000,000 gold",
-      "build_time": "7 days",
-      "build_seconds": 604800,
-      "reason": "one of your longest builds at 7 days, start early to reach max sooner"
-    },
-    {
-      "rank": 56,
       "category": "spells",
       "name": "Clone Spell",
       "from_level": 7,
@@ -797,6 +783,20 @@
       "build_time": "7 days",
       "build_seconds": 604800,
       "reason": "one of your longest builds at 7 days, start early to reach max sooner"
+    },
+    {
+      "rank": 56,
+      "category": "resources",
+      "name": "Elixir Collector",
+      "from_level": 14,
+      "to_level": 17,
+      "cost": {
+        "gold": 11200000
+      },
+      "cost_text": "11,200,000 gold",
+      "build_time": "6 days, 18:00:00",
+      "build_seconds": 583200,
+      "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
     },
     {
       "rank": 57,
@@ -857,13 +857,13 @@
     {
       "rank": 61,
       "category": "resources",
-      "name": "Elixir Collector",
+      "name": "Gold Mine",
       "from_level": 14,
       "to_level": 17,
       "cost": {
-        "gold": 11200000
+        "elixir": 11200000
       },
-      "cost_text": "11,200,000 gold",
+      "cost_text": "11,200,000 elixir",
       "build_time": "6 days, 18:00:00",
       "build_seconds": 583200,
       "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
@@ -899,16 +899,16 @@
     {
       "rank": 64,
       "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 14,
+      "name": "Elixir Collector",
+      "from_level": 15,
       "to_level": 17,
       "cost": {
-        "elixir": 11200000
+        "gold": 10000000
       },
-      "cost_text": "11,200,000 elixir",
-      "build_time": "6 days, 18:00:00",
-      "build_seconds": 583200,
-      "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
+      "cost_text": "10,000,000 gold",
+      "build_time": "6 days",
+      "build_seconds": 518400,
+      "reason": "one of your longest builds at 6 days, start early to reach max sooner"
     },
     {
       "rank": 65,
@@ -927,13 +927,13 @@
     {
       "rank": 66,
       "category": "resources",
-      "name": "Elixir Collector",
+      "name": "Gold Mine",
       "from_level": 15,
       "to_level": 17,
       "cost": {
-        "gold": 10000000
+        "elixir": 10000000
       },
-      "cost_text": "10,000,000 gold",
+      "cost_text": "10,000,000 elixir",
       "build_time": "6 days",
       "build_seconds": 518400,
       "reason": "one of your longest builds at 6 days, start early to reach max sooner"
@@ -954,17 +954,17 @@
     },
     {
       "rank": 68,
-      "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 15,
-      "to_level": 17,
+      "category": "traps",
+      "name": "Giant Bomb",
+      "from_level": 10,
+      "to_level": 12,
       "cost": {
-        "elixir": 10000000
+        "gold": 10000000
       },
-      "cost_text": "10,000,000 elixir",
-      "build_time": "6 days",
-      "build_seconds": 518400,
-      "reason": "one of your longest builds at 6 days, start early to reach max sooner"
+      "cost_text": "10,000,000 gold",
+      "build_time": "5 days",
+      "build_seconds": 432000,
+      "reason": "one of your longest builds at 5 days, start early to reach max sooner"
     },
     {
       "rank": 69,
@@ -1010,76 +1010,34 @@
     },
     {
       "rank": 72,
-      "category": "traps",
-      "name": "Giant Bomb",
-      "from_level": 10,
-      "to_level": 12,
+      "category": "resources",
+      "name": "Gold Mine",
+      "from_level": 16,
+      "to_level": 17,
       "cost": {
-        "gold": 10000000
+        "elixir": 8000000
       },
-      "cost_text": "10,000,000 gold",
-      "build_time": "5 days",
-      "build_seconds": 432000,
-      "reason": "one of your longest builds at 5 days, start early to reach max sooner"
+      "cost_text": "8,000,000 elixir",
+      "build_time": "4 days",
+      "build_seconds": 345600,
+      "reason": "one of your longest builds at 4 days, start early to reach max sooner"
     },
     {
       "rank": 73,
-      "category": "traps",
-      "name": "Giant Bomb",
-      "from_level": 10,
-      "to_level": 12,
+      "category": "resources",
+      "name": "Gold Mine",
+      "from_level": 16,
+      "to_level": 17,
       "cost": {
-        "gold": 10000000
+        "elixir": 8000000
       },
-      "cost_text": "10,000,000 gold",
-      "build_time": "5 days",
-      "build_seconds": 432000,
-      "reason": "one of your longest builds at 5 days, start early to reach max sooner"
+      "cost_text": "8,000,000 elixir",
+      "build_time": "4 days",
+      "build_seconds": 345600,
+      "reason": "one of your longest builds at 4 days, start early to reach max sooner"
     },
     {
       "rank": 74,
-      "category": "traps",
-      "name": "Giant Bomb",
-      "from_level": 10,
-      "to_level": 12,
-      "cost": {
-        "gold": 10000000
-      },
-      "cost_text": "10,000,000 gold",
-      "build_time": "5 days",
-      "build_seconds": 432000,
-      "reason": "one of your longest builds at 5 days, start early to reach max sooner"
-    },
-    {
-      "rank": 75,
-      "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 16,
-      "to_level": 17,
-      "cost": {
-        "elixir": 8000000
-      },
-      "cost_text": "8,000,000 elixir",
-      "build_time": "4 days",
-      "build_seconds": 345600,
-      "reason": "one of your longest builds at 4 days, start early to reach max sooner"
-    },
-    {
-      "rank": 76,
-      "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 16,
-      "to_level": 17,
-      "cost": {
-        "elixir": 8000000
-      },
-      "cost_text": "8,000,000 elixir",
-      "build_time": "4 days",
-      "build_seconds": 345600,
-      "reason": "one of your longest builds at 4 days, start early to reach max sooner"
-    },
-    {
-      "rank": 77,
       "category": "equipment",
       "name": "Dark Crown",
       "from_level": 1,
@@ -1095,7 +1053,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 78,
+      "rank": 75,
       "category": "equipment",
       "name": "Frost Flake",
       "from_level": 1,
@@ -1111,7 +1069,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 79,
+      "rank": 76,
       "category": "equipment",
       "name": "Stick Horse",
       "from_level": 1,
@@ -1127,7 +1085,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 80,
+      "rank": 77,
       "category": "equipment",
       "name": "Giant Gauntlet",
       "from_level": 15,
@@ -1143,7 +1101,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 81,
+      "rank": 78,
       "category": "equipment",
       "name": "Lavaloon Puppet",
       "from_level": 15,
@@ -1159,7 +1117,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 82,
+      "rank": 79,
       "category": "equipment",
       "name": "Frozen Arrow",
       "from_level": 16,
@@ -1175,7 +1133,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 83,
+      "rank": 80,
       "category": "equipment",
       "name": "Hog Rider Puppet",
       "from_level": 1,
@@ -1190,7 +1148,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 84,
+      "rank": 81,
       "category": "equipment",
       "name": "Haste Vial",
       "from_level": 1,
@@ -1205,7 +1163,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 85,
+      "rank": 82,
       "category": "equipment",
       "name": "Henchmen Puppet",
       "from_level": 5,
@@ -1220,7 +1178,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 86,
+      "rank": 83,
       "category": "equipment",
       "name": "Metal Pants",
       "from_level": 5,
@@ -1235,7 +1193,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 87,
+      "rank": 84,
       "category": "equipment",
       "name": "Noble Iron",
       "from_level": 5,
@@ -1250,7 +1208,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 88,
+      "rank": 85,
       "category": "equipment",
       "name": "Barbarian Puppet",
       "from_level": 6,
@@ -1265,7 +1223,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 89,
+      "rank": 86,
       "category": "equipment",
       "name": "Rage Vial",
       "from_level": 6,
@@ -1280,7 +1238,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 90,
+      "rank": 87,
       "category": "equipment",
       "name": "Archer Puppet",
       "from_level": 8,
@@ -1295,7 +1253,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 91,
+      "rank": 88,
       "category": "equipment",
       "name": "Seeking Shield",
       "from_level": 9,
@@ -1310,7 +1268,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 92,
+      "rank": 89,
       "category": "equipment",
       "name": "Royal Gem",
       "from_level": 9,
@@ -1325,7 +1283,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 93,
+      "rank": 90,
       "category": "equipment",
       "name": "Invisibility Vial",
       "from_level": 12,
@@ -1340,7 +1298,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 94,
+      "rank": 91,
       "category": "equipment",
       "name": "Rocket Spear",
       "from_level": 26,
@@ -1356,7 +1314,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 95,
+      "rank": 92,
       "category": "equipment",
       "name": "Spiky Ball",
       "from_level": 26,
@@ -1372,7 +1330,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 96,
+      "rank": 93,
       "category": "equipment",
       "name": "Fireball",
       "from_level": 26,
@@ -1388,7 +1346,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 97,
+      "rank": 94,
       "category": "equipment",
       "name": "Snake Bracelet",
       "from_level": 26,
@@ -1404,7 +1362,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 98,
+      "rank": 95,
       "category": "equipment",
       "name": "Magic Mirror",
       "from_level": 26,
@@ -1420,7 +1378,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 99,
+      "rank": 96,
       "category": "equipment",
       "name": "Electro Boots",
       "from_level": 26,
@@ -1436,7 +1394,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 100,
+      "rank": 97,
       "category": "equipment",
       "name": "Meteor Staff",
       "from_level": 26,

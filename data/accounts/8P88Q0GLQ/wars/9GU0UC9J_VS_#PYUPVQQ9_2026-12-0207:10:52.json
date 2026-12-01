@@ -1,7 +1,7 @@
 {
   "war_id": "#9GU0UC9J_vs_#PYUPVQQ9_2026-12-0207:10:52",
   "war_type": "random",
-  "state": "Preparation",
+  "state": "In War",
   "opponent_clan": "TUBAN ELITE",
   "team_size": 15,
   "attacks_per_member": 2,
@@ -10,13 +10,52 @@
     "name": "the dark LORD",
     "town_hall": 18,
     "map_position": 11,
-    "stars_earned": 0,
-    "attacks_used": 0
+    "stars_earned": 6,
+    "attacks_used": 2
   },
-  "attacks": [],
+  "attacks": [
+    {
+      "date_seen": "2026-12-01",
+      "player_tag": "#8P88Q0GLQ",
+      "player_name": "the dark LORD",
+      "war_type": "random",
+      "war_state": "In War",
+      "war_id": "#9GU0UC9J_vs_#PYUPVQQ9_2026-12-0207:10:52",
+      "opponent_clan": "TUBAN ELITE",
+      "team_size": 15,
+      "attack_order": 28,
+      "attacker_th": 18,
+      "defender_tag": "#GU9J9U290",
+      "defender_name": "kepiting",
+      "defender_th": 18,
+      "stars": 3,
+      "destruction": 100,
+      "is_fresh": false,
+      "duration_sec": 101
+    },
+    {
+      "date_seen": "2026-12-01",
+      "player_tag": "#8P88Q0GLQ",
+      "player_name": "the dark LORD",
+      "war_type": "random",
+      "war_state": "In War",
+      "war_id": "#9GU0UC9J_vs_#PYUPVQQ9_2026-12-0207:10:52",
+      "opponent_clan": "TUBAN ELITE",
+      "team_size": 15,
+      "attack_order": 29,
+      "attacker_th": 18,
+      "defender_tag": "#QVQCULJUY",
+      "defender_name": "Akmal",
+      "defender_th": 16,
+      "stars": 3,
+      "destruction": 100,
+      "is_fresh": false,
+      "duration_sec": 96
+    }
+  ],
   "defended": {
-    "times_defended": 0,
-    "worst_defense_stars": null,
-    "worst_defense_destruction": null
+    "times_defended": 1,
+    "worst_defense_stars": 2,
+    "worst_defense_destruction": 91
   }
 }

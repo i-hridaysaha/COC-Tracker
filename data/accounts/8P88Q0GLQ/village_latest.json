@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 0,
+    "trophies": 67,
     "best_trophies": 4909,
-    "war_stars": 700,
+    "war_stars": 706,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 0,
+    "donations": 262,
     "received": 0
   },
   "ranked": {
-    "trophies": 0,
+    "trophies": 67,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -31,17 +31,17 @@
   },
   "completion": {
     "heroes": 90.6,
-    "troops": 87.5,
+    "troops": 87.8,
     "spells": 76.1,
     "pets": 74.4,
     "equipment": 68.1
   },
-  "offense_completion_pct": 87.5,
-  "total_levels_remaining": 454,
+  "offense_completion_pct": 87.6,
+  "total_levels_remaining": 453,
   "rush_risk": {
-    "score": 4.1,
+    "score": 3.9,
     "band": "not rushed",
-    "levels_behind_prev_th": 34,
+    "levels_behind_prev_th": 33,
     "worst_offenders": [
       {
         "name": "Barbarian King",
@@ -124,10 +124,10 @@
     "troops": {
       "category": "troops",
       "items_counted": 41,
-      "current_total": 336,
+      "current_total": 337,
       "max_total": 384,
-      "levels_remaining": 48,
-      "completion_pct": 87.5,
+      "levels_remaining": 47,
+      "completion_pct": 87.8,
       "biggest_gaps": [
         {
           "name": "Barbarian",
@@ -148,15 +148,15 @@
           "remaining": 4
         },
         {
-          "name": "Miner",
-          "level": 10,
-          "max": 13,
-          "remaining": 3
-        },
-        {
           "name": "Siege Barracks",
           "level": 3,
           "max": 6,
+          "remaining": 3
+        },
+        {
+          "name": "Troop Launcher",
+          "level": 1,
+          "max": 4,
           "remaining": 3
         }
       ]
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-11-30T18:24:47.119919+00:00",
+  "captured_at": "2026-12-01T23:28:35.100462+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
@@ -291,24 +291,24 @@
     "base": {
       "cost": {
         "dark_elixir": 11301000,
-        "elixir": 347500000,
+        "elixir": 331000000,
         "shiny_ore": 561620,
         "glowy_ore": 41900,
         "starry_ore": 3750
       },
-      "build_seconds": 52531200,
-      "build_time_one_builder": "608d"
+      "build_seconds": 51681600,
+      "build_time_one_builder": "598d 4h"
     },
     "adjusted": {
       "cost": {
         "dark_elixir": 11301000,
-        "elixir": 347500000,
+        "elixir": 331000000,
         "shiny_ore": 561620,
         "glowy_ore": 41900,
         "starry_ore": 3750
       },
-      "build_seconds": 52531200,
-      "build_time_one_builder": "608d"
+      "build_seconds": 51681600,
+      "build_time_one_builder": "598d 4h"
     },
     "by_category": {
       "heroes": {
@@ -320,11 +320,11 @@
       },
       "troops": {
         "cost": {
-          "elixir": 155500000,
+          "elixir": 139000000,
           "dark_elixir": 487500
         },
-        "build_seconds": 10353600,
-        "build_time": "119d 20h"
+        "build_seconds": 9504000,
+        "build_time": "110d"
       },
       "spells": {
         "cost": {

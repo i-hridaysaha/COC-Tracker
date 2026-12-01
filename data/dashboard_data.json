@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-11-30T18:24:46.770015+00:00",
+  "captured_at": "2026-12-01T23:28:34.018810+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,18 +17790,18 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 0,
+      "trophies": 67,
       "best_trophies": 4909,
-      "war_stars": 700,
+      "war_stars": 706,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 0,
+      "donations": 262,
       "received": 0,
-      "offense_completion_pct": 87.5,
+      "offense_completion_pct": 87.6,
       "rush": {
-        "score": 4.1,
+        "score": 3.9,
         "band": "not rushed",
-        "levels_behind_prev_th": 34,
+        "levels_behind_prev_th": 33,
         "worst_offenders": [
           {
             "name": "Barbarian King",
@@ -17842,15 +17842,15 @@
       },
       "completion": {
         "heroes": 90.6,
-        "troops": 87.5,
+        "troops": 87.8,
         "spells": 76.1,
         "pets": 74.4,
         "equipment": 68.1,
         "defenses": 100.0,
-        "resources": 88.3,
+        "resources": 88.5,
         "army": 100.0,
-        "traps": 72.2,
-        "guardians": 73.3,
+        "traps": 73.3,
+        "guardians": 100.0,
         "walls": 100.0
       },
       "items": [
@@ -18048,13 +18048,13 @@
         {
           "category": "troops",
           "name": "Miner",
-          "level": 10,
+          "level": 11,
           "max": 13,
           "is_max": false,
           "cost": {
-            "elixir": 16500000
+            "elixir": 28000000
           },
-          "seconds": 849600
+          "seconds": 1252800
         },
         {
           "category": "troops",
@@ -19467,6 +19467,28 @@
         },
         {
           "category": "resources",
+          "name": "Gold Storage",
+          "level": 18,
+          "max": 19,
+          "is_max": false,
+          "cost": {
+            "elixir": 18000000
+          },
+          "seconds": 1080000
+        },
+        {
+          "category": "resources",
+          "name": "Gold Storage",
+          "level": 18,
+          "max": 19,
+          "is_max": false,
+          "cost": {
+            "elixir": 18000000
+          },
+          "seconds": 1080000
+        },
+        {
+          "category": "resources",
           "name": "Elixir Collector",
           "level": 14,
           "max": 17,
@@ -19669,35 +19691,11 @@
         {
           "category": "resources",
           "name": "Gold Storage",
-          "level": 18,
+          "level": 19,
           "max": 19,
-          "is_max": false,
-          "cost": {
-            "elixir": 18000000
-          },
-          "seconds": 1080000
-        },
-        {
-          "category": "resources",
-          "name": "Gold Storage",
-          "level": 18,
-          "max": 19,
-          "is_max": false,
-          "cost": {
-            "elixir": 18000000
-          },
-          "seconds": 1080000
-        },
-        {
-          "category": "resources",
-          "name": "Gold Storage",
-          "level": 18,
-          "max": 19,
-          "is_max": false,
-          "cost": {
-            "elixir": 18000000
-          },
-          "seconds": 1080000
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "resources",
@@ -19737,6 +19735,15 @@
           "name": "Dark Elixir Storage",
           "level": 13,
           "max": 13,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
+        },
+        {
+          "category": "army",
+          "name": "Spell Factory",
+          "level": 9,
+          "max": 9,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19806,15 +19813,6 @@
         },
         {
           "category": "army",
-          "name": "Spell Factory",
-          "level": 9,
-          "max": 9,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "army",
           "name": "Dark Barracks",
           "level": 13,
           "max": 13,
@@ -19869,17 +19867,6 @@
         },
         {
           "category": "traps",
-          "name": "Giant Bomb",
-          "level": 10,
-          "max": 12,
-          "is_max": false,
-          "cost": {
-            "gold": 10000000
-          },
-          "seconds": 432000
-        },
-        {
-          "category": "traps",
           "name": "Bomb",
           "level": 9,
           "max": 14,
@@ -20112,13 +20099,22 @@
         {
           "category": "traps",
           "name": "Giant Bomb",
-          "level": 10,
+          "level": 11,
           "max": 12,
           "is_max": false,
-          "cost": {
-            "gold": 10000000
-          },
-          "seconds": 432000
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
+        },
+        {
+          "category": "traps",
+          "name": "Giant Bomb",
+          "level": 11,
+          "max": 12,
+          "is_max": false,
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
         },
         {
           "category": "traps",
@@ -20143,13 +20139,13 @@
         {
           "category": "traps",
           "name": "Air Bomb",
-          "level": 2,
+          "level": 5,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 75000
+            "gold": 800000
           },
-          "seconds": 3600
+          "seconds": 43200
         },
         {
           "category": "traps",
@@ -20220,13 +20216,13 @@
         {
           "category": "traps",
           "name": "Air Bomb",
-          "level": 10,
+          "level": 11,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 5000000
+            "gold": 9500000
           },
-          "seconds": 259200
+          "seconds": 475200
         },
         {
           "category": "traps",
@@ -20374,24 +20370,20 @@
         {
           "category": "guardians",
           "name": "Longshot",
-          "level": 4,
+          "level": 5,
           "max": 5,
-          "is_max": false,
-          "cost": {
-            "elixir": 28000000
-          },
-          "seconds": 1123200
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "guardians",
           "name": "Smasher",
-          "level": 2,
+          "level": 5,
           "max": 5,
-          "is_max": false,
-          "cost": {
-            "elixir": 22000000
-          },
-          "seconds": 777600
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "guardians",
@@ -20414,7 +20406,7 @@
         }
       ],
       "ranked": {
-        "trophies": 0,
+        "trophies": 67,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20428,9 +20420,9 @@
       "events": {
         "gold_pass_season": {
           "source": "api",
-          "season_start": "2026-11-01 08:00:00+00:00",
-          "season_end": "2026-12-01 08:00:00+00:00",
-          "ends_in": "13h 35m",
+          "season_start": "2026-12-01 08:00:00+00:00",
+          "season_end": "2027-01-01 08:00:00+00:00",
+          "ends_in": "30d 8h",
           "active": true
         },
         "scheduled": [
@@ -20438,25 +20430,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "13h 35m"
+            "starts_in": "30d 8h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "21d 13h"
+            "starts_in": "20d 8h"
           },
           {
             "event": "CWL",
             "estimate": true,
-            "active": false,
-            "starts_in": "13h 35m"
+            "active": true,
+            "ends_in": "8d 8h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "3d 12h"
+            "starts_in": "2d 7h"
           }
         ],
         "raid_weekend": {
@@ -21228,6 +21220,44 @@
           "destruction": "93",
           "is_fresh": "True",
           "duration_sec": "148"
+        },
+        {
+          "date_seen": "2026-12-01",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "In War",
+          "war_id": "#9GU0UC9J_vs_#PYUPVQQ9_2026-12-0207:10:52",
+          "opponent_clan": "TUBAN ELITE",
+          "team_size": "15",
+          "attack_order": "28",
+          "attacker_th": "18",
+          "defender_tag": "#GU9J9U290",
+          "defender_name": "kepiting",
+          "defender_th": "18",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "False",
+          "duration_sec": "101"
+        },
+        {
+          "date_seen": "2026-12-01",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "In War",
+          "war_id": "#9GU0UC9J_vs_#PYUPVQQ9_2026-12-0207:10:52",
+          "opponent_clan": "TUBAN ELITE",
+          "team_size": "15",
+          "attack_order": "29",
+          "attacker_th": "18",
+          "defender_tag": "#QVQCULJUY",
+          "defender_name": "Akmal",
+          "defender_th": "16",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "False",
+          "duration_sec": "96"
         },
         {
           "date_seen": "2026-10-17",
