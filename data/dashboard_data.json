@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-01T23:28:34.018810+00:00",
+  "captured_at": "2026-12-02T01:15:52.492391+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -20422,7 +20422,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "30d 8h",
+          "ends_in": "30d 6h",
           "active": true
         },
         "scheduled": [
@@ -20430,25 +20430,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "30d 8h"
+            "starts_in": "30d 6h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "20d 8h"
+            "starts_in": "20d 6h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": true,
-            "ends_in": "8d 8h"
+            "ends_in": "8d 6h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 7h"
+            "starts_in": "2d 5h"
           }
         ],
         "raid_weekend": {
@@ -21222,7 +21222,7 @@
           "duration_sec": "148"
         },
         {
-          "date_seen": "2026-12-01",
+          "date_seen": "2026-12-02",
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "random",
@@ -21241,7 +21241,7 @@
           "duration_sec": "101"
         },
         {
-          "date_seen": "2026-12-01",
+          "date_seen": "2026-12-02",
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "random",
