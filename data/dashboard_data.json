@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T01:15:52.492391+00:00",
+  "captured_at": "2026-12-03T06:16:41.285249+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,7 +17790,7 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 67,
+      "trophies": 111,
       "best_trophies": 4909,
       "war_stars": 706,
       "attack_wins": 0,
@@ -20406,7 +20406,7 @@
         }
       ],
       "ranked": {
-        "trophies": 67,
+        "trophies": 111,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20422,7 +20422,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "30d 6h",
+          "ends_in": "29d 1h",
           "active": true
         },
         "scheduled": [
@@ -20430,25 +20430,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "30d 6h"
+            "starts_in": "29d 1h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "20d 6h"
+            "starts_in": "19d 1h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": true,
-            "ends_in": "8d 6h"
+            "ends_in": "7d 1h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 5h"
+            "starts_in": "1d 0h"
           }
         ],
         "raid_weekend": {
@@ -20458,7 +20458,12 @@
           "end": "2026-11-30 07:00:00+00:00",
           "ends_in": null
         },
-        "cwl": null
+        "cwl": {
+          "source": "api",
+          "state": "preparation",
+          "season": "2026-12-02",
+          "number_of_rounds": 7
+        }
       },
       "wars": [
         {
