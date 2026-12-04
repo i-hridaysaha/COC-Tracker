@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 111,
+    "trophies": 158,
     "best_trophies": 4909,
-    "war_stars": 706,
+    "war_stars": 709,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 262,
+    "donations": 450,
     "received": 0
   },
   "ranked": {
-    "trophies": 111,
+    "trophies": 158,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -30,14 +30,14 @@
     "best_season": null
   },
   "completion": {
-    "heroes": 90.6,
+    "heroes": 90.8,
     "troops": 87.8,
     "spells": 76.1,
     "pets": 74.4,
     "equipment": 68.1
   },
-  "offense_completion_pct": 87.6,
-  "total_levels_remaining": 453,
+  "offense_completion_pct": 87.7,
+  "total_levels_remaining": 452,
   "rush_risk": {
     "score": 3.9,
     "band": "not rushed",
@@ -84,10 +84,10 @@
     "heroes": {
       "category": "heroes",
       "items_counted": 6,
-      "current_total": 462,
+      "current_total": 463,
       "max_total": 510,
-      "levels_remaining": 48,
-      "completion_pct": 90.6,
+      "levels_remaining": 47,
+      "completion_pct": 90.8,
       "biggest_gaps": [
         {
           "name": "Barbarian King",
@@ -103,9 +103,9 @@
         },
         {
           "name": "Grand Warden",
-          "level": 83,
+          "level": 84,
           "max": 90,
-          "remaining": 7
+          "remaining": 6
         },
         {
           "name": "Minion Prince",
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-03T06:16:41.611598+00:00",
+  "captured_at": "2026-12-04T14:21:02.293524+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,

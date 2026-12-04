@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-03T06:16:41.285249+00:00",
+  "captured_at": "2026-12-04T14:21:01.286999+00:00",
   "modifiers": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -9,12 +9,12 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "offense_completion_pct": 87.6,
+      "offense_completion_pct": 87.7,
       "rush_risk": 3.9,
       "rush_band": "not rushed",
       "build_days_to_finish": 598.2,
-      "trophies": 111,
-      "war_stars": 706,
+      "trophies": 158,
+      "war_stars": 709,
       "guide_mode": "time_to_max",
       "next_up": "Barbarian King"
     }
@@ -23,7 +23,7 @@
     "source": "api",
     "season_start": "2026-12-01 08:00:00+00:00",
     "season_end": "2027-01-01 08:00:00+00:00",
-    "ends_in": "29d 1h",
+    "ends_in": "27d 17h",
     "active": true
   },
   "scheduled_events": [
@@ -31,25 +31,25 @@
       "event": "Season reset",
       "estimate": false,
       "active": false,
-      "starts_in": "29d 1h"
+      "starts_in": "27d 17h"
     },
     {
       "event": "Clan Games",
       "estimate": true,
       "active": false,
-      "starts_in": "19d 1h"
+      "starts_in": "17d 17h"
     },
     {
       "event": "CWL",
       "estimate": true,
       "active": true,
-      "ends_in": "7d 1h"
+      "ends_in": "5d 17h"
     },
     {
       "event": "Raid Weekend",
       "estimate": true,
-      "active": false,
-      "starts_in": "1d 0h"
+      "active": true,
+      "ends_in": "2d 16h"
     }
   ]
 }

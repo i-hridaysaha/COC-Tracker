@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-03T06:16:41.285249+00:00",
+  "captured_at": "2026-12-04T14:21:01.286999+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,14 +17790,14 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 111,
+      "trophies": 158,
       "best_trophies": 4909,
-      "war_stars": 706,
+      "war_stars": 709,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 262,
+      "donations": 450,
       "received": 0,
-      "offense_completion_pct": 87.6,
+      "offense_completion_pct": 87.7,
       "rush": {
         "score": 3.9,
         "band": "not rushed",
@@ -17841,7 +17841,7 @@
         ]
       },
       "completion": {
-        "heroes": 90.6,
+        "heroes": 90.8,
         "troops": 87.8,
         "spells": 76.1,
         "pets": 74.4,
@@ -17888,7 +17888,7 @@
         {
           "category": "heroes",
           "name": "Grand Warden",
-          "level": 83,
+          "level": 84,
           "max": 90,
           "is_max": false,
           "cost": {},
@@ -20406,7 +20406,7 @@
         }
       ],
       "ranked": {
-        "trophies": 111,
+        "trophies": 158,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20422,7 +20422,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "29d 1h",
+          "ends_in": "27d 17h",
           "active": true
         },
         "scheduled": [
@@ -20430,37 +20430,37 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "29d 1h"
+            "starts_in": "27d 17h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "19d 1h"
+            "starts_in": "17d 17h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": true,
-            "ends_in": "7d 1h"
+            "ends_in": "5d 17h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
-            "active": false,
-            "starts_in": "1d 0h"
+            "active": true,
+            "ends_in": "2d 16h"
           }
         ],
         "raid_weekend": {
           "source": "api",
-          "state": "ended",
-          "start": "2026-11-27 07:00:00+00:00",
-          "end": "2026-11-30 07:00:00+00:00",
-          "ends_in": null
+          "state": "ongoing",
+          "start": "2026-12-04 07:00:00+00:00",
+          "end": "2026-12-07 07:00:00+00:00",
+          "ends_in": "2d 16h"
         },
         "cwl": {
           "source": "api",
-          "state": "preparation",
+          "state": "inWar",
           "season": "2026-12-02",
           "number_of_rounds": 7
         }
