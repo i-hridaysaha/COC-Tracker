@@ -2,10 +2,10 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1383 days, 20:00:00 of build time (one builder), 1,071,300,000 gold, 526,900,000 elixir, 11,301,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry.
+Total remaining: 1375 days, 20:00:00 of build time (one builder), 1,071,300,000 gold, 526,900,000 elixir, 10,951,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry.
 
-1. **Barbarian King** (heroes) 96 → 115 — 3,570,000 DE, 72 days
-   _one of your longest builds at 72 days, start early to reach max sooner_
+1. **Barbarian King** (heroes) 97 → 115 — 3,220,000 DE, 64 days
+   _one of your longest builds at 64 days, start early to reach max sooner_
 2. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
    _one of your longest builds at 62 days, start early to reach max sooner_
 3. **L.A.S.S.I** (pets) 5 → 15 — 1,050,000 DE, 52 days, 12:00:00

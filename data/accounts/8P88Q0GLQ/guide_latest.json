@@ -3,30 +3,30 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1383 days, 20:00:00",
+  "total_build_time_one_builder": "1375 days, 20:00:00",
   "total_cost": {
-    "dark_elixir": 11301000,
+    "dark_elixir": 10951000,
     "elixir": 526900000,
     "gold": 1071300000,
     "shiny_ore": 561620,
     "glowy_ore": 41900,
     "starry_ore": 3750
   },
-  "total_cost_text": "1,071,300,000 gold, 526,900,000 elixir, 11,301,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry",
+  "total_cost_text": "1,071,300,000 gold, 526,900,000 elixir, 10,951,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry",
   "items": [
     {
       "rank": 1,
       "category": "heroes",
       "name": "Barbarian King",
-      "from_level": 96,
+      "from_level": 97,
       "to_level": 115,
       "cost": {
-        "dark_elixir": 3570000
+        "dark_elixir": 3220000
       },
-      "cost_text": "3,570,000 DE",
-      "build_time": "72 days",
-      "build_seconds": 6220800,
-      "reason": "one of your longest builds at 72 days, start early to reach max sooner"
+      "cost_text": "3,220,000 DE",
+      "build_time": "64 days",
+      "build_seconds": 5529600,
+      "reason": "one of your longest builds at 64 days, start early to reach max sooner"
     },
     {
       "rank": 2,
