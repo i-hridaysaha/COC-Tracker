@@ -2,7 +2,7 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1353 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 498,900,000 elixir, 10,661,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry.
+Total remaining: 1350 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 492,900,000 elixir, 10,661,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry.
 
 1. **Barbarian King** (heroes) 97 → 115 — 3,220,000 DE, 64 days
    _one of your longest builds at 64 days, start early to reach max sooner_
@@ -100,18 +100,18 @@ Total remaining: 1353 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _one of your longest builds at 12 days, 12:00:00, start early to reach max sooner_
 48. **Frosty** (pets) 14 → 15 — 320,000 DE, 8 days
    _one of your longest builds at 8 days, start early to reach max sooner_
-49. **Barbarian** (troops) 10 → 14 — 14,000,000 elixir, 7 days, 12:00:00
-   _one of your longest builds at 7 days, 12:00:00, start early to reach max sooner_
+49. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
+   _one of your longest builds at 7 days, start early to reach max sooner_
 50. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
    _one of your longest builds at 7 days, start early to reach max sooner_
 51. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
    _one of your longest builds at 7 days, start early to reach max sooner_
 52. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
    _one of your longest builds at 7 days, start early to reach max sooner_
-53. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
+53. **Clone Spell** (spells) 7 → 9 — 9,000,000 elixir, 7 days
    _one of your longest builds at 7 days, start early to reach max sooner_
-54. **Clone Spell** (spells) 7 → 9 — 9,000,000 elixir, 7 days
-   _one of your longest builds at 7 days, start early to reach max sooner_
+54. **Elixir Collector** (resources) 14 → 17 — 11,200,000 gold, 6 days, 18:00:00
+   _one of your longest builds at 6 days, 18:00:00, start early to reach max sooner_
 55. **Elixir Collector** (resources) 14 → 17 — 11,200,000 gold, 6 days, 18:00:00
    _one of your longest builds at 6 days, 18:00:00, start early to reach max sooner_
 56. **Elixir Collector** (resources) 14 → 17 — 11,200,000 gold, 6 days, 18:00:00
@@ -120,30 +120,30 @@ Total remaining: 1353 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _one of your longest builds at 6 days, 18:00:00, start early to reach max sooner_
 58. **Elixir Collector** (resources) 14 → 17 — 11,200,000 gold, 6 days, 18:00:00
    _one of your longest builds at 6 days, 18:00:00, start early to reach max sooner_
-59. **Elixir Collector** (resources) 14 → 17 — 11,200,000 gold, 6 days, 18:00:00
+59. **Gold Mine** (resources) 14 → 17 — 11,200,000 elixir, 6 days, 18:00:00
    _one of your longest builds at 6 days, 18:00:00, start early to reach max sooner_
 60. **Gold Mine** (resources) 14 → 17 — 11,200,000 elixir, 6 days, 18:00:00
    _one of your longest builds at 6 days, 18:00:00, start early to reach max sooner_
 61. **Gold Mine** (resources) 14 → 17 — 11,200,000 elixir, 6 days, 18:00:00
    _one of your longest builds at 6 days, 18:00:00, start early to reach max sooner_
-62. **Gold Mine** (resources) 14 → 17 — 11,200,000 elixir, 6 days, 18:00:00
-   _one of your longest builds at 6 days, 18:00:00, start early to reach max sooner_
+62. **Elixir Collector** (resources) 15 → 17 — 10,000,000 gold, 6 days
+   _one of your longest builds at 6 days, start early to reach max sooner_
 63. **Elixir Collector** (resources) 15 → 17 — 10,000,000 gold, 6 days
    _one of your longest builds at 6 days, start early to reach max sooner_
-64. **Elixir Collector** (resources) 15 → 17 — 10,000,000 gold, 6 days
+64. **Gold Mine** (resources) 15 → 17 — 10,000,000 elixir, 6 days
    _one of your longest builds at 6 days, start early to reach max sooner_
 65. **Gold Mine** (resources) 15 → 17 — 10,000,000 elixir, 6 days
    _one of your longest builds at 6 days, start early to reach max sooner_
-66. **Gold Mine** (resources) 15 → 17 — 10,000,000 elixir, 6 days
-   _one of your longest builds at 6 days, start early to reach max sooner_
+66. **Giant Bomb** (traps) 10 → 12 — 10,000,000 gold, 5 days
+   _one of your longest builds at 5 days, start early to reach max sooner_
 67. **Giant Bomb** (traps) 10 → 12 — 10,000,000 gold, 5 days
    _one of your longest builds at 5 days, start early to reach max sooner_
 68. **Giant Bomb** (traps) 10 → 12 — 10,000,000 gold, 5 days
    _one of your longest builds at 5 days, start early to reach max sooner_
 69. **Giant Bomb** (traps) 10 → 12 — 10,000,000 gold, 5 days
    _one of your longest builds at 5 days, start early to reach max sooner_
-70. **Giant Bomb** (traps) 10 → 12 — 10,000,000 gold, 5 days
-   _one of your longest builds at 5 days, start early to reach max sooner_
+70. **Barbarian** (troops) 11 → 14 — 8,000,000 elixir, 4 days, 12:00:00
+   _one of your longest builds at 4 days, 12:00:00, start early to reach max sooner_
 71. **Gold Mine** (resources) 16 → 17 — 8,000,000 elixir, 4 days
    _one of your longest builds at 4 days, start early to reach max sooner_
 72. **Gold Mine** (resources) 16 → 17 — 8,000,000 elixir, 4 days

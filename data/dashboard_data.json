@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-06T15:16:14.357245+00:00",
+  "captured_at": "2026-12-07T18:29:50.418297+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,18 +17790,18 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 193,
+      "trophies": 0,
       "best_trophies": 4909,
-      "war_stars": 715,
+      "war_stars": 721,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 618,
-      "received": 116,
-      "offense_completion_pct": 87.7,
+      "donations": 698,
+      "received": 228,
+      "offense_completion_pct": 87.6,
       "rush": {
-        "score": 3.8,
+        "score": 3.7,
         "band": "not rushed",
-        "levels_behind_prev_th": 32,
+        "levels_behind_prev_th": 31,
         "worst_offenders": [
           {
             "name": "Barbarian King",
@@ -17842,8 +17842,8 @@
       },
       "completion": {
         "heroes": 91.0,
-        "troops": 87.6,
-        "spells": 76.1,
+        "troops": 87.9,
+        "spells": 74.6,
         "pets": 75.0,
         "equipment": 68.1,
         "defenses": 100.0,
@@ -17918,13 +17918,13 @@
         {
           "category": "troops",
           "name": "Barbarian",
-          "level": 10,
+          "level": 11,
           "max": 14,
           "is_max": false,
           "cost": {
-            "elixir": 6000000
+            "elixir": 8000000
           },
-          "seconds": 259200
+          "seconds": 388800
         },
         {
           "category": "troops",
@@ -18346,6 +18346,16 @@
         {
           "category": "spells",
           "name": "Angry Spell",
+          "level": 1,
+          "max": 4,
+          "is_max": false,
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
+        },
+        {
+          "category": "spells",
+          "name": "Heroic Spell",
           "level": 1,
           "max": 4,
           "is_max": false,
@@ -20415,7 +20425,7 @@
         }
       ],
       "ranked": {
-        "trophies": 193,
+        "trophies": 0,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20431,7 +20441,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "25d 16h",
+          "ends_in": "24d 13h",
           "active": true
         },
         "scheduled": [
@@ -20439,33 +20449,38 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "25d 16h"
+            "starts_in": "24d 13h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "15d 16h"
+            "starts_in": "14d 13h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": true,
-            "ends_in": "3d 16h"
+            "ends_in": "2d 13h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
-            "active": true,
-            "ends_in": "15h 43m"
+            "active": false,
+            "starts_in": "3d 12h"
           }
         ],
         "raid_weekend": {
           "source": "api",
-          "state": "ongoing",
+          "state": "ended",
           "start": "2026-12-04 07:00:00+00:00",
           "end": "2026-12-07 07:00:00+00:00",
-          "ends_in": "15h 43m"
+          "ends_in": null,
+          "me": {
+            "capital_resources_looted": 31117,
+            "attacks_used": 6,
+            "attacks_available": 6
+          }
         },
         "cwl": {
           "source": "api",
@@ -20569,6 +20584,25 @@
           "destruction": "100",
           "is_fresh": "True",
           "duration_sec": "53"
+        },
+        {
+          "date_seen": "2026-12-07",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "cwl",
+          "war_state": "In War",
+          "war_id": "#8GQU28VQR",
+          "opponent_clan": "\u062e\u0648\u0634\u0627 \u0634\u06cc\u0631\u0627\u0632",
+          "team_size": "15",
+          "attack_order": "6",
+          "attacker_th": "18",
+          "defender_tag": "#Q9YRQRCY0",
+          "defender_name": "MOHSEN",
+          "defender_th": "17",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "True",
+          "duration_sec": "152"
         },
         {
           "date_seen": "2026-10-05",

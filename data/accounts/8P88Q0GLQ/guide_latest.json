@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1353 days, 8:00:00",
+  "total_build_time_one_builder": "1350 days, 8:00:00",
   "total_cost": {
     "dark_elixir": 10661000,
-    "elixir": 498900000,
+    "elixir": 492900000,
     "gold": 1071300000,
     "shiny_ore": 561620,
     "glowy_ore": 41900,
     "starry_ore": 3750
   },
-  "total_cost_text": "1,071,300,000 gold, 498,900,000 elixir, 10,661,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry",
+  "total_cost_text": "1,071,300,000 gold, 492,900,000 elixir, 10,661,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry",
   "items": [
     {
       "rank": 1,
@@ -688,17 +688,17 @@
     },
     {
       "rank": 49,
-      "category": "troops",
-      "name": "Barbarian",
-      "from_level": 10,
-      "to_level": 14,
+      "category": "traps",
+      "name": "Skeleton Trap",
+      "from_level": 4,
+      "to_level": 5,
       "cost": {
-        "elixir": 14000000
+        "gold": 18000000
       },
-      "cost_text": "14,000,000 elixir",
-      "build_time": "7 days, 12:00:00",
-      "build_seconds": 648000,
-      "reason": "one of your longest builds at 7 days, 12:00:00, start early to reach max sooner"
+      "cost_text": "18,000,000 gold",
+      "build_time": "7 days",
+      "build_seconds": 604800,
+      "reason": "one of your longest builds at 7 days, start early to reach max sooner"
     },
     {
       "rank": 50,
@@ -744,20 +744,6 @@
     },
     {
       "rank": 53,
-      "category": "traps",
-      "name": "Skeleton Trap",
-      "from_level": 4,
-      "to_level": 5,
-      "cost": {
-        "gold": 18000000
-      },
-      "cost_text": "18,000,000 gold",
-      "build_time": "7 days",
-      "build_seconds": 604800,
-      "reason": "one of your longest builds at 7 days, start early to reach max sooner"
-    },
-    {
-      "rank": 54,
       "category": "spells",
       "name": "Clone Spell",
       "from_level": 7,
@@ -769,6 +755,20 @@
       "build_time": "7 days",
       "build_seconds": 604800,
       "reason": "one of your longest builds at 7 days, start early to reach max sooner"
+    },
+    {
+      "rank": 54,
+      "category": "resources",
+      "name": "Elixir Collector",
+      "from_level": 14,
+      "to_level": 17,
+      "cost": {
+        "gold": 11200000
+      },
+      "cost_text": "11,200,000 gold",
+      "build_time": "6 days, 18:00:00",
+      "build_seconds": 583200,
+      "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
     },
     {
       "rank": 55,
@@ -829,13 +829,13 @@
     {
       "rank": 59,
       "category": "resources",
-      "name": "Elixir Collector",
+      "name": "Gold Mine",
       "from_level": 14,
       "to_level": 17,
       "cost": {
-        "gold": 11200000
+        "elixir": 11200000
       },
-      "cost_text": "11,200,000 gold",
+      "cost_text": "11,200,000 elixir",
       "build_time": "6 days, 18:00:00",
       "build_seconds": 583200,
       "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
@@ -871,16 +871,16 @@
     {
       "rank": 62,
       "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 14,
+      "name": "Elixir Collector",
+      "from_level": 15,
       "to_level": 17,
       "cost": {
-        "elixir": 11200000
+        "gold": 10000000
       },
-      "cost_text": "11,200,000 elixir",
-      "build_time": "6 days, 18:00:00",
-      "build_seconds": 583200,
-      "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
+      "cost_text": "10,000,000 gold",
+      "build_time": "6 days",
+      "build_seconds": 518400,
+      "reason": "one of your longest builds at 6 days, start early to reach max sooner"
     },
     {
       "rank": 63,
@@ -899,13 +899,13 @@
     {
       "rank": 64,
       "category": "resources",
-      "name": "Elixir Collector",
+      "name": "Gold Mine",
       "from_level": 15,
       "to_level": 17,
       "cost": {
-        "gold": 10000000
+        "elixir": 10000000
       },
-      "cost_text": "10,000,000 gold",
+      "cost_text": "10,000,000 elixir",
       "build_time": "6 days",
       "build_seconds": 518400,
       "reason": "one of your longest builds at 6 days, start early to reach max sooner"
@@ -926,17 +926,17 @@
     },
     {
       "rank": 66,
-      "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 15,
-      "to_level": 17,
+      "category": "traps",
+      "name": "Giant Bomb",
+      "from_level": 10,
+      "to_level": 12,
       "cost": {
-        "elixir": 10000000
+        "gold": 10000000
       },
-      "cost_text": "10,000,000 elixir",
-      "build_time": "6 days",
-      "build_seconds": 518400,
-      "reason": "one of your longest builds at 6 days, start early to reach max sooner"
+      "cost_text": "10,000,000 gold",
+      "build_time": "5 days",
+      "build_seconds": 432000,
+      "reason": "one of your longest builds at 5 days, start early to reach max sooner"
     },
     {
       "rank": 67,
@@ -982,17 +982,17 @@
     },
     {
       "rank": 70,
-      "category": "traps",
-      "name": "Giant Bomb",
-      "from_level": 10,
-      "to_level": 12,
+      "category": "troops",
+      "name": "Barbarian",
+      "from_level": 11,
+      "to_level": 14,
       "cost": {
-        "gold": 10000000
+        "elixir": 8000000
       },
-      "cost_text": "10,000,000 gold",
-      "build_time": "5 days",
-      "build_seconds": 432000,
-      "reason": "one of your longest builds at 5 days, start early to reach max sooner"
+      "cost_text": "8,000,000 elixir",
+      "build_time": "4 days, 12:00:00",
+      "build_seconds": 388800,
+      "reason": "one of your longest builds at 4 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 71,
