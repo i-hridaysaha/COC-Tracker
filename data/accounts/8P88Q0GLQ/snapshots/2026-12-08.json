@@ -1,0 +1,356 @@
+{
+  "identity": {
+    "name": "the dark LORD",
+    "tag": "#8P88Q0GLQ",
+    "town_hall": 18,
+    "town_hall_weapon": null,
+    "exp_level": 220,
+    "clan_name": "Fearless Axe",
+    "clan_tag": "#9GU0UC9J",
+    "role": "Co-Leader"
+  },
+  "ladder": {
+    "trophies": 56,
+    "best_trophies": 4909,
+    "war_stars": 724,
+    "attack_wins": 0,
+    "defense_wins": 0,
+    "donations": 779,
+    "received": 287
+  },
+  "ranked": {
+    "trophies": 56,
+    "best_trophies": 4909,
+    "attack_wins": 0,
+    "defense_wins": 0,
+    "in_legend_league": false,
+    "legend_trophies": null,
+    "current_season": null,
+    "previous_season": null,
+    "best_season": null
+  },
+  "completion": {
+    "heroes": 91.2,
+    "troops": 87.4,
+    "spells": 74.6,
+    "pets": 75.0,
+    "equipment": 68.2
+  },
+  "offense_completion_pct": 87.5,
+  "total_levels_remaining": 453,
+  "rush_risk": {
+    "score": 3.7,
+    "band": "not rushed",
+    "levels_behind_prev_th": 31,
+    "worst_offenders": [
+      {
+        "name": "Barbarian King",
+        "level": 97,
+        "prev_th_max": 100,
+        "behind": 3,
+        "category": "heroes"
+      },
+      {
+        "name": "Battle Drill",
+        "level": 2,
+        "prev_th_max": 5,
+        "behind": 3,
+        "category": "troops"
+      },
+      {
+        "name": "Troop Launcher",
+        "level": 1,
+        "prev_th_max": 4,
+        "behind": 3,
+        "category": "troops"
+      },
+      {
+        "name": "Lightning Spell",
+        "level": 9,
+        "prev_th_max": 12,
+        "behind": 3,
+        "category": "spells"
+      },
+      {
+        "name": "Healing Spell",
+        "level": 8,
+        "prev_th_max": 11,
+        "behind": 3,
+        "category": "spells"
+      }
+    ]
+  },
+  "categories": {
+    "heroes": {
+      "category": "heroes",
+      "items_counted": 6,
+      "current_total": 465,
+      "max_total": 510,
+      "levels_remaining": 45,
+      "completion_pct": 91.2,
+      "biggest_gaps": [
+        {
+          "name": "Barbarian King",
+          "level": 97,
+          "max": 115,
+          "remaining": 18
+        },
+        {
+          "name": "Archer Queen",
+          "level": 109,
+          "max": 115,
+          "remaining": 6
+        },
+        {
+          "name": "Grand Warden",
+          "level": 84,
+          "max": 90,
+          "remaining": 6
+        },
+        {
+          "name": "Minion Prince",
+          "level": 95,
+          "max": 100,
+          "remaining": 5
+        },
+        {
+          "name": "Royal Champion",
+          "level": 55,
+          "max": 60,
+          "remaining": 5
+        }
+      ]
+    },
+    "troops": {
+      "category": "troops",
+      "items_counted": 43,
+      "current_total": 341,
+      "max_total": 390,
+      "levels_remaining": 49,
+      "completion_pct": 87.4,
+      "biggest_gaps": [
+        {
+          "name": "Druid",
+          "level": 3,
+          "max": 7,
+          "remaining": 4
+        },
+        {
+          "name": "Battle Drill",
+          "level": 2,
+          "max": 6,
+          "remaining": 4
+        },
+        {
+          "name": "Barbarian",
+          "level": 11,
+          "max": 14,
+          "remaining": 3
+        },
+        {
+          "name": "Siege Barracks",
+          "level": 3,
+          "max": 6,
+          "remaining": 3
+        },
+        {
+          "name": "Troop Launcher",
+          "level": 1,
+          "max": 4,
+          "remaining": 3
+        }
+      ]
+    },
+    "spells": {
+      "category": "spells",
+      "items_counted": 19,
+      "current_total": 106,
+      "max_total": 142,
+      "levels_remaining": 36,
+      "completion_pct": 74.6,
+      "biggest_gaps": [
+        {
+          "name": "Lightning Spell",
+          "level": 9,
+          "max": 14,
+          "remaining": 5
+        },
+        {
+          "name": "Healing Spell",
+          "level": 8,
+          "max": 13,
+          "remaining": 5
+        },
+        {
+          "name": "Poison Spell",
+          "level": 8,
+          "max": 13,
+          "remaining": 5
+        },
+        {
+          "name": "Recall Spell",
+          "level": 3,
+          "max": 7,
+          "remaining": 4
+        },
+        {
+          "name": "Haste Spell",
+          "level": 4,
+          "max": 8,
+          "remaining": 4
+        }
+      ]
+    },
+    "pets": {
+      "category": "pets",
+      "items_counted": 12,
+      "current_total": 120,
+      "max_total": 160,
+      "levels_remaining": 40,
+      "completion_pct": 75.0,
+      "biggest_gaps": [
+        {
+          "name": "L.A.S.S.I",
+          "level": 5,
+          "max": 15,
+          "remaining": 10
+        },
+        {
+          "name": "Electro Owl",
+          "level": 6,
+          "max": 15,
+          "remaining": 9
+        },
+        {
+          "name": "Diggy",
+          "level": 7,
+          "max": 15,
+          "remaining": 8
+        },
+        {
+          "name": "Mighty Yak",
+          "level": 8,
+          "max": 15,
+          "remaining": 7
+        },
+        {
+          "name": "Angry Jelly",
+          "level": 12,
+          "max": 15,
+          "remaining": 3
+        }
+      ]
+    },
+    "equipment": {
+      "category": "equipment",
+      "items_counted": 41,
+      "current_total": 608,
+      "max_total": 891,
+      "levels_remaining": 283,
+      "completion_pct": 68.2,
+      "biggest_gaps": [
+        {
+          "name": "Dark Crown",
+          "level": 1,
+          "max": 27,
+          "remaining": 26
+        },
+        {
+          "name": "Frost Flake",
+          "level": 1,
+          "max": 27,
+          "remaining": 26
+        },
+        {
+          "name": "Stick Horse",
+          "level": 1,
+          "max": 27,
+          "remaining": 26
+        },
+        {
+          "name": "Stun Blaster",
+          "level": 1,
+          "max": 18,
+          "remaining": 17
+        },
+        {
+          "name": "Hog Rider Puppet",
+          "level": 1,
+          "max": 18,
+          "remaining": 17
+        }
+      ]
+    }
+  },
+  "captured_at": "2026-12-08T17:41:03.936006+00:00",
+  "upgrades": {
+    "modifiers_applied": {
+      "gold_pass_boost_pct": 0,
+      "events": []
+    },
+    "base": {
+      "cost": {
+        "dark_elixir": 10661000,
+        "elixir": 297000000,
+        "shiny_ore": 558020,
+        "glowy_ore": 41300,
+        "starry_ore": 3600
+      },
+      "build_seconds": 48787200,
+      "build_time_one_builder": "564d 16h"
+    },
+    "adjusted": {
+      "cost": {
+        "dark_elixir": 10661000,
+        "elixir": 297000000,
+        "shiny_ore": 558020,
+        "glowy_ore": 41300,
+        "starry_ore": 3600
+      },
+      "build_seconds": 48787200,
+      "build_time_one_builder": "564d 16h"
+    },
+    "by_category": {
+      "heroes": {
+        "cost": {
+          "dark_elixir": 3220000
+        },
+        "build_seconds": 5529600,
+        "build_time": "64d"
+      },
+      "troops": {
+        "cost": {
+          "elixir": 105000000,
+          "dark_elixir": 487500
+        },
+        "build_seconds": 7992000,
+        "build_time": "92d 12h"
+      },
+      "spells": {
+        "cost": {
+          "elixir": 192000000,
+          "dark_elixir": 2108500
+        },
+        "build_seconds": 18115200,
+        "build_time": "209d 16h"
+      },
+      "pets": {
+        "cost": {
+          "dark_elixir": 4845000
+        },
+        "build_seconds": 17150400,
+        "build_time": "198d 12h"
+      },
+      "equipment": {
+        "cost": {
+          "shiny_ore": 558020,
+          "glowy_ore": 41300,
+          "starry_ore": 3600
+        },
+        "build_seconds": 0,
+        "build_time": "0m"
+      }
+    },
+    "note": "Build time assumes one builder. Divide by your builder count for real elapsed time."
+  }
+}

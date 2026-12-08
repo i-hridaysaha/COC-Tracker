@@ -2,7 +2,7 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1350 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 492,900,000 elixir, 10,661,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry.
+Total remaining: 1350 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 492,900,000 elixir, 10,661,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry.
 
 1. **Barbarian King** (heroes) 97 → 115 — 3,220,000 DE, 64 days
    _one of your longest builds at 64 days, start early to reach max sooner_
@@ -184,15 +184,13 @@ Total remaining: 1350 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _no build time, a pure resource sink, slot in when a builder is free_
 90. **Rocket Spear** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-91. **Spiky Ball** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
+91. **Fireball** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-92. **Fireball** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
+92. **Snake Bracelet** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-93. **Snake Bracelet** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
+93. **Magic Mirror** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-94. **Magic Mirror** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
+94. **Electro Boots** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-95. **Electro Boots** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
-   _no build time, a pure resource sink, slot in when a builder is free_
-96. **Meteor Staff** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
+95. **Meteor Staff** (equipment) 26 → 27 — 3,600 shiny, 600 glowy, 150 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_

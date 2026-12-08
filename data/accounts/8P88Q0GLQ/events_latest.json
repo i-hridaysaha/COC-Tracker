@@ -3,7 +3,7 @@
     "source": "api",
     "season_start": "2026-12-01 08:00:00+00:00",
     "season_end": "2027-01-01 08:00:00+00:00",
-    "ends_in": "24d 13h",
+    "ends_in": "23d 14h",
     "active": true
   },
   "scheduled": [
@@ -11,25 +11,25 @@
       "event": "Season reset",
       "estimate": false,
       "active": false,
-      "starts_in": "24d 13h"
+      "starts_in": "23d 14h"
     },
     {
       "event": "Clan Games",
       "estimate": true,
       "active": false,
-      "starts_in": "14d 13h"
+      "starts_in": "13d 14h"
     },
     {
       "event": "CWL",
       "estimate": true,
       "active": true,
-      "ends_in": "2d 13h"
+      "ends_in": "1d 14h"
     },
     {
       "event": "Raid Weekend",
       "estimate": true,
       "active": false,
-      "starts_in": "3d 12h"
+      "starts_in": "2d 13h"
     }
   ],
   "raid_weekend": {

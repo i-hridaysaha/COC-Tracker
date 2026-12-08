@@ -8,11 +8,11 @@
     "dark_elixir": 10661000,
     "elixir": 492900000,
     "gold": 1071300000,
-    "shiny_ore": 561620,
-    "glowy_ore": 41900,
-    "starry_ore": 3750
+    "shiny_ore": 558020,
+    "glowy_ore": 41300,
+    "starry_ore": 3600
   },
-  "total_cost_text": "1,071,300,000 gold, 492,900,000 elixir, 10,661,000 DE, 561,620 shiny, 41,900 glowy, 3,750 starry",
+  "total_cost_text": "1,071,300,000 gold, 492,900,000 elixir, 10,661,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
   "items": [
     {
       "rank": 1,
@@ -1302,7 +1302,7 @@
     {
       "rank": 91,
       "category": "equipment",
-      "name": "Spiky Ball",
+      "name": "Fireball",
       "from_level": 26,
       "to_level": 27,
       "cost": {
@@ -1318,7 +1318,7 @@
     {
       "rank": 92,
       "category": "equipment",
-      "name": "Fireball",
+      "name": "Snake Bracelet",
       "from_level": 26,
       "to_level": 27,
       "cost": {
@@ -1334,7 +1334,7 @@
     {
       "rank": 93,
       "category": "equipment",
-      "name": "Snake Bracelet",
+      "name": "Magic Mirror",
       "from_level": 26,
       "to_level": 27,
       "cost": {
@@ -1350,22 +1350,6 @@
     {
       "rank": 94,
       "category": "equipment",
-      "name": "Magic Mirror",
-      "from_level": 26,
-      "to_level": 27,
-      "cost": {
-        "shiny_ore": 3600,
-        "glowy_ore": 600,
-        "starry_ore": 150
-      },
-      "cost_text": "3,600 shiny, 600 glowy, 150 starry",
-      "build_time": "no build time",
-      "build_seconds": 0,
-      "reason": "no build time, a pure resource sink, slot in when a builder is free"
-    },
-    {
-      "rank": 95,
-      "category": "equipment",
       "name": "Electro Boots",
       "from_level": 26,
       "to_level": 27,
@@ -1380,7 +1364,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 96,
+      "rank": 95,
       "category": "equipment",
       "name": "Meteor Staff",
       "from_level": 26,
