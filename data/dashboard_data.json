@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-08T17:41:02.976597+00:00",
+  "captured_at": "2026-12-09T19:59:02.228030+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,12 +17790,12 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 56,
+      "trophies": 103,
       "best_trophies": 4909,
-      "war_stars": 724,
+      "war_stars": 727,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 779,
+      "donations": 987,
       "received": 287,
       "offense_completion_pct": 87.5,
       "rush": {
@@ -20431,7 +20431,7 @@
         }
       ],
       "ranked": {
-        "trophies": 56,
+        "trophies": 103,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20447,7 +20447,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "23d 14h",
+          "ends_in": "22d 12h",
           "active": true
         },
         "scheduled": [
@@ -20455,25 +20455,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "23d 14h"
+            "starts_in": "22d 12h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "13d 14h"
+            "starts_in": "12d 12h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": true,
-            "ends_in": "1d 14h"
+            "ends_in": "12h 0m"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 13h"
+            "starts_in": "1d 11h"
           }
         ],
         "raid_weekend": {
@@ -20571,6 +20571,25 @@
           "destruction": "100",
           "is_fresh": "True",
           "duration_sec": "132"
+        },
+        {
+          "date_seen": "2026-12-09",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "cwl",
+          "war_state": "In War",
+          "war_id": "#8GG8GP8GQ",
+          "opponent_clan": "LA NIURKA",
+          "team_size": "15",
+          "attack_order": "12",
+          "attacker_th": "18",
+          "defender_tag": "#G8VVCC9CY",
+          "defender_name": "ANTARES BB",
+          "defender_th": "17",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "True",
+          "duration_sec": "124"
         },
         {
           "date_seen": "2026-08-04",
