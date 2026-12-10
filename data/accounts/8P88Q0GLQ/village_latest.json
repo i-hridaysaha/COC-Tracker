@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 103,
+    "trophies": 178,
     "best_trophies": 4909,
     "war_stars": 727,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 987,
-    "received": 287
+    "donations": 1305,
+    "received": 454
   },
   "ranked": {
-    "trophies": 103,
+    "trophies": 178,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -32,12 +32,12 @@
   "completion": {
     "heroes": 91.2,
     "troops": 87.4,
-    "spells": 74.6,
+    "spells": 76.1,
     "pets": 75.0,
     "equipment": 68.2
   },
-  "offense_completion_pct": 87.5,
-  "total_levels_remaining": 453,
+  "offense_completion_pct": 87.7,
+  "total_levels_remaining": 451,
   "rush_risk": {
     "score": 3.7,
     "band": "not rushed",
@@ -164,10 +164,10 @@
     "spells": {
       "category": "spells",
       "items_counted": 19,
-      "current_total": 106,
+      "current_total": 108,
       "max_total": 142,
-      "levels_remaining": 36,
-      "completion_pct": 74.6,
+      "levels_remaining": 34,
+      "completion_pct": 76.1,
       "biggest_gaps": [
         {
           "name": "Lightning Spell",
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-09T19:59:03.550128+00:00",
+  "captured_at": "2026-12-10T21:58:39.686399+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,

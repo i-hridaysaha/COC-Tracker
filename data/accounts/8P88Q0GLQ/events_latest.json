@@ -3,7 +3,7 @@
     "source": "api",
     "season_start": "2026-12-01 08:00:00+00:00",
     "season_end": "2027-01-01 08:00:00+00:00",
-    "ends_in": "22d 12h",
+    "ends_in": "21d 10h",
     "active": true
   },
   "scheduled": [
@@ -11,25 +11,25 @@
       "event": "Season reset",
       "estimate": false,
       "active": false,
-      "starts_in": "22d 12h"
+      "starts_in": "21d 10h"
     },
     {
       "event": "Clan Games",
       "estimate": true,
       "active": false,
-      "starts_in": "12d 12h"
+      "starts_in": "11d 10h"
     },
     {
       "event": "CWL",
       "estimate": true,
       "active": true,
-      "ends_in": "12h 0m"
+      "ends_in": "now"
     },
     {
       "event": "Raid Weekend",
       "estimate": true,
       "active": false,
-      "starts_in": "1d 11h"
+      "starts_in": "9h 1m"
     }
   ],
   "raid_weekend": {
@@ -46,7 +46,7 @@
   },
   "cwl": {
     "source": "api",
-    "state": "inWar",
+    "state": "ended",
     "season": "2026-12-02",
     "number_of_rounds": 7
   }

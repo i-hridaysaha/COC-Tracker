@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-09T19:59:02.228030+00:00",
+  "captured_at": "2026-12-10T21:58:39.315097+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,14 +17790,14 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 103,
+      "trophies": 178,
       "best_trophies": 4909,
       "war_stars": 727,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 987,
-      "received": 287,
-      "offense_completion_pct": 87.5,
+      "donations": 1305,
+      "received": 454,
+      "offense_completion_pct": 87.7,
       "rush": {
         "score": 3.7,
         "band": "not rushed",
@@ -17843,7 +17843,7 @@
       "completion": {
         "heroes": 91.2,
         "troops": 87.4,
-        "spells": 74.6,
+        "spells": 76.1,
         "pets": 75.0,
         "equipment": 68.2,
         "defenses": 100.0,
@@ -18366,7 +18366,7 @@
         {
           "category": "spells",
           "name": "Heroic Spell",
-          "level": 1,
+          "level": 3,
           "max": 4,
           "is_max": false,
           "cost": {},
@@ -20431,7 +20431,7 @@
         }
       ],
       "ranked": {
-        "trophies": 103,
+        "trophies": 178,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20447,7 +20447,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "22d 12h",
+          "ends_in": "21d 10h",
           "active": true
         },
         "scheduled": [
@@ -20455,25 +20455,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "22d 12h"
+            "starts_in": "21d 10h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "12d 12h"
+            "starts_in": "11d 10h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": true,
-            "ends_in": "12h 0m"
+            "ends_in": "now"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "1d 11h"
+            "starts_in": "9h 1m"
           }
         ],
         "raid_weekend": {
@@ -20490,7 +20490,7 @@
         },
         "cwl": {
           "source": "api",
-          "state": "inWar",
+          "state": "ended",
           "season": "2026-12-02",
           "number_of_rounds": 7
         }
@@ -20573,11 +20573,11 @@
           "duration_sec": "132"
         },
         {
-          "date_seen": "2026-12-09",
+          "date_seen": "2026-12-10",
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "cwl",
-          "war_state": "In War",
+          "war_state": "War Ended",
           "war_id": "#8GG8GP8GQ",
           "opponent_clan": "LA NIURKA",
           "team_size": "15",
