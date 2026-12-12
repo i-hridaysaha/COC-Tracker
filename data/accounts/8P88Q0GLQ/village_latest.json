@@ -10,7 +10,7 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 178,
+    "trophies": 227,
     "best_trophies": 4909,
     "war_stars": 727,
     "attack_wins": 0,
@@ -19,7 +19,7 @@
     "received": 454
   },
   "ranked": {
-    "trophies": 178,
+    "trophies": 227,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -31,13 +31,13 @@
   },
   "completion": {
     "heroes": 91.4,
-    "troops": 87.4,
+    "troops": 87.0,
     "spells": 76.1,
-    "pets": 75.0,
-    "equipment": 68.2
+    "pets": 75.6,
+    "equipment": 68.0
   },
-  "offense_completion_pct": 87.8,
-  "total_levels_remaining": 450,
+  "offense_completion_pct": 87.7,
+  "total_levels_remaining": 464,
   "rush_risk": {
     "score": 3.7,
     "band": "not rushed",
@@ -123,11 +123,11 @@
     },
     "troops": {
       "category": "troops",
-      "items_counted": 43,
-      "current_total": 341,
-      "max_total": 390,
-      "levels_remaining": 49,
-      "completion_pct": 87.4,
+      "items_counted": 44,
+      "current_total": 342,
+      "max_total": 393,
+      "levels_remaining": 51,
+      "completion_pct": 87.0,
       "biggest_gaps": [
         {
           "name": "Druid",
@@ -204,10 +204,10 @@
     "pets": {
       "category": "pets",
       "items_counted": 12,
-      "current_total": 120,
+      "current_total": 121,
       "max_total": 160,
-      "levels_remaining": 40,
-      "completion_pct": 75.0,
+      "levels_remaining": 39,
+      "completion_pct": 75.6,
       "biggest_gaps": [
         {
           "name": "L.A.S.S.I",
@@ -243,11 +243,11 @@
     },
     "equipment": {
       "category": "equipment",
-      "items_counted": 41,
-      "current_total": 608,
-      "max_total": 891,
-      "levels_remaining": 283,
-      "completion_pct": 68.2,
+      "items_counted": 42,
+      "current_total": 628,
+      "max_total": 924,
+      "levels_remaining": 296,
+      "completion_pct": 68.0,
       "biggest_gaps": [
         {
           "name": "Dark Crown",
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-11T22:54:03.521181+00:00",
+  "captured_at": "2026-12-12T21:35:19.509159+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
@@ -290,25 +290,25 @@
     },
     "base": {
       "cost": {
-        "dark_elixir": 10661000,
+        "dark_elixir": 10341000,
         "elixir": 297000000,
         "shiny_ore": 558020,
         "glowy_ore": 41300,
         "starry_ore": 3600
       },
-      "build_seconds": 48787200,
-      "build_time_one_builder": "564d 16h"
+      "build_seconds": 48096000,
+      "build_time_one_builder": "556d 16h"
     },
     "adjusted": {
       "cost": {
-        "dark_elixir": 10661000,
+        "dark_elixir": 10341000,
         "elixir": 297000000,
         "shiny_ore": 558020,
         "glowy_ore": 41300,
         "starry_ore": 3600
       },
-      "build_seconds": 48787200,
-      "build_time_one_builder": "564d 16h"
+      "build_seconds": 48096000,
+      "build_time_one_builder": "556d 16h"
     },
     "by_category": {
       "heroes": {
@@ -336,10 +336,10 @@
       },
       "pets": {
         "cost": {
-          "dark_elixir": 4845000
+          "dark_elixir": 4525000
         },
-        "build_seconds": 17150400,
-        "build_time": "198d 12h"
+        "build_seconds": 16459200,
+        "build_time": "190d 12h"
       },
       "equipment": {
         "cost": {

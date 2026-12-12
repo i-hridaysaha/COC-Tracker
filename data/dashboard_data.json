@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-11T22:54:01.727537+00:00",
+  "captured_at": "2026-12-12T21:35:18.855899+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,14 +17790,14 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 178,
+      "trophies": 227,
       "best_trophies": 4909,
       "war_stars": 727,
       "attack_wins": 0,
       "defense_wins": 0,
       "donations": 1305,
       "received": 454,
-      "offense_completion_pct": 87.8,
+      "offense_completion_pct": 87.7,
       "rush": {
         "score": 3.7,
         "band": "not rushed",
@@ -17842,10 +17842,10 @@
       },
       "completion": {
         "heroes": 91.4,
-        "troops": 87.4,
+        "troops": 87.0,
         "spells": 76.1,
-        "pets": 75.0,
-        "equipment": 68.2,
+        "pets": 75.6,
+        "equipment": 68.0,
         "defenses": 100.0,
         "resources": 88.5,
         "army": 100.0,
@@ -17958,6 +17958,16 @@
         {
           "category": "troops",
           "name": "Giant Wizard Squad",
+          "level": 1,
+          "max": 3,
+          "is_max": false,
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
+        },
+        {
+          "category": "troops",
+          "name": "Wall Breaker Squad",
           "level": 1,
           "max": 3,
           "is_max": false,
@@ -18606,13 +18616,11 @@
         {
           "category": "pets",
           "name": "Frosty",
-          "level": 14,
+          "level": 15,
           "max": 15,
-          "is_max": false,
-          "cost": {
-            "dark_elixir": 320000
-          },
-          "seconds": 691200
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "pets",
@@ -18679,6 +18687,16 @@
           "is_max": true,
           "cost": {},
           "seconds": 0
+        },
+        {
+          "category": "equipment",
+          "name": "Blizzard Axe",
+          "level": 20,
+          "max": 33,
+          "is_max": false,
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
         },
         {
           "category": "equipment",
@@ -20431,7 +20449,7 @@
         }
       ],
       "ranked": {
-        "trophies": 178,
+        "trophies": 227,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20447,7 +20465,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "20d 9h",
+          "ends_in": "19d 10h",
           "active": true
         },
         "scheduled": [
@@ -20455,25 +20473,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "20d 9h"
+            "starts_in": "19d 10h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "10d 9h"
+            "starts_in": "9d 10h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "20d 9h"
+            "starts_in": "19d 10h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": true,
-            "ends_in": "2d 8h"
+            "ends_in": "1d 9h"
           }
         ],
         "raid_weekend": {
@@ -20481,14 +20499,9 @@
           "state": "ongoing",
           "start": "2026-12-11 07:00:00+00:00",
           "end": "2026-12-14 07:00:00+00:00",
-          "ends_in": "2d 8h"
+          "ends_in": "1d 9h"
         },
-        "cwl": {
-          "source": "api",
-          "state": "ended",
-          "season": "2026-12-02",
-          "number_of_rounds": 7
-        }
+        "cwl": null
       },
       "wars": [
         {

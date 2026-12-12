@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1350 days, 8:00:00",
+  "total_build_time_one_builder": "1342 days, 8:00:00",
   "total_cost": {
-    "dark_elixir": 10661000,
+    "dark_elixir": 10341000,
     "elixir": 492900000,
     "gold": 1071300000,
     "shiny_ore": 558020,
     "glowy_ore": 41300,
     "starry_ore": 3600
   },
-  "total_cost_text": "1,071,300,000 gold, 492,900,000 elixir, 10,661,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
+  "total_cost_text": "1,071,300,000 gold, 492,900,000 elixir, 10,341,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
   "items": [
     {
       "rank": 1,
@@ -674,17 +674,17 @@
     },
     {
       "rank": 48,
-      "category": "pets",
-      "name": "Frosty",
-      "from_level": 14,
-      "to_level": 15,
+      "category": "traps",
+      "name": "Skeleton Trap",
+      "from_level": 4,
+      "to_level": 5,
       "cost": {
-        "dark_elixir": 320000
+        "gold": 18000000
       },
-      "cost_text": "320,000 DE",
-      "build_time": "8 days",
-      "build_seconds": 691200,
-      "reason": "one of your longest builds at 8 days, start early to reach max sooner"
+      "cost_text": "18,000,000 gold",
+      "build_time": "7 days",
+      "build_seconds": 604800,
+      "reason": "one of your longest builds at 7 days, start early to reach max sooner"
     },
     {
       "rank": 49,
@@ -730,20 +730,6 @@
     },
     {
       "rank": 52,
-      "category": "traps",
-      "name": "Skeleton Trap",
-      "from_level": 4,
-      "to_level": 5,
-      "cost": {
-        "gold": 18000000
-      },
-      "cost_text": "18,000,000 gold",
-      "build_time": "7 days",
-      "build_seconds": 604800,
-      "reason": "one of your longest builds at 7 days, start early to reach max sooner"
-    },
-    {
-      "rank": 53,
       "category": "spells",
       "name": "Clone Spell",
       "from_level": 7,
@@ -755,6 +741,20 @@
       "build_time": "7 days",
       "build_seconds": 604800,
       "reason": "one of your longest builds at 7 days, start early to reach max sooner"
+    },
+    {
+      "rank": 53,
+      "category": "resources",
+      "name": "Elixir Collector",
+      "from_level": 14,
+      "to_level": 17,
+      "cost": {
+        "gold": 11200000
+      },
+      "cost_text": "11,200,000 gold",
+      "build_time": "6 days, 18:00:00",
+      "build_seconds": 583200,
+      "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
     },
     {
       "rank": 54,
@@ -815,13 +815,13 @@
     {
       "rank": 58,
       "category": "resources",
-      "name": "Elixir Collector",
+      "name": "Gold Mine",
       "from_level": 14,
       "to_level": 17,
       "cost": {
-        "gold": 11200000
+        "elixir": 11200000
       },
-      "cost_text": "11,200,000 gold",
+      "cost_text": "11,200,000 elixir",
       "build_time": "6 days, 18:00:00",
       "build_seconds": 583200,
       "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
@@ -857,16 +857,16 @@
     {
       "rank": 61,
       "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 14,
+      "name": "Elixir Collector",
+      "from_level": 15,
       "to_level": 17,
       "cost": {
-        "elixir": 11200000
+        "gold": 10000000
       },
-      "cost_text": "11,200,000 elixir",
-      "build_time": "6 days, 18:00:00",
-      "build_seconds": 583200,
-      "reason": "one of your longest builds at 6 days, 18:00:00, start early to reach max sooner"
+      "cost_text": "10,000,000 gold",
+      "build_time": "6 days",
+      "build_seconds": 518400,
+      "reason": "one of your longest builds at 6 days, start early to reach max sooner"
     },
     {
       "rank": 62,
@@ -885,13 +885,13 @@
     {
       "rank": 63,
       "category": "resources",
-      "name": "Elixir Collector",
+      "name": "Gold Mine",
       "from_level": 15,
       "to_level": 17,
       "cost": {
-        "gold": 10000000
+        "elixir": 10000000
       },
-      "cost_text": "10,000,000 gold",
+      "cost_text": "10,000,000 elixir",
       "build_time": "6 days",
       "build_seconds": 518400,
       "reason": "one of your longest builds at 6 days, start early to reach max sooner"
@@ -912,17 +912,17 @@
     },
     {
       "rank": 65,
-      "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 15,
-      "to_level": 17,
+      "category": "traps",
+      "name": "Giant Bomb",
+      "from_level": 10,
+      "to_level": 12,
       "cost": {
-        "elixir": 10000000
+        "gold": 10000000
       },
-      "cost_text": "10,000,000 elixir",
-      "build_time": "6 days",
-      "build_seconds": 518400,
-      "reason": "one of your longest builds at 6 days, start early to reach max sooner"
+      "cost_text": "10,000,000 gold",
+      "build_time": "5 days",
+      "build_seconds": 432000,
+      "reason": "one of your longest builds at 5 days, start early to reach max sooner"
     },
     {
       "rank": 66,
@@ -968,20 +968,6 @@
     },
     {
       "rank": 69,
-      "category": "traps",
-      "name": "Giant Bomb",
-      "from_level": 10,
-      "to_level": 12,
-      "cost": {
-        "gold": 10000000
-      },
-      "cost_text": "10,000,000 gold",
-      "build_time": "5 days",
-      "build_seconds": 432000,
-      "reason": "one of your longest builds at 5 days, start early to reach max sooner"
-    },
-    {
-      "rank": 70,
       "category": "troops",
       "name": "Barbarian",
       "from_level": 11,
@@ -993,6 +979,20 @@
       "build_time": "4 days, 12:00:00",
       "build_seconds": 388800,
       "reason": "one of your longest builds at 4 days, 12:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 70,
+      "category": "resources",
+      "name": "Gold Mine",
+      "from_level": 16,
+      "to_level": 17,
+      "cost": {
+        "elixir": 8000000
+      },
+      "cost_text": "8,000,000 elixir",
+      "build_time": "4 days",
+      "build_seconds": 345600,
+      "reason": "one of your longest builds at 4 days, start early to reach max sooner"
     },
     {
       "rank": 71,
@@ -1010,20 +1010,6 @@
     },
     {
       "rank": 72,
-      "category": "resources",
-      "name": "Gold Mine",
-      "from_level": 16,
-      "to_level": 17,
-      "cost": {
-        "elixir": 8000000
-      },
-      "cost_text": "8,000,000 elixir",
-      "build_time": "4 days",
-      "build_seconds": 345600,
-      "reason": "one of your longest builds at 4 days, start early to reach max sooner"
-    },
-    {
-      "rank": 73,
       "category": "equipment",
       "name": "Dark Crown",
       "from_level": 1,
@@ -1039,7 +1025,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 74,
+      "rank": 73,
       "category": "equipment",
       "name": "Frost Flake",
       "from_level": 1,
@@ -1055,7 +1041,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 75,
+      "rank": 74,
       "category": "equipment",
       "name": "Stick Horse",
       "from_level": 1,
@@ -1071,7 +1057,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 76,
+      "rank": 75,
       "category": "equipment",
       "name": "Giant Gauntlet",
       "from_level": 15,
@@ -1087,7 +1073,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 77,
+      "rank": 76,
       "category": "equipment",
       "name": "Lavaloon Puppet",
       "from_level": 15,
@@ -1103,7 +1089,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 78,
+      "rank": 77,
       "category": "equipment",
       "name": "Frozen Arrow",
       "from_level": 16,
@@ -1119,7 +1105,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 79,
+      "rank": 78,
       "category": "equipment",
       "name": "Hog Rider Puppet",
       "from_level": 1,
@@ -1134,7 +1120,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 80,
+      "rank": 79,
       "category": "equipment",
       "name": "Haste Vial",
       "from_level": 1,
@@ -1149,7 +1135,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 81,
+      "rank": 80,
       "category": "equipment",
       "name": "Henchmen Puppet",
       "from_level": 5,
@@ -1164,7 +1150,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 82,
+      "rank": 81,
       "category": "equipment",
       "name": "Metal Pants",
       "from_level": 5,
@@ -1179,7 +1165,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 83,
+      "rank": 82,
       "category": "equipment",
       "name": "Noble Iron",
       "from_level": 5,
@@ -1194,7 +1180,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 84,
+      "rank": 83,
       "category": "equipment",
       "name": "Barbarian Puppet",
       "from_level": 6,
@@ -1209,7 +1195,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 85,
+      "rank": 84,
       "category": "equipment",
       "name": "Rage Vial",
       "from_level": 6,
@@ -1224,7 +1210,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 86,
+      "rank": 85,
       "category": "equipment",
       "name": "Archer Puppet",
       "from_level": 8,
@@ -1239,7 +1225,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 87,
+      "rank": 86,
       "category": "equipment",
       "name": "Seeking Shield",
       "from_level": 9,
@@ -1254,7 +1240,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 88,
+      "rank": 87,
       "category": "equipment",
       "name": "Royal Gem",
       "from_level": 9,
@@ -1269,7 +1255,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 89,
+      "rank": 88,
       "category": "equipment",
       "name": "Invisibility Vial",
       "from_level": 12,
@@ -1284,7 +1270,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 90,
+      "rank": 89,
       "category": "equipment",
       "name": "Rocket Spear",
       "from_level": 26,
@@ -1300,7 +1286,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 91,
+      "rank": 90,
       "category": "equipment",
       "name": "Fireball",
       "from_level": 26,
@@ -1316,7 +1302,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 92,
+      "rank": 91,
       "category": "equipment",
       "name": "Snake Bracelet",
       "from_level": 26,
@@ -1332,7 +1318,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 93,
+      "rank": 92,
       "category": "equipment",
       "name": "Magic Mirror",
       "from_level": 26,
@@ -1348,7 +1334,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 94,
+      "rank": 93,
       "category": "equipment",
       "name": "Electro Boots",
       "from_level": 26,
@@ -1364,7 +1350,7 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 95,
+      "rank": 94,
       "category": "equipment",
       "name": "Meteor Staff",
       "from_level": 26,
