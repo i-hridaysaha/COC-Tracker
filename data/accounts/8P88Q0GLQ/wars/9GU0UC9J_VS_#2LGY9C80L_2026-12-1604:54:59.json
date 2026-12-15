@@ -1,0 +1,22 @@
+{
+  "war_id": "#9GU0UC9J_vs_#2LGY9C80L_2026-12-1604:54:59",
+  "war_type": "random",
+  "state": "Preparation",
+  "opponent_clan": "ED&DS Compagnie",
+  "team_size": 20,
+  "attacks_per_member": 2,
+  "player": {
+    "tag": "#8P88Q0GLQ",
+    "name": "the dark LORD",
+    "town_hall": 18,
+    "map_position": 12,
+    "stars_earned": 0,
+    "attacks_used": 0
+  },
+  "attacks": [],
+  "defended": {
+    "times_defended": 0,
+    "worst_defense_stars": null,
+    "worst_defense_destruction": null
+  }
+}

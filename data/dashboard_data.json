@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-13T20:55:44.735789+00:00",
+  "captured_at": "2026-12-15T00:36:27.925767+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,26 +17790,19 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 227,
+      "trophies": 132,
       "best_trophies": 4909,
       "war_stars": 730,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 1594,
-      "received": 759,
-      "offense_completion_pct": 87.8,
+      "donations": 1669,
+      "received": 958,
+      "offense_completion_pct": 87.9,
       "rush": {
-        "score": 3.7,
+        "score": 3.5,
         "band": "not rushed",
-        "levels_behind_prev_th": 31,
+        "levels_behind_prev_th": 29,
         "worst_offenders": [
-          {
-            "name": "Barbarian King",
-            "level": 97,
-            "prev_th_max": 100,
-            "behind": 3,
-            "category": "heroes"
-          },
           {
             "name": "Battle Drill",
             "level": 2,
@@ -17837,13 +17830,20 @@
             "prev_th_max": 11,
             "behind": 3,
             "category": "spells"
+          },
+          {
+            "name": "Poison Spell",
+            "level": 8,
+            "prev_th_max": 11,
+            "behind": 3,
+            "category": "spells"
           }
         ]
       },
       "completion": {
-        "heroes": 91.6,
+        "heroes": 91.8,
         "troops": 87.0,
-        "spells": 76.1,
+        "spells": 76.8,
         "pets": 75.6,
         "equipment": 68.3,
         "defenses": 100.0,
@@ -17857,11 +17857,11 @@
         {
           "category": "heroes",
           "name": "Barbarian King",
-          "level": 97,
+          "level": 98,
           "max": 115,
           "is_max": false,
           "cost": {
-            "dark_elixir": 360000
+            "dark_elixir": 370000
           },
           "seconds": 691200
         },
@@ -18444,13 +18444,13 @@
         {
           "category": "spells",
           "name": "Recall Spell",
-          "level": 3,
+          "level": 4,
           "max": 7,
           "is_max": false,
           "cost": {
-            "elixir": 9000000
+            "elixir": 13000000
           },
-          "seconds": 820800
+          "seconds": 993600
         },
         {
           "category": "spells",
@@ -20449,7 +20449,7 @@
         }
       ],
       "ranked": {
-        "trophies": 227,
+        "trophies": 132,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20465,7 +20465,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "18d 11h",
+          "ends_in": "17d 7h",
           "active": true
         },
         "scheduled": [
@@ -20473,33 +20473,33 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "18d 11h"
+            "starts_in": "17d 7h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "8d 11h"
+            "starts_in": "7d 7h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "18d 11h"
+            "starts_in": "17d 7h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
-            "active": true,
-            "ends_in": "10h 4m"
+            "active": false,
+            "starts_in": "3d 6h"
           }
         ],
         "raid_weekend": {
           "source": "api",
-          "state": "ongoing",
+          "state": "ended",
           "start": "2026-12-11 07:00:00+00:00",
           "end": "2026-12-14 07:00:00+00:00",
-          "ends_in": "10h 4m",
+          "ends_in": null,
           "me": {
             "capital_resources_looted": 28162,
             "attacks_used": 6,

@@ -2,12 +2,12 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1342 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 492,900,000 elixir, 10,341,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry.
+Total remaining: 1324 days, 20:00:00 of build time (one builder), 1,071,300,000 gold, 483,900,000 elixir, 9,981,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry.
 
-1. **Barbarian King** (heroes) 97 → 115 — 3,220,000 DE, 64 days
-   _one of your longest builds at 64 days, start early to reach max sooner_
-2. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
+1. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
    _one of your longest builds at 62 days, start early to reach max sooner_
+2. **Barbarian King** (heroes) 98 → 115 — 2,860,000 DE, 56 days
+   _one of your longest builds at 56 days, start early to reach max sooner_
 3. **L.A.S.S.I** (pets) 5 → 15 — 1,050,000 DE, 52 days, 12:00:00
    _one of your longest builds at 52 days, 12:00:00, start early to reach max sooner_
 4. **Mighty Yak** (pets) 8 → 15 — 980,000 DE, 42 days
@@ -18,8 +18,8 @@ Total remaining: 1342 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _one of your longest builds at 39 days, start early to reach max sooner_
 7. **Lightning Spell** (spells) 9 → 14 — 69,000,000 elixir, 37 days
    _one of your longest builds at 37 days, start early to reach max sooner_
-8. **Recall Spell** (spells) 3 → 7 — 41,000,000 elixir, 33 days, 12:00:00
-   _one of your longest builds at 33 days, 12:00:00, start early to reach max sooner_
+8. **Spring Trap** (traps) 6 → 13 — 45,700,000 gold, 32 days
+   _one of your longest builds at 32 days, start early to reach max sooner_
 9. **Spring Trap** (traps) 6 → 13 — 45,700,000 gold, 32 days
    _one of your longest builds at 32 days, start early to reach max sooner_
 10. **Spring Trap** (traps) 6 → 13 — 45,700,000 gold, 32 days
@@ -28,21 +28,21 @@ Total remaining: 1342 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _one of your longest builds at 32 days, start early to reach max sooner_
 12. **Spring Trap** (traps) 6 → 13 — 45,700,000 gold, 32 days
    _one of your longest builds at 32 days, start early to reach max sooner_
-13. **Spring Trap** (traps) 6 → 13 — 45,700,000 gold, 32 days
-   _one of your longest builds at 32 days, start early to reach max sooner_
+13. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
+   _one of your longest builds at 31 days, start early to reach max sooner_
 14. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
    _one of your longest builds at 31 days, start early to reach max sooner_
 15. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
    _one of your longest builds at 31 days, start early to reach max sooner_
 16. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
    _one of your longest builds at 31 days, start early to reach max sooner_
-17. **Spring Trap** (traps) 7 → 13 — 44,000,000 gold, 31 days
-   _one of your longest builds at 31 days, start early to reach max sooner_
-18. **Bat Spell** (spells) 5 → 9 — 660,000 DE, 28 days, 12:00:00
+17. **Bat Spell** (spells) 5 → 9 — 660,000 DE, 28 days, 12:00:00
    _one of your longest builds at 28 days, 12:00:00, start early to reach max sooner_
-19. **Haste Spell** (spells) 4 → 8 — 558,500 DE, 25 days, 12:00:00
+18. **Haste Spell** (spells) 4 → 8 — 558,500 DE, 25 days, 12:00:00
    _one of your longest builds at 25 days, 12:00:00, start early to reach max sooner_
-20. **Troop Launcher** (troops) 1 → 4 — 35,500,000 elixir, 24 days
+19. **Troop Launcher** (troops) 1 → 4 — 35,500,000 elixir, 24 days
+   _one of your longest builds at 24 days, start early to reach max sooner_
+20. **Recall Spell** (spells) 4 → 7 — 32,000,000 elixir, 24 days
    _one of your longest builds at 24 days, start early to reach max sooner_
 21. **Druid** (troops) 3 → 7 — 487,500 DE, 23 days
    _one of your longest builds at 23 days, start early to reach max sooner_
