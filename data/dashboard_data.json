@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T01:55:09.392485+00:00",
+  "captured_at": "2026-12-16T16:43:01.391270+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,18 +17790,18 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 161,
+      "trophies": 182,
       "best_trophies": 4909,
       "war_stars": 736,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 1906,
+      "donations": 1972,
       "received": 1053,
-      "offense_completion_pct": 87.9,
+      "offense_completion_pct": 88.0,
       "rush": {
-        "score": 3.5,
+        "score": 3.3,
         "band": "not rushed",
-        "levels_behind_prev_th": 29,
+        "levels_behind_prev_th": 28,
         "worst_offenders": [
           {
             "name": "Battle Drill",
@@ -17842,7 +17842,7 @@
       },
       "completion": {
         "heroes": 91.8,
-        "troops": 87.0,
+        "troops": 87.3,
         "spells": 76.8,
         "pets": 75.6,
         "equipment": 68.6,
@@ -17918,13 +17918,12 @@
         {
           "category": "troops",
           "name": "Barbarian",
-          "level": 11,
+          "level": 12,
           "max": 14,
           "is_max": false,
-          "cost": {
-            "elixir": 8000000
-          },
-          "seconds": 388800
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
         },
         {
           "category": "troops",
@@ -20449,7 +20448,7 @@
         }
       ],
       "ranked": {
-        "trophies": 161,
+        "trophies": 182,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20465,7 +20464,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "16d 6h",
+          "ends_in": "15d 15h",
           "active": true
         },
         "scheduled": [
@@ -20473,25 +20472,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "16d 6h"
+            "starts_in": "15d 15h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "6d 6h"
+            "starts_in": "5d 15h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "16d 6h"
+            "starts_in": "15d 15h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 5h"
+            "starts_in": "1d 14h"
           }
         ],
         "raid_weekend": {
@@ -20951,7 +20950,7 @@
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "random",
-          "war_state": "In War",
+          "war_state": "War Ended",
           "war_id": "#9GU0UC9J_vs_#2LGY9C80L_2026-12-1604:54:59",
           "opponent_clan": "ED&DS Compagnie",
           "team_size": "20",
@@ -20970,7 +20969,7 @@
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "random",
-          "war_state": "In War",
+          "war_state": "War Ended",
           "war_id": "#9GU0UC9J_vs_#2LGY9C80L_2026-12-1604:54:59",
           "opponent_clan": "ED&DS Compagnie",
           "team_size": "20",
