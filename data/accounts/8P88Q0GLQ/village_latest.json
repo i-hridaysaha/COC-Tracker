@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 132,
+    "trophies": 161,
     "best_trophies": 4909,
-    "war_stars": 730,
+    "war_stars": 736,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 1669,
-    "received": 958
+    "donations": 1906,
+    "received": 1053
   },
   "ranked": {
-    "trophies": 132,
+    "trophies": 161,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -34,10 +34,10 @@
     "troops": 87.0,
     "spells": 76.8,
     "pets": 75.6,
-    "equipment": 68.3
+    "equipment": 68.6
   },
   "offense_completion_pct": 87.9,
-  "total_levels_remaining": 458,
+  "total_levels_remaining": 455,
   "rush_risk": {
     "score": 3.5,
     "band": "not rushed",
@@ -244,10 +244,10 @@
     "equipment": {
       "category": "equipment",
       "items_counted": 42,
-      "current_total": 631,
+      "current_total": 634,
       "max_total": 924,
-      "levels_remaining": 293,
-      "completion_pct": 68.3,
+      "levels_remaining": 290,
+      "completion_pct": 68.6,
       "biggest_gaps": [
         {
           "name": "Dark Crown",
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-15T00:36:28.898575+00:00",
+  "captured_at": "2026-12-16T01:55:10.184441+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,

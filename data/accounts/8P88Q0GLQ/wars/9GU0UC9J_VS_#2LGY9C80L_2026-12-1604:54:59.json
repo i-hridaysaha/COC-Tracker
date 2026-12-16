@@ -1,7 +1,7 @@
 {
   "war_id": "#9GU0UC9J_vs_#2LGY9C80L_2026-12-1604:54:59",
   "war_type": "random",
-  "state": "Preparation",
+  "state": "In War",
   "opponent_clan": "ED&DS Compagnie",
   "team_size": 20,
   "attacks_per_member": 2,
@@ -10,13 +10,52 @@
     "name": "the dark LORD",
     "town_hall": 18,
     "map_position": 12,
-    "stars_earned": 0,
-    "attacks_used": 0
+    "stars_earned": 6,
+    "attacks_used": 2
   },
-  "attacks": [],
+  "attacks": [
+    {
+      "date_seen": "2026-12-16",
+      "player_tag": "#8P88Q0GLQ",
+      "player_name": "the dark LORD",
+      "war_type": "random",
+      "war_state": "In War",
+      "war_id": "#9GU0UC9J_vs_#2LGY9C80L_2026-12-1604:54:59",
+      "opponent_clan": "ED&DS Compagnie",
+      "team_size": 20,
+      "attack_order": 15,
+      "attacker_th": 18,
+      "defender_tag": "#GJJ8UU0U",
+      "defender_name": "sebastien",
+      "defender_th": 17,
+      "stars": 3,
+      "destruction": 100,
+      "is_fresh": true,
+      "duration_sec": 106
+    },
+    {
+      "date_seen": "2026-12-16",
+      "player_tag": "#8P88Q0GLQ",
+      "player_name": "the dark LORD",
+      "war_type": "random",
+      "war_state": "In War",
+      "war_id": "#9GU0UC9J_vs_#2LGY9C80L_2026-12-1604:54:59",
+      "opponent_clan": "ED&DS Compagnie",
+      "team_size": 20,
+      "attack_order": 17,
+      "attacker_th": 18,
+      "defender_tag": "#QRCQ29URP",
+      "defender_name": "jackisback",
+      "defender_th": 18,
+      "stars": 3,
+      "destruction": 100,
+      "is_fresh": true,
+      "duration_sec": 141
+    }
+  ],
   "defended": {
-    "times_defended": 0,
-    "worst_defense_stars": null,
-    "worst_defense_destruction": null
+    "times_defended": 1,
+    "worst_defense_stars": 3,
+    "worst_defense_destruction": 100
   }
 }

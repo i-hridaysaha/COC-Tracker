@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-15T00:36:27.925767+00:00",
+  "captured_at": "2026-12-16T01:55:09.392485+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,13 +17790,13 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 132,
+      "trophies": 161,
       "best_trophies": 4909,
-      "war_stars": 730,
+      "war_stars": 736,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 1669,
-      "received": 958,
+      "donations": 1906,
+      "received": 1053,
       "offense_completion_pct": 87.9,
       "rush": {
         "score": 3.5,
@@ -17845,7 +17845,7 @@
         "troops": 87.0,
         "spells": 76.8,
         "pets": 75.6,
-        "equipment": 68.3,
+        "equipment": 68.6,
         "defenses": 100.0,
         "resources": 88.5,
         "army": 100.0,
@@ -18691,7 +18691,7 @@
         {
           "category": "equipment",
           "name": "Blizzard Axe",
-          "level": 23,
+          "level": 26,
           "max": 33,
           "is_max": false,
           "cost": {},
@@ -20449,7 +20449,7 @@
         }
       ],
       "ranked": {
-        "trophies": 132,
+        "trophies": 161,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20465,7 +20465,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "17d 7h",
+          "ends_in": "16d 6h",
           "active": true
         },
         "scheduled": [
@@ -20473,25 +20473,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "17d 7h"
+            "starts_in": "16d 6h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "7d 7h"
+            "starts_in": "6d 6h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "17d 7h"
+            "starts_in": "16d 6h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "3d 6h"
+            "starts_in": "2d 5h"
           }
         ],
         "raid_weekend": {
@@ -20945,6 +20945,44 @@
           "destruction": "83",
           "is_fresh": "False",
           "duration_sec": "180"
+        },
+        {
+          "date_seen": "2026-12-16",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "In War",
+          "war_id": "#9GU0UC9J_vs_#2LGY9C80L_2026-12-1604:54:59",
+          "opponent_clan": "ED&DS Compagnie",
+          "team_size": "20",
+          "attack_order": "15",
+          "attacker_th": "18",
+          "defender_tag": "#GJJ8UU0U",
+          "defender_name": "sebastien",
+          "defender_th": "17",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "True",
+          "duration_sec": "106"
+        },
+        {
+          "date_seen": "2026-12-16",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "In War",
+          "war_id": "#9GU0UC9J_vs_#2LGY9C80L_2026-12-1604:54:59",
+          "opponent_clan": "ED&DS Compagnie",
+          "team_size": "20",
+          "attack_order": "17",
+          "attacker_th": "18",
+          "defender_tag": "#QRCQ29URP",
+          "defender_name": "jackisback",
+          "defender_th": "18",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "True",
+          "duration_sec": "141"
         },
         {
           "date_seen": "2026-10-15",

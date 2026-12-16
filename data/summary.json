@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-15T00:36:27.925767+00:00",
+  "captured_at": "2026-12-16T01:55:09.392485+00:00",
   "modifiers": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -13,8 +13,8 @@
       "rush_risk": 3.5,
       "rush_band": "not rushed",
       "build_days_to_finish": 539.2,
-      "trophies": 132,
-      "war_stars": 730,
+      "trophies": 161,
+      "war_stars": 736,
       "guide_mode": "time_to_max",
       "next_up": "Electro Owl"
     }
@@ -23,7 +23,7 @@
     "source": "api",
     "season_start": "2026-12-01 08:00:00+00:00",
     "season_end": "2027-01-01 08:00:00+00:00",
-    "ends_in": "17d 7h",
+    "ends_in": "16d 6h",
     "active": true
   },
   "scheduled_events": [
@@ -31,25 +31,25 @@
       "event": "Season reset",
       "estimate": false,
       "active": false,
-      "starts_in": "17d 7h"
+      "starts_in": "16d 6h"
     },
     {
       "event": "Clan Games",
       "estimate": true,
       "active": false,
-      "starts_in": "7d 7h"
+      "starts_in": "6d 6h"
     },
     {
       "event": "CWL",
       "estimate": true,
       "active": false,
-      "starts_in": "17d 7h"
+      "starts_in": "16d 6h"
     },
     {
       "event": "Raid Weekend",
       "estimate": true,
       "active": false,
-      "starts_in": "3d 6h"
+      "starts_in": "2d 5h"
     }
   ]
 }
