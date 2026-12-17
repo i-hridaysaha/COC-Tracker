@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-16T16:43:01.391270+00:00",
+  "captured_at": "2026-12-17T12:24:13.346814+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,14 +17790,14 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 182,
+      "trophies": 207,
       "best_trophies": 4909,
       "war_stars": 736,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 1972,
+      "donations": 2127,
       "received": 1053,
-      "offense_completion_pct": 88.0,
+      "offense_completion_pct": 87.9,
       "rush": {
         "score": 3.3,
         "band": "not rushed",
@@ -17842,7 +17842,7 @@
       },
       "completion": {
         "heroes": 91.8,
-        "troops": 87.3,
+        "troops": 86.9,
         "spells": 76.8,
         "pets": 75.6,
         "equipment": 68.6,
@@ -17967,6 +17967,16 @@
         {
           "category": "troops",
           "name": "Wall Breaker Squad",
+          "level": 1,
+          "max": 3,
+          "is_max": false,
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
+        },
+        {
+          "category": "troops",
+          "name": "Minion Squad",
           "level": 1,
           "max": 3,
           "is_max": false,
@@ -20448,7 +20458,7 @@
         }
       ],
       "ranked": {
-        "trophies": 182,
+        "trophies": 207,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20464,7 +20474,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "15d 15h",
+          "ends_in": "14d 19h",
           "active": true
         },
         "scheduled": [
@@ -20472,25 +20482,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "15d 15h"
+            "starts_in": "14d 19h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "5d 15h"
+            "starts_in": "4d 19h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "15d 15h"
+            "starts_in": "14d 19h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "1d 14h"
+            "starts_in": "18h 35m"
           }
         ],
         "raid_weekend": {
@@ -20946,7 +20956,7 @@
           "duration_sec": "180"
         },
         {
-          "date_seen": "2026-12-16",
+          "date_seen": "2026-12-17",
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "random",
@@ -20965,7 +20975,7 @@
           "duration_sec": "106"
         },
         {
-          "date_seen": "2026-12-16",
+          "date_seen": "2026-12-17",
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "random",

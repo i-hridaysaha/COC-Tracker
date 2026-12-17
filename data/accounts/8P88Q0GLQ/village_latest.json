@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 182,
+    "trophies": 207,
     "best_trophies": 4909,
     "war_stars": 736,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 1972,
+    "donations": 2127,
     "received": 1053
   },
   "ranked": {
-    "trophies": 182,
+    "trophies": 207,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -31,13 +31,13 @@
   },
   "completion": {
     "heroes": 91.8,
-    "troops": 87.3,
+    "troops": 86.9,
     "spells": 76.8,
     "pets": 75.6,
     "equipment": 68.6
   },
-  "offense_completion_pct": 88.0,
-  "total_levels_remaining": 454,
+  "offense_completion_pct": 87.9,
+  "total_levels_remaining": 456,
   "rush_risk": {
     "score": 3.3,
     "band": "not rushed",
@@ -123,11 +123,11 @@
     },
     "troops": {
       "category": "troops",
-      "items_counted": 44,
-      "current_total": 343,
-      "max_total": 393,
-      "levels_remaining": 50,
-      "completion_pct": 87.3,
+      "items_counted": 45,
+      "current_total": 344,
+      "max_total": 396,
+      "levels_remaining": 52,
+      "completion_pct": 86.9,
       "biggest_gaps": [
         {
           "name": "Druid",
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-16T16:43:04.489252+00:00",
+  "captured_at": "2026-12-17T12:24:13.727899+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
