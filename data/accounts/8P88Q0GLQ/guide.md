@@ -2,14 +2,14 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1320 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 475,900,000 elixir, 9,981,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry.
+Total remaining: 1312 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 475,900,000 elixir, 9,611,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry.
 
 1. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
    _one of your longest builds at 62 days, start early to reach max sooner_
-2. **Barbarian King** (heroes) 98 → 115 — 2,860,000 DE, 56 days
-   _one of your longest builds at 56 days, start early to reach max sooner_
-3. **L.A.S.S.I** (pets) 5 → 15 — 1,050,000 DE, 52 days, 12:00:00
+2. **L.A.S.S.I** (pets) 5 → 15 — 1,050,000 DE, 52 days, 12:00:00
    _one of your longest builds at 52 days, 12:00:00, start early to reach max sooner_
+3. **Barbarian King** (heroes) 99 → 115 — 2,490,000 DE, 48 days
+   _one of your longest builds at 48 days, start early to reach max sooner_
 4. **Mighty Yak** (pets) 8 → 15 — 980,000 DE, 42 days
    _one of your longest builds at 42 days, start early to reach max sooner_
 5. **Poison Spell** (spells) 8 → 13 — 890,000 DE, 39 days, 4:00:00

@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1320 days, 8:00:00",
+  "total_build_time_one_builder": "1312 days, 8:00:00",
   "total_cost": {
-    "dark_elixir": 9981000,
+    "dark_elixir": 9611000,
     "elixir": 475900000,
     "gold": 1071300000,
     "shiny_ore": 558020,
     "glowy_ore": 41300,
     "starry_ore": 3600
   },
-  "total_cost_text": "1,071,300,000 gold, 475,900,000 elixir, 9,981,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
+  "total_cost_text": "1,071,300,000 gold, 475,900,000 elixir, 9,611,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
   "items": [
     {
       "rank": 1,
@@ -30,20 +30,6 @@
     },
     {
       "rank": 2,
-      "category": "heroes",
-      "name": "Barbarian King",
-      "from_level": 98,
-      "to_level": 115,
-      "cost": {
-        "dark_elixir": 2860000
-      },
-      "cost_text": "2,860,000 DE",
-      "build_time": "56 days",
-      "build_seconds": 4838400,
-      "reason": "one of your longest builds at 56 days, start early to reach max sooner"
-    },
-    {
-      "rank": 3,
       "category": "pets",
       "name": "L.A.S.S.I",
       "from_level": 5,
@@ -55,6 +41,20 @@
       "build_time": "52 days, 12:00:00",
       "build_seconds": 4536000,
       "reason": "one of your longest builds at 52 days, 12:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 3,
+      "category": "heroes",
+      "name": "Barbarian King",
+      "from_level": 99,
+      "to_level": 115,
+      "cost": {
+        "dark_elixir": 2490000
+      },
+      "cost_text": "2,490,000 DE",
+      "build_time": "48 days",
+      "build_seconds": 4147200,
+      "reason": "one of your longest builds at 48 days, start early to reach max sooner"
     },
     {
       "rank": 4,
