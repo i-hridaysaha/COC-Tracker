@@ -1,7 +1,7 @@
 {
   "war_id": "#9GU0UC9J_vs_#LYYQLUJG_2026-12-2004:46:58",
   "war_type": "random",
-  "state": "In War",
+  "state": "War Ended",
   "opponent_clan": "H\u1ee3p L\u1ef1c...HN1",
   "team_size": 15,
   "attacks_per_member": 2,
@@ -10,13 +10,52 @@
     "name": "the dark LORD",
     "town_hall": 18,
     "map_position": 10,
-    "stars_earned": 0,
-    "attacks_used": 0
+    "stars_earned": 6,
+    "attacks_used": 2
   },
-  "attacks": [],
+  "attacks": [
+    {
+      "date_seen": "2026-12-20",
+      "player_tag": "#8P88Q0GLQ",
+      "player_name": "the dark LORD",
+      "war_type": "random",
+      "war_state": "War Ended",
+      "war_id": "#9GU0UC9J_vs_#LYYQLUJG_2026-12-2004:46:58",
+      "opponent_clan": "H\u1ee3p L\u1ef1c...HN1",
+      "team_size": 15,
+      "attack_order": 28,
+      "attacker_th": 18,
+      "defender_tag": "#89JJQU2C2",
+      "defender_name": "binh phuong",
+      "defender_th": 18,
+      "stars": 3,
+      "destruction": 100,
+      "is_fresh": true,
+      "duration_sec": 116
+    },
+    {
+      "date_seen": "2026-12-20",
+      "player_tag": "#8P88Q0GLQ",
+      "player_name": "the dark LORD",
+      "war_type": "random",
+      "war_state": "War Ended",
+      "war_id": "#9GU0UC9J_vs_#LYYQLUJG_2026-12-2004:46:58",
+      "opponent_clan": "H\u1ee3p L\u1ef1c...HN1",
+      "team_size": 15,
+      "attack_order": 29,
+      "attacker_th": 18,
+      "defender_tag": "#88088GVU0",
+      "defender_name": "HO\u00c0NG XU\u00c2N \u0110\u1ee8C3",
+      "defender_th": 18,
+      "stars": 3,
+      "destruction": 100,
+      "is_fresh": true,
+      "duration_sec": 114
+    }
+  ],
   "defended": {
-    "times_defended": 0,
-    "worst_defense_stars": null,
-    "worst_defense_destruction": null
+    "times_defended": 1,
+    "worst_defense_stars": 3,
+    "worst_defense_destruction": 100
   }
 }

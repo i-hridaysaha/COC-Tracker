@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-19T11:30:27.952796+00:00",
+  "captured_at": "2026-12-20T11:39:51.099583+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,13 +17790,13 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 254,
+      "trophies": 384,
       "best_trophies": 4909,
-      "war_stars": 736,
+      "war_stars": 742,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 2332,
-      "received": 1108,
+      "donations": 2575,
+      "received": 1163,
       "offense_completion_pct": 88.0,
       "rush": {
         "score": 3.2,
@@ -20458,7 +20458,7 @@
         }
       ],
       "ranked": {
-        "trophies": 254,
+        "trophies": 384,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20474,7 +20474,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "12d 20h",
+          "ends_in": "11d 20h",
           "active": true
         },
         "scheduled": [
@@ -20482,25 +20482,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "12d 20h"
+            "starts_in": "11d 20h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 20h"
+            "starts_in": "1d 20h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "12d 20h"
+            "starts_in": "11d 20h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": true,
-            "ends_in": "1d 19h"
+            "ends_in": "19h 20m"
           }
         ],
         "raid_weekend": {
@@ -20508,10 +20508,10 @@
           "state": "ongoing",
           "start": "2026-12-18 07:00:00+00:00",
           "end": "2026-12-21 07:00:00+00:00",
-          "ends_in": "1d 19h",
+          "ends_in": "19h 20m",
           "me": {
-            "capital_resources_looted": 10464,
-            "attacks_used": 2,
+            "capital_resources_looted": 28139,
+            "attacks_used": 6,
             "attacks_available": 6
           }
         },
@@ -21353,6 +21353,44 @@
           "destruction": "100",
           "is_fresh": "True",
           "duration_sec": "124"
+        },
+        {
+          "date_seen": "2026-12-20",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "War Ended",
+          "war_id": "#9GU0UC9J_vs_#LYYQLUJG_2026-12-2004:46:58",
+          "opponent_clan": "H\u1ee3p L\u1ef1c...HN1",
+          "team_size": "15",
+          "attack_order": "28",
+          "attacker_th": "18",
+          "defender_tag": "#89JJQU2C2",
+          "defender_name": "binh phuong",
+          "defender_th": "18",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "True",
+          "duration_sec": "116"
+        },
+        {
+          "date_seen": "2026-12-20",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "War Ended",
+          "war_id": "#9GU0UC9J_vs_#LYYQLUJG_2026-12-2004:46:58",
+          "opponent_clan": "H\u1ee3p L\u1ef1c...HN1",
+          "team_size": "15",
+          "attack_order": "29",
+          "attacker_th": "18",
+          "defender_tag": "#88088GVU0",
+          "defender_name": "HO\u00c0NG XU\u00c2N \u0110\u1ee8C3",
+          "defender_th": "18",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "True",
+          "duration_sec": "114"
         },
         {
           "date_seen": "2026-09-22",
