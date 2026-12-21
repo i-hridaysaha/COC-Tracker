@@ -3,7 +3,7 @@
     "source": "api",
     "season_start": "2026-12-01 08:00:00+00:00",
     "season_end": "2027-01-01 08:00:00+00:00",
-    "ends_in": "11d 20h",
+    "ends_in": "10d 17h",
     "active": true
   },
   "scheduled": [
@@ -11,33 +11,33 @@
       "event": "Season reset",
       "estimate": false,
       "active": false,
-      "starts_in": "11d 20h"
+      "starts_in": "10d 17h"
     },
     {
       "event": "Clan Games",
       "estimate": true,
       "active": false,
-      "starts_in": "1d 20h"
+      "starts_in": "17h 42m"
     },
     {
       "event": "CWL",
       "estimate": true,
       "active": false,
-      "starts_in": "11d 20h"
+      "starts_in": "10d 17h"
     },
     {
       "event": "Raid Weekend",
       "estimate": true,
-      "active": true,
-      "ends_in": "19h 20m"
+      "active": false,
+      "starts_in": "3d 16h"
     }
   ],
   "raid_weekend": {
     "source": "api",
-    "state": "ongoing",
+    "state": "ended",
     "start": "2026-12-18 07:00:00+00:00",
     "end": "2026-12-21 07:00:00+00:00",
-    "ends_in": "19h 20m",
+    "ends_in": null,
     "me": {
       "capital_resources_looted": 28139,
       "attacks_used": 6,

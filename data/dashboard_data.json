@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-20T11:39:51.099583+00:00",
+  "captured_at": "2026-12-21T14:17:01.958352+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,14 +17790,14 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 384,
+      "trophies": 0,
       "best_trophies": 4909,
       "war_stars": 742,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 2575,
-      "received": 1163,
-      "offense_completion_pct": 88.0,
+      "donations": 2818,
+      "received": 1281,
+      "offense_completion_pct": 88.1,
       "rush": {
         "score": 3.2,
         "band": "not rushed",
@@ -17842,7 +17842,7 @@
       },
       "completion": {
         "heroes": 92.0,
-        "troops": 86.9,
+        "troops": 87.1,
         "spells": 76.8,
         "pets": 76.2,
         "equipment": 68.6,
@@ -17918,7 +17918,7 @@
         {
           "category": "troops",
           "name": "Barbarian",
-          "level": 12,
+          "level": 13,
           "max": 14,
           "is_max": false,
           "cost": {},
@@ -20458,7 +20458,7 @@
         }
       ],
       "ranked": {
-        "trophies": 384,
+        "trophies": 0,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20474,7 +20474,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "11d 20h",
+          "ends_in": "10d 17h",
           "active": true
         },
         "scheduled": [
@@ -20482,33 +20482,33 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "11d 20h"
+            "starts_in": "10d 17h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "1d 20h"
+            "starts_in": "17h 42m"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "11d 20h"
+            "starts_in": "10d 17h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
-            "active": true,
-            "ends_in": "19h 20m"
+            "active": false,
+            "starts_in": "3d 16h"
           }
         ],
         "raid_weekend": {
           "source": "api",
-          "state": "ongoing",
+          "state": "ended",
           "start": "2026-12-18 07:00:00+00:00",
           "end": "2026-12-21 07:00:00+00:00",
-          "ends_in": "19h 20m",
+          "ends_in": null,
           "me": {
             "capital_resources_looted": 28139,
             "attacks_used": 6,
@@ -21355,7 +21355,7 @@
           "duration_sec": "124"
         },
         {
-          "date_seen": "2026-12-20",
+          "date_seen": "2026-12-21",
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "random",
@@ -21374,7 +21374,7 @@
           "duration_sec": "116"
         },
         {
-          "date_seen": "2026-12-20",
+          "date_seen": "2026-12-21",
           "player_tag": "#8P88Q0GLQ",
           "player_name": "the dark LORD",
           "war_type": "random",
