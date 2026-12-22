@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 0,
+    "trophies": 82,
     "best_trophies": 4909,
     "war_stars": 742,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 2818,
-    "received": 1281
+    "donations": 2876,
+    "received": 1336
   },
   "ranked": {
-    "trophies": 0,
+    "trophies": 82,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-21T14:17:02.538711+00:00",
+  "captured_at": "2026-12-22T13:30:22.776695+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,

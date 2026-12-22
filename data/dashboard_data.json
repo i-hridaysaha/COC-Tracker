@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-21T14:17:01.958352+00:00",
+  "captured_at": "2026-12-22T13:30:22.012054+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,13 +17790,13 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 0,
+      "trophies": 82,
       "best_trophies": 4909,
       "war_stars": 742,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 2818,
-      "received": 1281,
+      "donations": 2876,
+      "received": 1336,
       "offense_completion_pct": 88.1,
       "rush": {
         "score": 3.2,
@@ -20458,7 +20458,7 @@
         }
       ],
       "ranked": {
-        "trophies": 0,
+        "trophies": 82,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20474,7 +20474,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "10d 17h",
+          "ends_in": "9d 18h",
           "active": true
         },
         "scheduled": [
@@ -20482,25 +20482,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "10d 17h"
+            "starts_in": "9d 18h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
-            "active": false,
-            "starts_in": "17h 42m"
+            "active": true,
+            "ends_in": "5d 18h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "10d 17h"
+            "starts_in": "9d 18h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "3d 16h"
+            "starts_in": "2d 17h"
           }
         ],
         "raid_weekend": {
