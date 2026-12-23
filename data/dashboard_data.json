@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-22T13:30:22.012054+00:00",
+  "captured_at": "2026-12-23T13:07:55.576838+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,19 +17790,26 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 18,
-      "trophies": 82,
+      "trophies": 168,
       "best_trophies": 4909,
       "war_stars": 742,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 2876,
-      "received": 1336,
-      "offense_completion_pct": 88.1,
+      "donations": 3235,
+      "received": 1395,
+      "offense_completion_pct": 87.2,
       "rush": {
-        "score": 3.2,
+        "score": 4.3,
         "band": "not rushed",
-        "levels_behind_prev_th": 27,
+        "levels_behind_prev_th": 37,
         "worst_offenders": [
+          {
+            "name": "Super Dragon",
+            "level": 1,
+            "prev_th_max": 12,
+            "behind": 11,
+            "category": "troops"
+          },
           {
             "name": "Battle Drill",
             "level": 2,
@@ -17830,19 +17837,12 @@
             "prev_th_max": 11,
             "behind": 3,
             "category": "spells"
-          },
-          {
-            "name": "Poison Spell",
-            "level": 8,
-            "prev_th_max": 11,
-            "behind": 3,
-            "category": "spells"
           }
         ]
       },
       "completion": {
-        "heroes": 92.0,
-        "troops": 87.1,
+        "heroes": 92.4,
+        "troops": 84.4,
         "spells": 76.8,
         "pets": 76.2,
         "equipment": 68.6,
@@ -17857,11 +17857,11 @@
         {
           "category": "heroes",
           "name": "Barbarian King",
-          "level": 99,
+          "level": 101,
           "max": 115,
           "is_max": false,
           "cost": {
-            "dark_elixir": 380000
+            "dark_elixir": 410000
           },
           "seconds": 691200
         },
@@ -17927,6 +17927,16 @@
         },
         {
           "category": "troops",
+          "name": "Super Dragon",
+          "level": 1,
+          "max": 12,
+          "is_max": false,
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
+        },
+        {
+          "category": "troops",
           "name": "Ruin Witch",
           "level": 4,
           "max": 5,
@@ -17977,6 +17987,16 @@
         {
           "category": "troops",
           "name": "Minion Squad",
+          "level": 1,
+          "max": 3,
+          "is_max": false,
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
+        },
+        {
+          "category": "troops",
+          "name": "Balloon Squad",
           "level": 1,
           "max": 3,
           "is_max": false,
@@ -20458,7 +20478,7 @@
         }
       ],
       "ranked": {
-        "trophies": 82,
+        "trophies": 168,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20474,7 +20494,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "9d 18h",
+          "ends_in": "8d 18h",
           "active": true
         },
         "scheduled": [
@@ -20482,25 +20502,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "9d 18h"
+            "starts_in": "8d 18h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": true,
-            "ends_in": "5d 18h"
+            "ends_in": "4d 18h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "9d 18h"
+            "starts_in": "8d 18h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 17h"
+            "starts_in": "1d 17h"
           }
         ],
         "raid_weekend": {

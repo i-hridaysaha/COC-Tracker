@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1312 days, 8:00:00",
+  "total_build_time_one_builder": "1296 days, 8:00:00",
   "total_cost": {
-    "dark_elixir": 9611000,
+    "dark_elixir": 8831000,
     "elixir": 475900000,
     "gold": 1071300000,
     "shiny_ore": 558020,
     "glowy_ore": 41300,
     "starry_ore": 3600
   },
-  "total_cost_text": "1,071,300,000 gold, 475,900,000 elixir, 9,611,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
+  "total_cost_text": "1,071,300,000 gold, 475,900,000 elixir, 8,831,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
   "items": [
     {
       "rank": 1,
@@ -44,20 +44,6 @@
     },
     {
       "rank": 3,
-      "category": "heroes",
-      "name": "Barbarian King",
-      "from_level": 99,
-      "to_level": 115,
-      "cost": {
-        "dark_elixir": 2490000
-      },
-      "cost_text": "2,490,000 DE",
-      "build_time": "48 days",
-      "build_seconds": 4147200,
-      "reason": "one of your longest builds at 48 days, start early to reach max sooner"
-    },
-    {
-      "rank": 4,
       "category": "pets",
       "name": "Mighty Yak",
       "from_level": 8,
@@ -71,7 +57,7 @@
       "reason": "one of your longest builds at 42 days, start early to reach max sooner"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "category": "spells",
       "name": "Poison Spell",
       "from_level": 8,
@@ -85,7 +71,7 @@
       "reason": "one of your longest builds at 39 days, 4:00:00, start early to reach max sooner"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "category": "spells",
       "name": "Healing Spell",
       "from_level": 8,
@@ -99,7 +85,7 @@
       "reason": "one of your longest builds at 39 days, start early to reach max sooner"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "category": "spells",
       "name": "Lightning Spell",
       "from_level": 9,
@@ -111,6 +97,20 @@
       "build_time": "37 days",
       "build_seconds": 3196800,
       "reason": "one of your longest builds at 37 days, start early to reach max sooner"
+    },
+    {
+      "rank": 7,
+      "category": "traps",
+      "name": "Spring Trap",
+      "from_level": 6,
+      "to_level": 13,
+      "cost": {
+        "gold": 45700000
+      },
+      "cost_text": "45,700,000 gold",
+      "build_time": "32 days",
+      "build_seconds": 2764800,
+      "reason": "one of your longest builds at 32 days, start early to reach max sooner"
     },
     {
       "rank": 8,
@@ -170,14 +170,14 @@
     },
     {
       "rank": 12,
-      "category": "traps",
-      "name": "Spring Trap",
-      "from_level": 6,
-      "to_level": 13,
+      "category": "heroes",
+      "name": "Barbarian King",
+      "from_level": 101,
+      "to_level": 115,
       "cost": {
-        "gold": 45700000
+        "dark_elixir": 1710000
       },
-      "cost_text": "45,700,000 gold",
+      "cost_text": "1,710,000 DE",
       "build_time": "32 days",
       "build_seconds": 2764800,
       "reason": "one of your longest builds at 32 days, start early to reach max sooner"
