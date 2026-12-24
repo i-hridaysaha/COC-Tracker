@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-23T13:07:55.576838+00:00",
+  "captured_at": "2026-12-24T13:15:43.168245+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17789,19 +17789,19 @@
     {
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
-      "town_hall": 18,
-      "trophies": 168,
+      "town_hall": 19,
+      "trophies": 231,
       "best_trophies": 4909,
-      "war_stars": 742,
+      "war_stars": 748,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 3235,
+      "donations": 3497,
       "received": 1395,
-      "offense_completion_pct": 87.2,
+      "offense_completion_pct": 87.3,
       "rush": {
-        "score": 4.3,
-        "band": "not rushed",
-        "levels_behind_prev_th": 37,
+        "score": 5.0,
+        "band": "slightly rushed",
+        "levels_behind_prev_th": 45,
         "worst_offenders": [
           {
             "name": "Super Dragon",
@@ -17811,45 +17811,45 @@
             "category": "troops"
           },
           {
-            "name": "Battle Drill",
-            "level": 2,
-            "prev_th_max": 5,
-            "behind": 3,
-            "category": "troops"
-          },
-          {
-            "name": "Troop Launcher",
-            "level": 1,
-            "prev_th_max": 4,
-            "behind": 3,
-            "category": "troops"
+            "name": "Barbarian King",
+            "level": 101,
+            "prev_th_max": 105,
+            "behind": 4,
+            "category": "heroes"
           },
           {
             "name": "Lightning Spell",
             "level": 9,
-            "prev_th_max": 12,
-            "behind": 3,
+            "prev_th_max": 13,
+            "behind": 4,
             "category": "spells"
           },
           {
             "name": "Healing Spell",
             "level": 8,
-            "prev_th_max": 11,
-            "behind": 3,
+            "prev_th_max": 12,
+            "behind": 4,
+            "category": "spells"
+          },
+          {
+            "name": "Poison Spell",
+            "level": 8,
+            "prev_th_max": 12,
+            "behind": 4,
             "category": "spells"
           }
         ]
       },
       "completion": {
         "heroes": 92.4,
-        "troops": 84.4,
+        "troops": 84.7,
         "spells": 76.8,
         "pets": 76.2,
         "equipment": 68.6,
         "defenses": 100.0,
         "resources": 88.5,
         "army": 100.0,
-        "traps": 73.3,
+        "traps": 73.9,
         "guardians": 100.0,
         "walls": 100.0
       },
@@ -18373,13 +18373,13 @@
         {
           "category": "troops",
           "name": "Troop Launcher",
-          "level": 1,
+          "level": 2,
           "max": 4,
           "is_max": false,
           "cost": {
-            "elixir": 8500000
+            "elixir": 10000000
           },
-          "seconds": 518400
+          "seconds": 777600
         },
         {
           "category": "spells",
@@ -19135,8 +19135,8 @@
         {
           "category": "defenses",
           "name": "Mortar",
-          "level": 18,
-          "max": 18,
+          "level": 17,
+          "max": 17,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19216,8 +19216,8 @@
         {
           "category": "defenses",
           "name": "Mortar",
-          "level": 18,
-          "max": 18,
+          "level": 17,
+          "max": 17,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19225,8 +19225,8 @@
         {
           "category": "defenses",
           "name": "Mortar",
-          "level": 18,
-          "max": 18,
+          "level": 17,
+          "max": 17,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19234,15 +19234,6 @@
         {
           "category": "defenses",
           "name": "Mortar",
-          "level": 18,
-          "max": 18,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "defenses",
-          "name": "Hidden Tesla",
           "level": 17,
           "max": 17,
           "is_max": true,
@@ -19252,8 +19243,8 @@
         {
           "category": "defenses",
           "name": "Hidden Tesla",
-          "level": 17,
-          "max": 17,
+          "level": 16,
+          "max": 16,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19261,8 +19252,8 @@
         {
           "category": "defenses",
           "name": "Hidden Tesla",
-          "level": 17,
-          "max": 17,
+          "level": 16,
+          "max": 16,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19270,8 +19261,8 @@
         {
           "category": "defenses",
           "name": "Hidden Tesla",
-          "level": 17,
-          "max": 17,
+          "level": 16,
+          "max": 16,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19279,8 +19270,17 @@
         {
           "category": "defenses",
           "name": "Hidden Tesla",
-          "level": 17,
-          "max": 17,
+          "level": 16,
+          "max": 16,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
+        },
+        {
+          "category": "defenses",
+          "name": "Hidden Tesla",
+          "level": 16,
+          "max": 16,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19288,8 +19288,8 @@
         {
           "category": "defenses",
           "name": "X-Bow",
-          "level": 13,
-          "max": 13,
+          "level": 12,
+          "max": 12,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19297,8 +19297,8 @@
         {
           "category": "defenses",
           "name": "X-Bow",
-          "level": 13,
-          "max": 13,
+          "level": 12,
+          "max": 12,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19306,8 +19306,8 @@
         {
           "category": "defenses",
           "name": "X-Bow",
-          "level": 13,
-          "max": 13,
+          "level": 12,
+          "max": 12,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19315,15 +19315,6 @@
         {
           "category": "defenses",
           "name": "X-Bow",
-          "level": 13,
-          "max": 13,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "defenses",
-          "name": "Inferno Tower",
           "level": 12,
           "max": 12,
           "is_max": true,
@@ -19333,8 +19324,8 @@
         {
           "category": "defenses",
           "name": "Inferno Tower",
-          "level": 12,
-          "max": 12,
+          "level": 11,
+          "max": 11,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19342,8 +19333,17 @@
         {
           "category": "defenses",
           "name": "Inferno Tower",
-          "level": 12,
-          "max": 12,
+          "level": 11,
+          "max": 11,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
+        },
+        {
+          "category": "defenses",
+          "name": "Inferno Tower",
+          "level": 11,
+          "max": 11,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19387,8 +19387,8 @@
         {
           "category": "defenses",
           "name": "Scattershot",
-          "level": 7,
-          "max": 7,
+          "level": 6,
+          "max": 6,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19396,8 +19396,8 @@
         {
           "category": "defenses",
           "name": "Scattershot",
-          "level": 7,
-          "max": 7,
+          "level": 6,
+          "max": 6,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19405,8 +19405,8 @@
         {
           "category": "defenses",
           "name": "Spell Tower",
-          "level": 4,
-          "max": 4,
+          "level": 3,
+          "max": 3,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19414,8 +19414,8 @@
         {
           "category": "defenses",
           "name": "Spell Tower",
-          "level": 4,
-          "max": 4,
+          "level": 3,
+          "max": 3,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19423,8 +19423,8 @@
         {
           "category": "defenses",
           "name": "Monolith",
-          "level": 5,
-          "max": 5,
+          "level": 4,
+          "max": 4,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19504,8 +19504,8 @@
         {
           "category": "defenses",
           "name": "Firespitter",
-          "level": 3,
-          "max": 3,
+          "level": 2,
+          "max": 2,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19513,8 +19513,8 @@
         {
           "category": "defenses",
           "name": "Firespitter",
-          "level": 3,
-          "max": 3,
+          "level": 2,
+          "max": 2,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19823,8 +19823,8 @@
         {
           "category": "army",
           "name": "Army Camp",
-          "level": 14,
-          "max": 14,
+          "level": 13,
+          "max": 13,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19832,8 +19832,8 @@
         {
           "category": "army",
           "name": "Army Camp",
-          "level": 14,
-          "max": 14,
+          "level": 13,
+          "max": 13,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19841,8 +19841,8 @@
         {
           "category": "army",
           "name": "Army Camp",
-          "level": 14,
-          "max": 14,
+          "level": 13,
+          "max": 13,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19850,8 +19850,8 @@
         {
           "category": "army",
           "name": "Army Camp",
-          "level": 14,
-          "max": 14,
+          "level": 13,
+          "max": 13,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19886,33 +19886,6 @@
         {
           "category": "army",
           "name": "Dark Barracks",
-          "level": 13,
-          "max": 13,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "army",
-          "name": "Dark Spell Factory",
-          "level": 8,
-          "max": 8,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "army",
-          "name": "Workshop",
-          "level": 9,
-          "max": 9,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "army",
-          "name": "Pet House",
           "level": 12,
           "max": 12,
           "is_max": true,
@@ -19921,9 +19894,36 @@
         },
         {
           "category": "army",
+          "name": "Dark Spell Factory",
+          "level": 7,
+          "max": 7,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
+        },
+        {
+          "category": "army",
+          "name": "Workshop",
+          "level": 8,
+          "max": 8,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
+        },
+        {
+          "category": "army",
+          "name": "Pet House",
+          "level": 11,
+          "max": 11,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
+        },
+        {
+          "category": "army",
           "name": "Blacksmith",
-          "level": 10,
-          "max": 10,
+          "level": 9,
+          "max": 9,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20128,7 +20128,7 @@
           "category": "traps",
           "name": "Giant Bomb",
           "level": 10,
-          "max": 12,
+          "max": 11,
           "is_max": false,
           "cost": {
             "gold": 10000000
@@ -20139,7 +20139,7 @@
           "category": "traps",
           "name": "Giant Bomb",
           "level": 10,
-          "max": 12,
+          "max": 11,
           "is_max": false,
           "cost": {
             "gold": 10000000
@@ -20150,7 +20150,7 @@
           "category": "traps",
           "name": "Giant Bomb",
           "level": 10,
-          "max": 12,
+          "max": 11,
           "is_max": false,
           "cost": {
             "gold": 10000000
@@ -20161,7 +20161,7 @@
           "category": "traps",
           "name": "Giant Bomb",
           "level": 10,
-          "max": 12,
+          "max": 11,
           "is_max": false,
           "cost": {
             "gold": 10000000
@@ -20172,41 +20172,37 @@
           "category": "traps",
           "name": "Giant Bomb",
           "level": 11,
-          "max": 12,
-          "is_max": false,
+          "max": 11,
+          "is_max": true,
           "cost": {},
-          "seconds": 0,
-          "unknown_cost": true
+          "seconds": 0
         },
         {
           "category": "traps",
           "name": "Giant Bomb",
           "level": 11,
-          "max": 12,
-          "is_max": false,
+          "max": 11,
+          "is_max": true,
           "cost": {},
-          "seconds": 0,
-          "unknown_cost": true
+          "seconds": 0
         },
         {
           "category": "traps",
           "name": "Giant Bomb",
           "level": 11,
-          "max": 12,
-          "is_max": false,
+          "max": 11,
+          "is_max": true,
           "cost": {},
-          "seconds": 0,
-          "unknown_cost": true
+          "seconds": 0
         },
         {
           "category": "traps",
           "name": "Giant Bomb",
           "level": 11,
-          "max": 12,
-          "is_max": false,
+          "max": 11,
+          "is_max": true,
           "cost": {},
-          "seconds": 0,
-          "unknown_cost": true
+          "seconds": 0
         },
         {
           "category": "traps",
@@ -20299,8 +20295,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20308,8 +20304,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20317,8 +20313,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20326,8 +20322,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20335,8 +20331,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20344,8 +20340,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20353,8 +20349,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20362,8 +20358,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20371,8 +20367,8 @@
         {
           "category": "traps",
           "name": "Seeking Air Mine",
-          "level": 8,
-          "max": 8,
+          "level": 7,
+          "max": 7,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20433,8 +20429,8 @@
         {
           "category": "traps",
           "name": "Giga Bomb",
-          "level": 4,
-          "max": 4,
+          "level": 3,
+          "max": 3,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -20478,7 +20474,7 @@
         }
       ],
       "ranked": {
-        "trophies": 168,
+        "trophies": 231,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20494,7 +20490,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "8d 18h",
+          "ends_in": "7d 18h",
           "active": true
         },
         "scheduled": [
@@ -20502,25 +20498,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "8d 18h"
+            "starts_in": "7d 18h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": true,
-            "ends_in": "4d 18h"
+            "ends_in": "3d 18h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "8d 18h"
+            "starts_in": "7d 18h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "1d 17h"
+            "starts_in": "17h 44m"
           }
         ],
         "raid_weekend": {

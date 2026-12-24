@@ -2,7 +2,7 @@
   "identity": {
     "name": "the dark LORD",
     "tag": "#8P88Q0GLQ",
-    "town_hall": 18,
+    "town_hall": 19,
     "town_hall_weapon": null,
     "exp_level": 221,
     "clan_name": "Fearless Axe",
@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 168,
+    "trophies": 231,
     "best_trophies": 4909,
-    "war_stars": 742,
+    "war_stars": 748,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 3235,
+    "donations": 3497,
     "received": 1395
   },
   "ranked": {
-    "trophies": 168,
+    "trophies": 231,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -31,17 +31,17 @@
   },
   "completion": {
     "heroes": 92.4,
-    "troops": 84.4,
+    "troops": 84.7,
     "spells": 76.8,
     "pets": 76.2,
     "equipment": 68.6
   },
-  "offense_completion_pct": 87.2,
-  "total_levels_remaining": 464,
+  "offense_completion_pct": 87.3,
+  "total_levels_remaining": 463,
   "rush_risk": {
-    "score": 4.3,
-    "band": "not rushed",
-    "levels_behind_prev_th": 37,
+    "score": 5.0,
+    "band": "slightly rushed",
+    "levels_behind_prev_th": 45,
     "worst_offenders": [
       {
         "name": "Super Dragon",
@@ -51,31 +51,31 @@
         "category": "troops"
       },
       {
-        "name": "Battle Drill",
-        "level": 2,
-        "prev_th_max": 5,
-        "behind": 3,
-        "category": "troops"
-      },
-      {
-        "name": "Troop Launcher",
-        "level": 1,
-        "prev_th_max": 4,
-        "behind": 3,
-        "category": "troops"
+        "name": "Barbarian King",
+        "level": 101,
+        "prev_th_max": 105,
+        "behind": 4,
+        "category": "heroes"
       },
       {
         "name": "Lightning Spell",
         "level": 9,
-        "prev_th_max": 12,
-        "behind": 3,
+        "prev_th_max": 13,
+        "behind": 4,
         "category": "spells"
       },
       {
         "name": "Healing Spell",
         "level": 8,
-        "prev_th_max": 11,
-        "behind": 3,
+        "prev_th_max": 12,
+        "behind": 4,
+        "category": "spells"
+      },
+      {
+        "name": "Poison Spell",
+        "level": 8,
+        "prev_th_max": 12,
+        "behind": 4,
         "category": "spells"
       }
     ]
@@ -124,10 +124,10 @@
     "troops": {
       "category": "troops",
       "items_counted": 47,
-      "current_total": 347,
+      "current_total": 348,
       "max_total": 411,
-      "levels_remaining": 64,
-      "completion_pct": 84.4,
+      "levels_remaining": 63,
+      "completion_pct": 84.7,
       "biggest_gaps": [
         {
           "name": "Super Dragon",
@@ -154,10 +154,10 @@
           "remaining": 3
         },
         {
-          "name": "Troop Launcher",
+          "name": "Barch Squad",
           "level": 1,
-          "max": 4,
-          "remaining": 3
+          "max": 3,
+          "remaining": 2
         }
       ]
     },
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-23T13:07:56.014725+00:00",
+  "captured_at": "2026-12-24T13:15:43.801105+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
@@ -291,24 +291,24 @@
     "base": {
       "cost": {
         "dark_elixir": 8831000,
-        "elixir": 280000000,
+        "elixir": 271500000,
         "shiny_ore": 558020,
         "glowy_ore": 41300,
         "starry_ore": 3600
       },
-      "build_seconds": 44121600,
-      "build_time_one_builder": "510d 16h"
+      "build_seconds": 43603200,
+      "build_time_one_builder": "504d 16h"
     },
     "adjusted": {
       "cost": {
         "dark_elixir": 8831000,
-        "elixir": 280000000,
+        "elixir": 271500000,
         "shiny_ore": 558020,
         "glowy_ore": 41300,
         "starry_ore": 3600
       },
-      "build_seconds": 44121600,
-      "build_time_one_builder": "510d 16h"
+      "build_seconds": 43603200,
+      "build_time_one_builder": "504d 16h"
     },
     "by_category": {
       "heroes": {
@@ -321,10 +321,10 @@
       "troops": {
         "cost": {
           "dark_elixir": 487500,
-          "elixir": 97000000
+          "elixir": 88500000
         },
-        "build_seconds": 7603200,
-        "build_time": "88d"
+        "build_seconds": 7084800,
+        "build_time": "82d"
       },
       "spells": {
         "cost": {

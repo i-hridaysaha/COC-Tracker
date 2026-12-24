@@ -1,18 +1,18 @@
 {
-  "town_hall": 18,
+  "town_hall": 19,
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1296 days, 8:00:00",
+  "total_build_time_one_builder": "1290 days, 8:00:00",
   "total_cost": {
     "dark_elixir": 8831000,
-    "elixir": 475900000,
+    "elixir": 467400000,
     "gold": 1071300000,
     "shiny_ore": 558020,
     "glowy_ore": 41300,
     "starry_ore": 3600
   },
-  "total_cost_text": "1,071,300,000 gold, 475,900,000 elixir, 8,831,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
+  "total_cost_text": "1,071,300,000 gold, 467,400,000 elixir, 8,831,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
   "items": [
     {
       "rank": 1,
@@ -268,20 +268,6 @@
     },
     {
       "rank": 19,
-      "category": "troops",
-      "name": "Troop Launcher",
-      "from_level": 1,
-      "to_level": 4,
-      "cost": {
-        "elixir": 35500000
-      },
-      "cost_text": "35,500,000 elixir",
-      "build_time": "24 days",
-      "build_seconds": 2073600,
-      "reason": "one of your longest builds at 24 days, start early to reach max sooner"
-    },
-    {
-      "rank": 20,
       "category": "spells",
       "name": "Recall Spell",
       "from_level": 4,
@@ -295,7 +281,7 @@
       "reason": "one of your longest builds at 24 days, start early to reach max sooner"
     },
     {
-      "rank": 21,
+      "rank": 20,
       "category": "troops",
       "name": "Druid",
       "from_level": 3,
@@ -309,7 +295,7 @@
       "reason": "one of your longest builds at 23 days, start early to reach max sooner"
     },
     {
-      "rank": 22,
+      "rank": 21,
       "category": "traps",
       "name": "Air Bomb",
       "from_level": 5,
@@ -323,7 +309,7 @@
       "reason": "one of your longest builds at 22 days, 10:00:00, start early to reach max sooner"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "category": "troops",
       "name": "Battle Drill",
       "from_level": 2,
@@ -337,7 +323,7 @@
       "reason": "one of your longest builds at 22 days, start early to reach max sooner"
     },
     {
-      "rank": 24,
+      "rank": 23,
       "category": "troops",
       "name": "Siege Barracks",
       "from_level": 3,
@@ -349,6 +335,20 @@
       "build_time": "19 days",
       "build_seconds": 1641600,
       "reason": "one of your longest builds at 19 days, start early to reach max sooner"
+    },
+    {
+      "rank": 24,
+      "category": "traps",
+      "name": "Bomb",
+      "from_level": 9,
+      "to_level": 14,
+      "cost": {
+        "gold": 30300000
+      },
+      "cost_text": "30,300,000 gold",
+      "build_time": "18 days, 12:00:00",
+      "build_seconds": 1598400,
+      "reason": "one of your longest builds at 18 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 25,
@@ -422,17 +422,17 @@
     },
     {
       "rank": 30,
-      "category": "traps",
-      "name": "Bomb",
-      "from_level": 9,
-      "to_level": 14,
+      "category": "troops",
+      "name": "Troop Launcher",
+      "from_level": 2,
+      "to_level": 4,
       "cost": {
-        "gold": 30300000
+        "elixir": 27000000
       },
-      "cost_text": "30,300,000 gold",
-      "build_time": "18 days, 12:00:00",
-      "build_seconds": 1598400,
-      "reason": "one of your longest builds at 18 days, 12:00:00, start early to reach max sooner"
+      "cost_text": "27,000,000 elixir",
+      "build_time": "18 days",
+      "build_seconds": 1555200,
+      "reason": "one of your longest builds at 18 days, start early to reach max sooner"
     },
     {
       "rank": 31,
@@ -915,7 +915,7 @@
       "category": "traps",
       "name": "Giant Bomb",
       "from_level": 10,
-      "to_level": 12,
+      "to_level": 11,
       "cost": {
         "gold": 10000000
       },
@@ -929,7 +929,7 @@
       "category": "traps",
       "name": "Giant Bomb",
       "from_level": 10,
-      "to_level": 12,
+      "to_level": 11,
       "cost": {
         "gold": 10000000
       },
@@ -943,7 +943,7 @@
       "category": "traps",
       "name": "Giant Bomb",
       "from_level": 10,
-      "to_level": 12,
+      "to_level": 11,
       "cost": {
         "gold": 10000000
       },
@@ -957,7 +957,7 @@
       "category": "traps",
       "name": "Giant Bomb",
       "from_level": 10,
-      "to_level": 12,
+      "to_level": 11,
       "cost": {
         "gold": 10000000
       },
