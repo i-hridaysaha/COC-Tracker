@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-24T13:15:43.168245+00:00",
+  "captured_at": "2026-12-25T13:04:33.965978+00:00",
   "modifiers": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -9,11 +9,11 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 19,
-      "offense_completion_pct": 87.3,
+      "offense_completion_pct": 87.6,
       "rush_risk": 5.0,
       "rush_band": "slightly rushed",
       "build_days_to_finish": 504.7,
-      "trophies": 231,
+      "trophies": 248,
       "war_stars": 748,
       "guide_mode": "time_to_max",
       "next_up": "Electro Owl"
@@ -23,7 +23,7 @@
     "source": "api",
     "season_start": "2026-12-01 08:00:00+00:00",
     "season_end": "2027-01-01 08:00:00+00:00",
-    "ends_in": "7d 18h",
+    "ends_in": "6d 18h",
     "active": true
   },
   "scheduled_events": [
@@ -31,25 +31,25 @@
       "event": "Season reset",
       "estimate": false,
       "active": false,
-      "starts_in": "7d 18h"
+      "starts_in": "6d 18h"
     },
     {
       "event": "Clan Games",
       "estimate": true,
       "active": true,
-      "ends_in": "3d 18h"
+      "ends_in": "2d 18h"
     },
     {
       "event": "CWL",
       "estimate": true,
       "active": false,
-      "starts_in": "7d 18h"
+      "starts_in": "6d 18h"
     },
     {
       "event": "Raid Weekend",
       "estimate": true,
-      "active": false,
-      "starts_in": "17h 44m"
+      "active": true,
+      "ends_in": "2d 17h"
     }
   ]
 }
