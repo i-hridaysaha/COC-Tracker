@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-25T13:04:33.965978+00:00",
+  "captured_at": "2026-12-26T12:27:46.569944+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,24 +17790,24 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 19,
-      "trophies": 248,
+      "trophies": 275,
       "best_trophies": 4909,
-      "war_stars": 748,
+      "war_stars": 752,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 3567,
+      "donations": 3699,
       "received": 1395,
-      "offense_completion_pct": 87.6,
+      "offense_completion_pct": 87.7,
       "rush": {
-        "score": 5.0,
+        "score": 5.2,
         "band": "slightly rushed",
-        "levels_behind_prev_th": 45,
+        "levels_behind_prev_th": 47,
         "worst_offenders": [
           {
-            "name": "Super Dragon",
+            "name": "Super Wizard",
             "level": 1,
-            "prev_th_max": 12,
-            "behind": 11,
+            "prev_th_max": 14,
+            "behind": 13,
             "category": "troops"
           },
           {
@@ -17842,7 +17842,7 @@
       },
       "completion": {
         "heroes": 92.4,
-        "troops": 85.2,
+        "troops": 85.4,
         "spells": 77.5,
         "pets": 76.9,
         "equipment": 68.9,
@@ -17927,9 +17927,9 @@
         },
         {
           "category": "troops",
-          "name": "Super Dragon",
+          "name": "Super Wizard",
           "level": 1,
-          "max": 12,
+          "max": 11,
           "is_max": false,
           "cost": {},
           "seconds": 0,
@@ -20471,7 +20471,7 @@
         }
       ],
       "ranked": {
-        "trophies": 248,
+        "trophies": 275,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20487,7 +20487,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "6d 18h",
+          "ends_in": "5d 19h",
           "active": true
         },
         "scheduled": [
@@ -20495,38 +20495,33 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "6d 18h"
+            "starts_in": "5d 19h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": true,
-            "ends_in": "2d 18h"
+            "ends_in": "1d 19h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "6d 18h"
+            "starts_in": "5d 19h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": true,
-            "ends_in": "2d 17h"
+            "ends_in": "1d 18h"
           }
         ],
         "raid_weekend": {
           "source": "api",
-          "state": "ended",
-          "start": "2026-12-18 07:00:00+00:00",
-          "end": "2026-12-21 07:00:00+00:00",
-          "ends_in": null,
-          "me": {
-            "capital_resources_looted": 28139,
-            "attacks_used": 6,
-            "attacks_available": 6
-          }
+          "state": "ongoing",
+          "start": "2026-12-25 07:00:00+00:00",
+          "end": "2026-12-28 07:00:00+00:00",
+          "ends_in": "1d 18h"
         },
         "cwl": null
       },
@@ -21043,6 +21038,44 @@
           "destruction": "69",
           "is_fresh": "False",
           "duration_sec": "103"
+        },
+        {
+          "date_seen": "2026-12-26",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "War Ended",
+          "war_id": "#9GU0UC9J_vs_#2PV8JUU_2026-12-2611:04:00",
+          "opponent_clan": "Clan of bandits",
+          "team_size": "15",
+          "attack_order": "26",
+          "attacker_th": "19",
+          "defender_tag": "#P89YGQVRY",
+          "defender_name": "SHAGUN",
+          "defender_th": "17",
+          "stars": "1",
+          "destruction": "93",
+          "is_fresh": "True",
+          "duration_sec": "180"
+        },
+        {
+          "date_seen": "2026-12-26",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "War Ended",
+          "war_id": "#9GU0UC9J_vs_#2PV8JUU_2026-12-2611:04:00",
+          "opponent_clan": "Clan of bandits",
+          "team_size": "15",
+          "attack_order": "27",
+          "attacker_th": "19",
+          "defender_tag": "#Q8CVUJG0V",
+          "defender_name": "Ho3eiN",
+          "defender_th": "18",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "True",
+          "duration_sec": "114"
         },
         {
           "date_seen": "2026-08-19",

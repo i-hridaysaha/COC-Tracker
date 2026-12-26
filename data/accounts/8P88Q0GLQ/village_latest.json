@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 248,
+    "trophies": 275,
     "best_trophies": 4909,
-    "war_stars": 748,
+    "war_stars": 752,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 3567,
+    "donations": 3699,
     "received": 1395
   },
   "ranked": {
-    "trophies": 248,
+    "trophies": 275,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -31,23 +31,23 @@
   },
   "completion": {
     "heroes": 92.4,
-    "troops": 85.2,
+    "troops": 85.4,
     "spells": 77.5,
     "pets": 76.9,
     "equipment": 68.9
   },
-  "offense_completion_pct": 87.6,
-  "total_levels_remaining": 456,
+  "offense_completion_pct": 87.7,
+  "total_levels_remaining": 455,
   "rush_risk": {
-    "score": 5.0,
+    "score": 5.2,
     "band": "slightly rushed",
-    "levels_behind_prev_th": 45,
+    "levels_behind_prev_th": 47,
     "worst_offenders": [
       {
-        "name": "Super Dragon",
+        "name": "Super Wizard",
         "level": 1,
-        "prev_th_max": 12,
-        "behind": 11,
+        "prev_th_max": 14,
+        "behind": 13,
         "category": "troops"
       },
       {
@@ -125,15 +125,15 @@
       "category": "troops",
       "items_counted": 47,
       "current_total": 350,
-      "max_total": 411,
-      "levels_remaining": 61,
-      "completion_pct": 85.2,
+      "max_total": 410,
+      "levels_remaining": 60,
+      "completion_pct": 85.4,
       "biggest_gaps": [
         {
-          "name": "Super Dragon",
+          "name": "Super Wizard",
           "level": 1,
-          "max": 12,
-          "remaining": 11
+          "max": 11,
+          "remaining": 10
         },
         {
           "name": "Druid",
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-25T13:04:34.686298+00:00",
+  "captured_at": "2026-12-26T12:27:47.903913+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
