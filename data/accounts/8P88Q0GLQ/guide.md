@@ -2,7 +2,7 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1290 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 467,400,000 elixir, 8,831,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry.
+Total remaining: 1283 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 467,400,000 elixir, 8,696,000 DE, 552,920 shiny, 41,300 glowy, 3,600 starry.
 
 1. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
    _one of your longest builds at 62 days, start early to reach max sooner_
@@ -10,12 +10,12 @@ Total remaining: 1290 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _one of your longest builds at 52 days, 12:00:00, start early to reach max sooner_
 3. **Mighty Yak** (pets) 8 → 15 — 980,000 DE, 42 days
    _one of your longest builds at 42 days, start early to reach max sooner_
-4. **Poison Spell** (spells) 8 → 13 — 890,000 DE, 39 days, 4:00:00
-   _one of your longest builds at 39 days, 4:00:00, start early to reach max sooner_
-5. **Healing Spell** (spells) 8 → 13 — 73,000,000 elixir, 39 days
+4. **Healing Spell** (spells) 8 → 13 — 73,000,000 elixir, 39 days
    _one of your longest builds at 39 days, start early to reach max sooner_
-6. **Lightning Spell** (spells) 9 → 14 — 69,000,000 elixir, 37 days
+5. **Lightning Spell** (spells) 9 → 14 — 69,000,000 elixir, 37 days
    _one of your longest builds at 37 days, start early to reach max sooner_
+6. **Poison Spell** (spells) 9 → 13 — 755,000 DE, 32 days, 4:00:00
+   _one of your longest builds at 32 days, 4:00:00, start early to reach max sooner_
 7. **Spring Trap** (traps) 6 → 13 — 45,700,000 gold, 32 days
    _one of your longest builds at 32 days, start early to reach max sooner_
 8. **Spring Trap** (traps) 6 → 13 — 45,700,000 gold, 32 days
@@ -150,11 +150,11 @@ Total remaining: 1290 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _no build time, a pure resource sink, slot in when a builder is free_
 73. **Stick Horse** (equipment) 1 → 27 — 56,060 shiny, 3,720 glowy, 480 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-74. **Giant Gauntlet** (equipment) 15 → 27 — 36,600 shiny, 2,400 glowy, 420 starry, no build time
+74. **Lavaloon Puppet** (equipment) 15 → 27 — 36,600 shiny, 2,400 glowy, 420 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-75. **Lavaloon Puppet** (equipment) 15 → 27 — 36,600 shiny, 2,400 glowy, 420 starry, no build time
+75. **Frozen Arrow** (equipment) 16 → 27 — 34,100 shiny, 2,400 glowy, 420 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-76. **Frozen Arrow** (equipment) 16 → 27 — 34,100 shiny, 2,400 glowy, 420 starry, no build time
+76. **Giant Gauntlet** (equipment) 17 → 27 — 31,500 shiny, 2,400 glowy, 420 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
 77. **Hog Rider Puppet** (equipment) 1 → 18 — 27,260 shiny, 1,920 glowy, no build time
    _no build time, a pure resource sink, slot in when a builder is free_

@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-26T12:27:46.569944+00:00",
+  "captured_at": "2026-12-27T12:41:37.588682+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,18 +17790,18 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 19,
-      "trophies": 275,
+      "trophies": 320,
       "best_trophies": 4909,
       "war_stars": 752,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 3699,
-      "received": 1395,
-      "offense_completion_pct": 87.7,
+      "donations": 3918,
+      "received": 1454,
+      "offense_completion_pct": 87.8,
       "rush": {
-        "score": 5.2,
+        "score": 5.1,
         "band": "slightly rushed",
-        "levels_behind_prev_th": 47,
+        "levels_behind_prev_th": 46,
         "worst_offenders": [
           {
             "name": "Super Wizard",
@@ -17832,20 +17832,20 @@
             "category": "spells"
           },
           {
-            "name": "Poison Spell",
-            "level": 8,
-            "prev_th_max": 12,
-            "behind": 4,
-            "category": "spells"
+            "name": "Battle Drill",
+            "level": 2,
+            "prev_th_max": 5,
+            "behind": 3,
+            "category": "troops"
           }
         ]
       },
       "completion": {
         "heroes": 92.4,
         "troops": 85.4,
-        "spells": 77.5,
+        "spells": 78.2,
         "pets": 76.9,
-        "equipment": 68.9,
+        "equipment": 69.2,
         "defenses": 100.0,
         "resources": 88.5,
         "army": 100.0,
@@ -18500,13 +18500,13 @@
         {
           "category": "spells",
           "name": "Poison Spell",
-          "level": 8,
+          "level": 9,
           "max": 13,
           "is_max": false,
           "cost": {
-            "dark_elixir": 135000
+            "dark_elixir": 175000
           },
-          "seconds": 604800
+          "seconds": 691200
         },
         {
           "category": "spells",
@@ -18869,11 +18869,13 @@
         {
           "category": "equipment",
           "name": "Giant Gauntlet",
-          "level": 15,
+          "level": 17,
           "max": 27,
           "is_max": false,
           "cost": {
-            "shiny_ore": 2500
+            "shiny_ore": 2700,
+            "glowy_ore": 600,
+            "starry_ore": 50
           },
           "seconds": 0
         },
@@ -20471,7 +20473,7 @@
         }
       ],
       "ranked": {
-        "trophies": 275,
+        "trophies": 320,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20487,7 +20489,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "5d 19h",
+          "ends_in": "4d 19h",
           "active": true
         },
         "scheduled": [
@@ -20495,25 +20497,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "5d 19h"
+            "starts_in": "4d 19h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": true,
-            "ends_in": "1d 19h"
+            "ends_in": "19h 18m"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "5d 19h"
+            "starts_in": "4d 19h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": true,
-            "ends_in": "1d 18h"
+            "ends_in": "18h 18m"
           }
         ],
         "raid_weekend": {
@@ -20521,7 +20523,12 @@
           "state": "ongoing",
           "start": "2026-12-25 07:00:00+00:00",
           "end": "2026-12-28 07:00:00+00:00",
-          "ends_in": "1d 18h"
+          "ends_in": "18h 18m",
+          "me": {
+            "capital_resources_looted": 32770,
+            "attacks_used": 6,
+            "attacks_available": 6
+          }
         },
         "cwl": null
       },

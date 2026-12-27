@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1290 days, 8:00:00",
+  "total_build_time_one_builder": "1283 days, 8:00:00",
   "total_cost": {
-    "dark_elixir": 8831000,
+    "dark_elixir": 8696000,
     "elixir": 467400000,
     "gold": 1071300000,
-    "shiny_ore": 558020,
+    "shiny_ore": 552920,
     "glowy_ore": 41300,
     "starry_ore": 3600
   },
-  "total_cost_text": "1,071,300,000 gold, 467,400,000 elixir, 8,831,000 DE, 558,020 shiny, 41,300 glowy, 3,600 starry",
+  "total_cost_text": "1,071,300,000 gold, 467,400,000 elixir, 8,696,000 DE, 552,920 shiny, 41,300 glowy, 3,600 starry",
   "items": [
     {
       "rank": 1,
@@ -59,20 +59,6 @@
     {
       "rank": 4,
       "category": "spells",
-      "name": "Poison Spell",
-      "from_level": 8,
-      "to_level": 13,
-      "cost": {
-        "dark_elixir": 890000
-      },
-      "cost_text": "890,000 DE",
-      "build_time": "39 days, 4:00:00",
-      "build_seconds": 3384000,
-      "reason": "one of your longest builds at 39 days, 4:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 5,
-      "category": "spells",
       "name": "Healing Spell",
       "from_level": 8,
       "to_level": 13,
@@ -85,7 +71,7 @@
       "reason": "one of your longest builds at 39 days, start early to reach max sooner"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "category": "spells",
       "name": "Lightning Spell",
       "from_level": 9,
@@ -97,6 +83,20 @@
       "build_time": "37 days",
       "build_seconds": 3196800,
       "reason": "one of your longest builds at 37 days, start early to reach max sooner"
+    },
+    {
+      "rank": 6,
+      "category": "spells",
+      "name": "Poison Spell",
+      "from_level": 9,
+      "to_level": 13,
+      "cost": {
+        "dark_elixir": 755000
+      },
+      "cost_text": "755,000 DE",
+      "build_time": "32 days, 4:00:00",
+      "build_seconds": 2779200,
+      "reason": "one of your longest builds at 32 days, 4:00:00, start early to reach max sooner"
     },
     {
       "rank": 7,
@@ -1045,7 +1045,7 @@
     {
       "rank": 74,
       "category": "equipment",
-      "name": "Giant Gauntlet",
+      "name": "Lavaloon Puppet",
       "from_level": 15,
       "to_level": 27,
       "cost": {
@@ -1061,22 +1061,6 @@
     {
       "rank": 75,
       "category": "equipment",
-      "name": "Lavaloon Puppet",
-      "from_level": 15,
-      "to_level": 27,
-      "cost": {
-        "shiny_ore": 36600,
-        "glowy_ore": 2400,
-        "starry_ore": 420
-      },
-      "cost_text": "36,600 shiny, 2,400 glowy, 420 starry",
-      "build_time": "no build time",
-      "build_seconds": 0,
-      "reason": "no build time, a pure resource sink, slot in when a builder is free"
-    },
-    {
-      "rank": 76,
-      "category": "equipment",
       "name": "Frozen Arrow",
       "from_level": 16,
       "to_level": 27,
@@ -1086,6 +1070,22 @@
         "starry_ore": 420
       },
       "cost_text": "34,100 shiny, 2,400 glowy, 420 starry",
+      "build_time": "no build time",
+      "build_seconds": 0,
+      "reason": "no build time, a pure resource sink, slot in when a builder is free"
+    },
+    {
+      "rank": 76,
+      "category": "equipment",
+      "name": "Giant Gauntlet",
+      "from_level": 17,
+      "to_level": 27,
+      "cost": {
+        "shiny_ore": 31500,
+        "glowy_ore": 2400,
+        "starry_ore": 420
+      },
+      "cost_text": "31,500 shiny, 2,400 glowy, 420 starry",
       "build_time": "no build time",
       "build_seconds": 0,
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
