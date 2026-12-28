@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-28T15:38:10.000170+00:00",
+  "captured_at": "2026-12-28T23:10:49.810212+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,14 +17790,14 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 19,
-      "trophies": 0,
+      "trophies": 15,
       "best_trophies": 4909,
-      "war_stars": 752,
+      "war_stars": 758,
       "attack_wins": 0,
       "defense_wins": 0,
       "donations": 94,
-      "received": 0,
-      "offense_completion_pct": 88.5,
+      "received": 115,
+      "offense_completion_pct": 88.6,
       "rush": {
         "score": 3.6,
         "band": "not rushed",
@@ -17841,17 +17841,17 @@
         ]
       },
       "completion": {
-        "heroes": 92.4,
+        "heroes": 92.5,
         "troops": 87.3,
         "spells": 78.2,
         "pets": 76.9,
-        "equipment": 69.4,
-        "defenses": 100.0,
-        "resources": 88.5,
+        "equipment": 70.5,
+        "defenses": 97.2,
+        "resources": 89.2,
         "army": 100.0,
-        "traps": 73.9,
+        "traps": 81.3,
         "guardians": 100.0,
-        "walls": 100.0
+        "walls": 98.4
       },
       "items": [
         {
@@ -17908,7 +17908,7 @@
         {
           "category": "heroes",
           "name": "Dragon Duke",
-          "level": 25,
+          "level": 26,
           "max": 30,
           "is_max": false,
           "cost": {},
@@ -19125,11 +19125,13 @@
         {
           "category": "equipment",
           "name": "Stick Horse",
-          "level": 1,
+          "level": 11,
           "max": 27,
           "is_max": false,
           "cost": {
-            "shiny_ore": 120
+            "shiny_ore": 2100,
+            "glowy_ore": 400,
+            "starry_ore": 20
           },
           "seconds": 0
         },
@@ -19144,21 +19146,23 @@
         },
         {
           "category": "defenses",
-          "name": "Archer Tower",
-          "level": 21,
-          "max": 21,
+          "name": "Multi-Gear Tower",
+          "level": 3,
+          "max": 3,
           "is_max": true,
           "cost": {},
           "seconds": 0
         },
         {
           "category": "defenses",
-          "name": "Archer Tower",
-          "level": 21,
-          "max": 21,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
+          "name": "Air Defense",
+          "level": 4,
+          "max": 16,
+          "is_max": false,
+          "cost": {
+            "gold": 800000
+          },
+          "seconds": 64800
         },
         {
           "category": "defenses",
@@ -19381,24 +19385,6 @@
           "name": "Bomb Tower",
           "level": 13,
           "max": 13,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "defenses",
-          "name": "Scattershot",
-          "level": 6,
-          "max": 6,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "defenses",
-          "name": "Scattershot",
-          "level": 6,
-          "max": 6,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19426,15 +19412,6 @@
           "name": "Monolith",
           "level": 4,
           "max": 4,
-          "is_max": true,
-          "cost": {},
-          "seconds": 0
-        },
-        {
-          "category": "defenses",
-          "name": "Multi-Gear Tower",
-          "level": 3,
-          "max": 3,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19540,28 +19517,6 @@
         },
         {
           "category": "resources",
-          "name": "Gold Storage",
-          "level": 18,
-          "max": 19,
-          "is_max": false,
-          "cost": {
-            "elixir": 18000000
-          },
-          "seconds": 1080000
-        },
-        {
-          "category": "resources",
-          "name": "Gold Storage",
-          "level": 18,
-          "max": 19,
-          "is_max": false,
-          "cost": {
-            "elixir": 18000000
-          },
-          "seconds": 1080000
-        },
-        {
-          "category": "resources",
           "name": "Elixir Collector",
           "level": 14,
           "max": 17,
@@ -19753,13 +19708,29 @@
         {
           "category": "resources",
           "name": "Gold Storage",
-          "level": 18,
+          "level": 19,
           "max": 19,
-          "is_max": false,
-          "cost": {
-            "elixir": 18000000
-          },
-          "seconds": 1080000
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
+        },
+        {
+          "category": "resources",
+          "name": "Gold Storage",
+          "level": 19,
+          "max": 19,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
+        },
+        {
+          "category": "resources",
+          "name": "Gold Storage",
+          "level": 19,
+          "max": 19,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "resources",
@@ -19814,9 +19785,9 @@
         },
         {
           "category": "army",
-          "name": "Spell Factory",
-          "level": 9,
-          "max": 9,
+          "name": "Clan Castle",
+          "level": 14,
+          "max": 14,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19877,9 +19848,9 @@
         },
         {
           "category": "army",
-          "name": "Clan Castle",
-          "level": 14,
-          "max": 14,
+          "name": "Spell Factory",
+          "level": 9,
+          "max": 9,
           "is_max": true,
           "cost": {},
           "seconds": 0
@@ -19996,17 +19967,6 @@
         {
           "category": "traps",
           "name": "Bomb",
-          "level": 9,
-          "max": 14,
-          "is_max": false,
-          "cost": {
-            "gold": 1300000
-          },
-          "seconds": 86400
-        },
-        {
-          "category": "traps",
-          "name": "Bomb",
           "level": 10,
           "max": 14,
           "is_max": false,
@@ -20028,146 +19988,160 @@
         },
         {
           "category": "traps",
-          "name": "Spring Trap",
-          "level": 6,
-          "max": 13,
+          "name": "Bomb",
+          "level": 10,
+          "max": 14,
           "is_max": false,
           "cost": {
-            "gold": 1700000
+            "gold": 2500000
           },
-          "seconds": 86400
+          "seconds": 172800
         },
         {
           "category": "traps",
           "name": "Spring Trap",
-          "level": 6,
+          "level": 2,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 1700000
+            "gold": 240000
           },
-          "seconds": 86400
+          "seconds": 14400
         },
         {
           "category": "traps",
           "name": "Spring Trap",
-          "level": 6,
+          "level": 10,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 1700000
+            "gold": 6000000
           },
-          "seconds": 86400
+          "seconds": 388800
         },
         {
           "category": "traps",
           "name": "Spring Trap",
-          "level": 6,
+          "level": 10,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 1700000
+            "gold": 6000000
           },
-          "seconds": 86400
+          "seconds": 388800
         },
         {
           "category": "traps",
           "name": "Spring Trap",
-          "level": 6,
+          "level": 10,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 1700000
+            "gold": 6000000
           },
-          "seconds": 86400
+          "seconds": 388800
         },
         {
           "category": "traps",
           "name": "Spring Trap",
-          "level": 7,
+          "level": 10,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 2000000
+            "gold": 6000000
           },
-          "seconds": 129600
+          "seconds": 388800
         },
         {
           "category": "traps",
           "name": "Spring Trap",
-          "level": 7,
+          "level": 10,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 2000000
+            "gold": 6000000
           },
-          "seconds": 129600
+          "seconds": 388800
         },
         {
           "category": "traps",
           "name": "Spring Trap",
-          "level": 7,
+          "level": 11,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 2000000
+            "gold": 13000000
           },
-          "seconds": 129600
+          "seconds": 820800
         },
         {
           "category": "traps",
           "name": "Spring Trap",
-          "level": 7,
+          "level": 11,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 2000000
+            "gold": 13000000
           },
-          "seconds": 129600
+          "seconds": 820800
+        },
+        {
+          "category": "traps",
+          "name": "Spring Trap",
+          "level": 11,
+          "max": 13,
+          "is_max": false,
+          "cost": {
+            "gold": 13000000
+          },
+          "seconds": 820800
+        },
+        {
+          "category": "traps",
+          "name": "Spring Trap",
+          "level": 11,
+          "max": 13,
+          "is_max": false,
+          "cost": {
+            "gold": 13000000
+          },
+          "seconds": 820800
         },
         {
           "category": "traps",
           "name": "Giant Bomb",
-          "level": 10,
+          "level": 11,
           "max": 11,
-          "is_max": false,
-          "cost": {
-            "gold": 10000000
-          },
-          "seconds": 432000
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "traps",
           "name": "Giant Bomb",
-          "level": 10,
+          "level": 11,
           "max": 11,
-          "is_max": false,
-          "cost": {
-            "gold": 10000000
-          },
-          "seconds": 432000
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "traps",
           "name": "Giant Bomb",
-          "level": 10,
+          "level": 11,
           "max": 11,
-          "is_max": false,
-          "cost": {
-            "gold": 10000000
-          },
-          "seconds": 432000
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "traps",
           "name": "Giant Bomb",
-          "level": 10,
+          "level": 11,
           "max": 11,
-          "is_max": false,
-          "cost": {
-            "gold": 10000000
-          },
-          "seconds": 432000
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "traps",
@@ -20208,13 +20182,13 @@
         {
           "category": "traps",
           "name": "Air Bomb",
-          "level": 5,
+          "level": 9,
           "max": 13,
           "is_max": false,
           "cost": {
-            "gold": 800000
+            "gold": 3000000
           },
-          "seconds": 43200
+          "seconds": 172800
         },
         {
           "category": "traps",
@@ -20410,13 +20384,11 @@
         {
           "category": "traps",
           "name": "Skeleton Trap",
-          "level": 4,
+          "level": 5,
           "max": 5,
-          "is_max": false,
-          "cost": {
-            "gold": 18000000
-          },
-          "seconds": 604800
+          "is_max": true,
+          "cost": {},
+          "seconds": 0
         },
         {
           "category": "traps",
@@ -20465,17 +20437,51 @@
         },
         {
           "category": "walls",
-          "name": "Wall lvl 19 x325",
+          "name": "Wall lvl 14 x7",
+          "level": 14,
+          "max": 19,
+          "is_max": false,
+          "cost": {
+            "gold": 21000000
+          },
+          "seconds": 0,
+          "count": 7
+        },
+        {
+          "category": "walls",
+          "name": "Wall lvl 15 x18",
+          "level": 15,
+          "max": 19,
+          "is_max": false,
+          "cost": {
+            "gold": 72000000
+          },
+          "seconds": 0,
+          "count": 18
+        },
+        {
+          "category": "walls",
+          "name": "Wall lvl 19 x324",
           "level": 19,
           "max": 19,
           "is_max": true,
           "cost": {},
           "seconds": 0,
-          "count": 325
+          "count": 324
+        },
+        {
+          "category": "walls",
+          "name": "Wall lvl 20 x1",
+          "level": 20,
+          "max": 19,
+          "is_max": true,
+          "cost": {},
+          "seconds": 0,
+          "count": 1
         }
       ],
       "ranked": {
-        "trophies": 0,
+        "trophies": 15,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20491,7 +20497,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "3d 16h",
+          "ends_in": "3d 8h",
           "active": true
         },
         "scheduled": [
@@ -20499,25 +20505,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "3d 16h"
+            "starts_in": "3d 8h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "24d 16h"
+            "starts_in": "24d 8h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "3d 16h"
+            "starts_in": "3d 8h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "3d 15h"
+            "starts_in": "3d 7h"
           }
         ],
         "raid_weekend": {
@@ -21351,6 +21357,44 @@
           "destruction": "90",
           "is_fresh": "False",
           "duration_sec": "156"
+        },
+        {
+          "date_seen": "2026-12-28",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "In War",
+          "war_id": "#9GU0UC9J_vs_#LCRQY0QR_2026-12-2904:15:47",
+          "opponent_clan": "andalazt fc",
+          "team_size": "15",
+          "attack_order": "31",
+          "attacker_th": "19",
+          "defender_tag": "#R8GR8LJ92",
+          "defender_name": "Sir. Abim 2nd",
+          "defender_th": "11",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "False",
+          "duration_sec": "77"
+        },
+        {
+          "date_seen": "2026-12-28",
+          "player_tag": "#8P88Q0GLQ",
+          "player_name": "the dark LORD",
+          "war_type": "random",
+          "war_state": "In War",
+          "war_id": "#9GU0UC9J_vs_#LCRQY0QR_2026-12-2904:15:47",
+          "opponent_clan": "andalazt fc",
+          "team_size": "15",
+          "attack_order": "32",
+          "attacker_th": "19",
+          "defender_tag": "#GVJ90P88J",
+          "defender_name": "Bryan ILmI Cold",
+          "defender_th": "14",
+          "stars": "3",
+          "destruction": "100",
+          "is_fresh": "False",
+          "duration_sec": "89"
         },
         {
           "date_seen": "2026-07-19",
