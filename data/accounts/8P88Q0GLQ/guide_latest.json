@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1283 days, 8:00:00",
+  "total_build_time_one_builder": "1274 days, 8:00:00",
   "total_cost": {
     "dark_elixir": 8696000,
-    "elixir": 467400000,
+    "elixir": 457400000,
     "gold": 1071300000,
-    "shiny_ore": 552920,
+    "shiny_ore": 547820,
     "glowy_ore": 41300,
     "starry_ore": 3600
   },
-  "total_cost_text": "1,071,300,000 gold, 467,400,000 elixir, 8,696,000 DE, 552,920 shiny, 41,300 glowy, 3,600 starry",
+  "total_cost_text": "1,071,300,000 gold, 457,400,000 elixir, 8,696,000 DE, 547,820 shiny, 41,300 glowy, 3,600 starry",
   "items": [
     {
       "rank": 1,
@@ -422,20 +422,6 @@
     },
     {
       "rank": 30,
-      "category": "troops",
-      "name": "Troop Launcher",
-      "from_level": 2,
-      "to_level": 4,
-      "cost": {
-        "elixir": 27000000
-      },
-      "cost_text": "27,000,000 elixir",
-      "build_time": "18 days",
-      "build_seconds": 1555200,
-      "reason": "one of your longest builds at 18 days, start early to reach max sooner"
-    },
-    {
-      "rank": 31,
       "category": "pets",
       "name": "Diggy",
       "from_level": 7,
@@ -447,6 +433,20 @@
       "build_time": "18 days",
       "build_seconds": 1555200,
       "reason": "one of your longest builds at 18 days, start early to reach max sooner"
+    },
+    {
+      "rank": 31,
+      "category": "traps",
+      "name": "Air Bomb",
+      "from_level": 10,
+      "to_level": 13,
+      "cost": {
+        "gold": 29500000
+      },
+      "cost_text": "29,500,000 gold",
+      "build_time": "17 days, 12:00:00",
+      "build_seconds": 1512000,
+      "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 32,
@@ -521,13 +521,13 @@
     {
       "rank": 37,
       "category": "traps",
-      "name": "Air Bomb",
+      "name": "Bomb",
       "from_level": 10,
-      "to_level": 13,
+      "to_level": 14,
       "cost": {
-        "gold": 29500000
+        "gold": 29000000
       },
-      "cost_text": "29,500,000 gold",
+      "cost_text": "29,000,000 gold",
       "build_time": "17 days, 12:00:00",
       "build_seconds": 1512000,
       "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
@@ -548,20 +548,6 @@
     },
     {
       "rank": 39,
-      "category": "traps",
-      "name": "Bomb",
-      "from_level": 10,
-      "to_level": 14,
-      "cost": {
-        "gold": 29000000
-      },
-      "cost_text": "29,000,000 gold",
-      "build_time": "17 days, 12:00:00",
-      "build_seconds": 1512000,
-      "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 40,
       "category": "pets",
       "name": "Poison Lizard",
       "from_level": 13,
@@ -575,7 +561,7 @@
       "reason": "one of your longest builds at 16 days, start early to reach max sooner"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "category": "resources",
       "name": "Dark Elixir Drill",
       "from_level": 6,
@@ -589,7 +575,7 @@
       "reason": "one of your longest builds at 15 days, 6:00:00, start early to reach max sooner"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "category": "traps",
       "name": "Air Bomb",
       "from_level": 11,
@@ -601,6 +587,20 @@
       "build_time": "14 days, 12:00:00",
       "build_seconds": 1252800,
       "reason": "one of your longest builds at 14 days, 12:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 42,
+      "category": "resources",
+      "name": "Dark Elixir Drill",
+      "from_level": 7,
+      "to_level": 11,
+      "cost": {
+        "elixir": 23400000
+      },
+      "cost_text": "23,400,000 elixir",
+      "build_time": "13 days, 12:00:00",
+      "build_seconds": 1166400,
+      "reason": "one of your longest builds at 13 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 43,
@@ -619,16 +619,16 @@
     {
       "rank": 44,
       "category": "resources",
-      "name": "Dark Elixir Drill",
-      "from_level": 7,
-      "to_level": 11,
+      "name": "Gold Storage",
+      "from_level": 18,
+      "to_level": 19,
       "cost": {
-        "elixir": 23400000
+        "elixir": 18000000
       },
-      "cost_text": "23,400,000 elixir",
-      "build_time": "13 days, 12:00:00",
-      "build_seconds": 1166400,
-      "reason": "one of your longest builds at 13 days, 12:00:00, start early to reach max sooner"
+      "cost_text": "18,000,000 elixir",
+      "build_time": "12 days, 12:00:00",
+      "build_seconds": 1080000,
+      "reason": "one of your longest builds at 12 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 45,
@@ -660,17 +660,17 @@
     },
     {
       "rank": 47,
-      "category": "resources",
-      "name": "Gold Storage",
-      "from_level": 18,
-      "to_level": 19,
+      "category": "troops",
+      "name": "Troop Launcher",
+      "from_level": 3,
+      "to_level": 4,
       "cost": {
-        "elixir": 18000000
+        "elixir": 17000000
       },
-      "cost_text": "18,000,000 elixir",
-      "build_time": "12 days, 12:00:00",
-      "build_seconds": 1080000,
-      "reason": "one of your longest builds at 12 days, 12:00:00, start early to reach max sooner"
+      "cost_text": "17,000,000 elixir",
+      "build_time": "9 days",
+      "build_seconds": 777600,
+      "reason": "one of your longest builds at 9 days, start early to reach max sooner"
     },
     {
       "rank": 48,
@@ -1045,22 +1045,6 @@
     {
       "rank": 74,
       "category": "equipment",
-      "name": "Lavaloon Puppet",
-      "from_level": 15,
-      "to_level": 27,
-      "cost": {
-        "shiny_ore": 36600,
-        "glowy_ore": 2400,
-        "starry_ore": 420
-      },
-      "cost_text": "36,600 shiny, 2,400 glowy, 420 starry",
-      "build_time": "no build time",
-      "build_seconds": 0,
-      "reason": "no build time, a pure resource sink, slot in when a builder is free"
-    },
-    {
-      "rank": 75,
-      "category": "equipment",
       "name": "Frozen Arrow",
       "from_level": 16,
       "to_level": 27,
@@ -1075,9 +1059,25 @@
       "reason": "no build time, a pure resource sink, slot in when a builder is free"
     },
     {
-      "rank": 76,
+      "rank": 75,
       "category": "equipment",
       "name": "Giant Gauntlet",
+      "from_level": 17,
+      "to_level": 27,
+      "cost": {
+        "shiny_ore": 31500,
+        "glowy_ore": 2400,
+        "starry_ore": 420
+      },
+      "cost_text": "31,500 shiny, 2,400 glowy, 420 starry",
+      "build_time": "no build time",
+      "build_seconds": 0,
+      "reason": "no build time, a pure resource sink, slot in when a builder is free"
+    },
+    {
+      "rank": 76,
+      "category": "equipment",
+      "name": "Lavaloon Puppet",
       "from_level": 17,
       "to_level": 27,
       "cost": {

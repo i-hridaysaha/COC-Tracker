@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 320,
+    "trophies": 0,
     "best_trophies": 4909,
     "war_stars": 752,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 3918,
-    "received": 1454
+    "donations": 94,
+    "received": 0
   },
   "ranked": {
-    "trophies": 320,
+    "trophies": 0,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -31,25 +31,18 @@
   },
   "completion": {
     "heroes": 92.4,
-    "troops": 85.4,
+    "troops": 87.3,
     "spells": 78.2,
     "pets": 76.9,
-    "equipment": 69.2
+    "equipment": 69.4
   },
-  "offense_completion_pct": 87.8,
-  "total_levels_remaining": 452,
+  "offense_completion_pct": 88.5,
+  "total_levels_remaining": 441,
   "rush_risk": {
-    "score": 5.1,
-    "band": "slightly rushed",
-    "levels_behind_prev_th": 46,
+    "score": 3.6,
+    "band": "not rushed",
+    "levels_behind_prev_th": 32,
     "worst_offenders": [
-      {
-        "name": "Super Wizard",
-        "level": 1,
-        "prev_th_max": 14,
-        "behind": 13,
-        "category": "troops"
-      },
       {
         "name": "Barbarian King",
         "level": 101,
@@ -77,6 +70,13 @@
         "prev_th_max": 5,
         "behind": 3,
         "category": "troops"
+      },
+      {
+        "name": "Poison Spell",
+        "level": 9,
+        "prev_th_max": 12,
+        "behind": 3,
+        "category": "spells"
       }
     ]
   },
@@ -124,17 +124,11 @@
     "troops": {
       "category": "troops",
       "items_counted": 47,
-      "current_total": 350,
-      "max_total": 410,
-      "levels_remaining": 60,
-      "completion_pct": 85.4,
+      "current_total": 351,
+      "max_total": 402,
+      "levels_remaining": 51,
+      "completion_pct": 87.3,
       "biggest_gaps": [
-        {
-          "name": "Super Wizard",
-          "level": 1,
-          "max": 11,
-          "remaining": 10
-        },
         {
           "name": "Druid",
           "level": 3,
@@ -155,6 +149,12 @@
         },
         {
           "name": "Barch Squad",
+          "level": 1,
+          "max": 3,
+          "remaining": 2
+        },
+        {
+          "name": "Giant Wizard Squad",
           "level": 1,
           "max": 3,
           "remaining": 2
@@ -244,10 +244,10 @@
     "equipment": {
       "category": "equipment",
       "items_counted": 42,
-      "current_total": 639,
+      "current_total": 641,
       "max_total": 924,
-      "levels_remaining": 285,
-      "completion_pct": 69.2,
+      "levels_remaining": 283,
+      "completion_pct": 69.4,
       "biggest_gaps": [
         {
           "name": "Dark Crown",
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2026-12-27T12:41:38.493988+00:00",
+  "captured_at": "2026-12-28T15:38:11.267365+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
@@ -291,24 +291,24 @@
     "base": {
       "cost": {
         "dark_elixir": 8696000,
-        "elixir": 271500000,
-        "shiny_ore": 552920,
+        "elixir": 261500000,
+        "shiny_ore": 547820,
         "glowy_ore": 41300,
         "starry_ore": 3600
       },
-      "build_seconds": 42998400,
-      "build_time_one_builder": "497d 16h"
+      "build_seconds": 42220800,
+      "build_time_one_builder": "488d 16h"
     },
     "adjusted": {
       "cost": {
         "dark_elixir": 8696000,
-        "elixir": 271500000,
-        "shiny_ore": 552920,
+        "elixir": 261500000,
+        "shiny_ore": 547820,
         "glowy_ore": 41300,
         "starry_ore": 3600
       },
-      "build_seconds": 42998400,
-      "build_time_one_builder": "497d 16h"
+      "build_seconds": 42220800,
+      "build_time_one_builder": "488d 16h"
     },
     "by_category": {
       "heroes": {
@@ -321,10 +321,10 @@
       "troops": {
         "cost": {
           "dark_elixir": 487500,
-          "elixir": 88500000
+          "elixir": 78500000
         },
-        "build_seconds": 7084800,
-        "build_time": "82d"
+        "build_seconds": 6307200,
+        "build_time": "73d"
       },
       "spells": {
         "cost": {
@@ -343,7 +343,7 @@
       },
       "equipment": {
         "cost": {
-          "shiny_ore": 552920,
+          "shiny_ore": 547820,
           "glowy_ore": 41300,
           "starry_ore": 3600
         },

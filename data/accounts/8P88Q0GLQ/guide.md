@@ -2,7 +2,7 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1283 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 467,400,000 elixir, 8,696,000 DE, 552,920 shiny, 41,300 glowy, 3,600 starry.
+Total remaining: 1274 days, 8:00:00 of build time (one builder), 1,071,300,000 gold, 457,400,000 elixir, 8,696,000 DE, 547,820 shiny, 41,300 glowy, 3,600 starry.
 
 1. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
    _one of your longest builds at 62 days, start early to reach max sooner_
@@ -62,10 +62,10 @@ Total remaining: 1283 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _one of your longest builds at 18 days, 12:00:00, start early to reach max sooner_
 29. **Bomb** (traps) 9 → 14 — 30,300,000 gold, 18 days, 12:00:00
    _one of your longest builds at 18 days, 12:00:00, start early to reach max sooner_
-30. **Troop Launcher** (troops) 2 → 4 — 27,000,000 elixir, 18 days
+30. **Diggy** (pets) 7 → 15 — 510,000 DE, 18 days
    _one of your longest builds at 18 days, start early to reach max sooner_
-31. **Diggy** (pets) 7 → 15 — 510,000 DE, 18 days
-   _one of your longest builds at 18 days, start early to reach max sooner_
+31. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
+   _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 32. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 33. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
@@ -76,28 +76,28 @@ Total remaining: 1283 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 36. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
-37. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
+37. **Bomb** (traps) 10 → 14 — 29,000,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 38. **Bomb** (traps) 10 → 14 — 29,000,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
-39. **Bomb** (traps) 10 → 14 — 29,000,000 gold, 17 days, 12:00:00
-   _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
-40. **Poison Lizard** (pets) 13 → 15 — 500,000 DE, 16 days
+39. **Poison Lizard** (pets) 13 → 15 — 500,000 DE, 16 days
    _one of your longest builds at 16 days, start early to reach max sooner_
-41. **Dark Elixir Drill** (resources) 6 → 11 — 25,500,000 elixir, 15 days, 6:00:00
+40. **Dark Elixir Drill** (resources) 6 → 11 — 25,500,000 elixir, 15 days, 6:00:00
    _one of your longest builds at 15 days, 6:00:00, start early to reach max sooner_
-42. **Air Bomb** (traps) 11 → 13 — 24,500,000 gold, 14 days, 12:00:00
+41. **Air Bomb** (traps) 11 → 13 — 24,500,000 gold, 14 days, 12:00:00
    _one of your longest builds at 14 days, 12:00:00, start early to reach max sooner_
+42. **Dark Elixir Drill** (resources) 7 → 11 — 23,400,000 elixir, 13 days, 12:00:00
+   _one of your longest builds at 13 days, 12:00:00, start early to reach max sooner_
 43. **Dark Elixir Drill** (resources) 7 → 11 — 23,400,000 elixir, 13 days, 12:00:00
    _one of your longest builds at 13 days, 12:00:00, start early to reach max sooner_
-44. **Dark Elixir Drill** (resources) 7 → 11 — 23,400,000 elixir, 13 days, 12:00:00
-   _one of your longest builds at 13 days, 12:00:00, start early to reach max sooner_
+44. **Gold Storage** (resources) 18 → 19 — 18,000,000 elixir, 12 days, 12:00:00
+   _one of your longest builds at 12 days, 12:00:00, start early to reach max sooner_
 45. **Gold Storage** (resources) 18 → 19 — 18,000,000 elixir, 12 days, 12:00:00
    _one of your longest builds at 12 days, 12:00:00, start early to reach max sooner_
 46. **Gold Storage** (resources) 18 → 19 — 18,000,000 elixir, 12 days, 12:00:00
    _one of your longest builds at 12 days, 12:00:00, start early to reach max sooner_
-47. **Gold Storage** (resources) 18 → 19 — 18,000,000 elixir, 12 days, 12:00:00
-   _one of your longest builds at 12 days, 12:00:00, start early to reach max sooner_
+47. **Troop Launcher** (troops) 3 → 4 — 17,000,000 elixir, 9 days
+   _one of your longest builds at 9 days, start early to reach max sooner_
 48. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
    _one of your longest builds at 7 days, start early to reach max sooner_
 49. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
@@ -150,11 +150,11 @@ Total remaining: 1283 days, 8:00:00 of build time (one builder), 1,071,300,000 g
    _no build time, a pure resource sink, slot in when a builder is free_
 73. **Stick Horse** (equipment) 1 → 27 — 56,060 shiny, 3,720 glowy, 480 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-74. **Lavaloon Puppet** (equipment) 15 → 27 — 36,600 shiny, 2,400 glowy, 420 starry, no build time
+74. **Frozen Arrow** (equipment) 16 → 27 — 34,100 shiny, 2,400 glowy, 420 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-75. **Frozen Arrow** (equipment) 16 → 27 — 34,100 shiny, 2,400 glowy, 420 starry, no build time
+75. **Giant Gauntlet** (equipment) 17 → 27 — 31,500 shiny, 2,400 glowy, 420 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
-76. **Giant Gauntlet** (equipment) 17 → 27 — 31,500 shiny, 2,400 glowy, 420 starry, no build time
+76. **Lavaloon Puppet** (equipment) 17 → 27 — 31,500 shiny, 2,400 glowy, 420 starry, no build time
    _no build time, a pure resource sink, slot in when a builder is free_
 77. **Hog Rider Puppet** (equipment) 1 → 18 — 27,260 shiny, 1,920 glowy, no build time
    _no build time, a pure resource sink, slot in when a builder is free_

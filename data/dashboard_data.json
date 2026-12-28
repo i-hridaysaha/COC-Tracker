@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-27T12:41:37.588682+00:00",
+  "captured_at": "2026-12-28T15:38:10.000170+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,26 +17790,19 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 19,
-      "trophies": 320,
+      "trophies": 0,
       "best_trophies": 4909,
       "war_stars": 752,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 3918,
-      "received": 1454,
-      "offense_completion_pct": 87.8,
+      "donations": 94,
+      "received": 0,
+      "offense_completion_pct": 88.5,
       "rush": {
-        "score": 5.1,
-        "band": "slightly rushed",
-        "levels_behind_prev_th": 46,
+        "score": 3.6,
+        "band": "not rushed",
+        "levels_behind_prev_th": 32,
         "worst_offenders": [
-          {
-            "name": "Super Wizard",
-            "level": 1,
-            "prev_th_max": 14,
-            "behind": 13,
-            "category": "troops"
-          },
           {
             "name": "Barbarian King",
             "level": 101,
@@ -17837,15 +17830,22 @@
             "prev_th_max": 5,
             "behind": 3,
             "category": "troops"
+          },
+          {
+            "name": "Poison Spell",
+            "level": 9,
+            "prev_th_max": 12,
+            "behind": 3,
+            "category": "spells"
           }
         ]
       },
       "completion": {
         "heroes": 92.4,
-        "troops": 85.4,
+        "troops": 87.3,
         "spells": 78.2,
         "pets": 76.9,
-        "equipment": 69.2,
+        "equipment": 69.4,
         "defenses": 100.0,
         "resources": 88.5,
         "army": 100.0,
@@ -17927,16 +17927,6 @@
         },
         {
           "category": "troops",
-          "name": "Super Wizard",
-          "level": 1,
-          "max": 11,
-          "is_max": false,
-          "cost": {},
-          "seconds": 0,
-          "unknown_cost": true
-        },
-        {
-          "category": "troops",
           "name": "Ruin Witch",
           "level": 4,
           "max": 5,
@@ -17997,6 +17987,16 @@
         {
           "category": "troops",
           "name": "Balloon Squad",
+          "level": 1,
+          "max": 3,
+          "is_max": false,
+          "cost": {},
+          "seconds": 0,
+          "unknown_cost": true
+        },
+        {
+          "category": "troops",
+          "name": "Golem Witch Squad",
           "level": 1,
           "max": 3,
           "is_max": false,
@@ -18371,11 +18371,11 @@
         {
           "category": "troops",
           "name": "Troop Launcher",
-          "level": 2,
+          "level": 3,
           "max": 4,
           "is_max": false,
           "cost": {
-            "elixir": 10000000
+            "elixir": 17000000
           },
           "seconds": 777600
         },
@@ -19034,11 +19034,13 @@
         {
           "category": "equipment",
           "name": "Lavaloon Puppet",
-          "level": 15,
+          "level": 17,
           "max": 27,
           "is_max": false,
           "cost": {
-            "shiny_ore": 2500
+            "shiny_ore": 2700,
+            "glowy_ore": 600,
+            "starry_ore": 50
           },
           "seconds": 0
         },
@@ -20473,7 +20475,7 @@
         }
       ],
       "ranked": {
-        "trophies": 320,
+        "trophies": 0,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20489,7 +20491,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "4d 19h",
+          "ends_in": "3d 16h",
           "active": true
         },
         "scheduled": [
@@ -20497,33 +20499,33 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "4d 19h"
+            "starts_in": "3d 16h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
-            "active": true,
-            "ends_in": "19h 18m"
+            "active": false,
+            "starts_in": "24d 16h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "4d 19h"
+            "starts_in": "3d 16h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
-            "active": true,
-            "ends_in": "18h 18m"
+            "active": false,
+            "starts_in": "3d 15h"
           }
         ],
         "raid_weekend": {
           "source": "api",
-          "state": "ongoing",
+          "state": "ended",
           "start": "2026-12-25 07:00:00+00:00",
           "end": "2026-12-28 07:00:00+00:00",
-          "ends_in": "18h 18m",
+          "ends_in": null,
           "me": {
             "capital_resources_looted": 32770,
             "attacks_used": 6,
