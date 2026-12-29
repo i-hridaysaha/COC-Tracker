@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-28T23:10:49.810212+00:00",
+  "captured_at": "2026-12-29T14:34:31.228815+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,14 +17790,14 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 19,
-      "trophies": 15,
+      "trophies": 29,
       "best_trophies": 4909,
       "war_stars": 758,
       "attack_wins": 0,
       "defense_wins": 0,
       "donations": 94,
       "received": 115,
-      "offense_completion_pct": 88.6,
+      "offense_completion_pct": 88.7,
       "rush": {
         "score": 3.6,
         "band": "not rushed",
@@ -17841,7 +17841,7 @@
         ]
       },
       "completion": {
-        "heroes": 92.5,
+        "heroes": 92.7,
         "troops": 87.3,
         "spells": 78.2,
         "pets": 76.9,
@@ -17908,7 +17908,7 @@
         {
           "category": "heroes",
           "name": "Dragon Duke",
-          "level": 26,
+          "level": 27,
           "max": 30,
           "is_max": false,
           "cost": {},
@@ -20481,7 +20481,7 @@
         }
       ],
       "ranked": {
-        "trophies": 15,
+        "trophies": 29,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20497,7 +20497,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "3d 8h",
+          "ends_in": "2d 17h",
           "active": true
         },
         "scheduled": [
@@ -20505,25 +20505,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "3d 8h"
+            "starts_in": "2d 17h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "24d 8h"
+            "starts_in": "23d 17h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "3d 8h"
+            "starts_in": "2d 17h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "3d 7h"
+            "starts_in": "2d 16h"
           }
         ],
         "raid_weekend": {
