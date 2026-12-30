@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-29T14:34:31.228815+00:00",
+  "captured_at": "2026-12-30T13:41:33.541438+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,14 +17790,14 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 19,
-      "trophies": 29,
+      "trophies": 72,
       "best_trophies": 4909,
       "war_stars": 758,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 94,
+      "donations": 275,
       "received": 115,
-      "offense_completion_pct": 88.7,
+      "offense_completion_pct": 88.8,
       "rush": {
         "score": 3.6,
         "band": "not rushed",
@@ -17842,7 +17842,7 @@
       },
       "completion": {
         "heroes": 92.7,
-        "troops": 87.3,
+        "troops": 87.6,
         "spells": 78.2,
         "pets": 76.9,
         "equipment": 70.5,
@@ -18156,12 +18156,11 @@
         {
           "category": "troops",
           "name": "Root Rider",
-          "level": 4,
+          "level": 5,
           "max": 5,
-          "is_max": false,
+          "is_max": true,
           "cost": {},
-          "seconds": 0,
-          "unknown_cost": true
+          "seconds": 0
         },
         {
           "category": "troops",
@@ -20481,7 +20480,7 @@
         }
       ],
       "ranked": {
-        "trophies": 29,
+        "trophies": 72,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20497,7 +20496,7 @@
           "source": "api",
           "season_start": "2026-12-01 08:00:00+00:00",
           "season_end": "2027-01-01 08:00:00+00:00",
-          "ends_in": "2d 17h",
+          "ends_in": "1d 18h",
           "active": true
         },
         "scheduled": [
@@ -20505,25 +20504,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "2d 17h"
+            "starts_in": "1d 18h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "23d 17h"
+            "starts_in": "22d 18h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 17h"
+            "starts_in": "1d 18h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": false,
-            "starts_in": "2d 16h"
+            "starts_in": "1d 17h"
           }
         ],
         "raid_weekend": {
