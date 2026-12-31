@@ -1,7 +1,7 @@
 {
   "war_id": "#9GU0UC9J_vs_#2QVVGLJ2_2026-12-3110:43:27",
   "war_type": "random",
-  "state": "In War",
+  "state": "War Ended",
   "opponent_clan": "The night fury",
   "team_size": 15,
   "attacks_per_member": 2,
@@ -10,13 +10,52 @@
     "name": "the dark LORD",
     "town_hall": 19,
     "map_position": 4,
-    "stars_earned": 0,
-    "attacks_used": 0
+    "stars_earned": 4,
+    "attacks_used": 2
   },
-  "attacks": [],
+  "attacks": [
+    {
+      "date_seen": "2026-12-31",
+      "player_tag": "#8P88Q0GLQ",
+      "player_name": "the dark LORD",
+      "war_type": "random",
+      "war_state": "War Ended",
+      "war_id": "#9GU0UC9J_vs_#2QVVGLJ2_2026-12-3110:43:27",
+      "opponent_clan": "The night fury",
+      "team_size": 15,
+      "attack_order": 26,
+      "attacker_th": 19,
+      "defender_tag": "#9PQJRC0LY",
+      "defender_name": "Honey",
+      "defender_th": 19,
+      "stars": 1,
+      "destruction": 56,
+      "is_fresh": true,
+      "duration_sec": 91
+    },
+    {
+      "date_seen": "2026-12-31",
+      "player_tag": "#8P88Q0GLQ",
+      "player_name": "the dark LORD",
+      "war_type": "random",
+      "war_state": "War Ended",
+      "war_id": "#9GU0UC9J_vs_#2QVVGLJ2_2026-12-3110:43:27",
+      "opponent_clan": "The night fury",
+      "team_size": 15,
+      "attack_order": 38,
+      "attacker_th": 19,
+      "defender_tag": "#LQU02JG90",
+      "defender_name": "Aryan",
+      "defender_th": 11,
+      "stars": 3,
+      "destruction": 100,
+      "is_fresh": false,
+      "duration_sec": 77
+    }
+  ],
   "defended": {
-    "times_defended": 0,
-    "worst_defense_stars": null,
-    "worst_defense_destruction": null
+    "times_defended": 1,
+    "worst_defense_stars": 2,
+    "worst_defense_destruction": 59
   }
 }

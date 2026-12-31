@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1220 days, 4:00:00",
+  "total_build_time_one_builder": "1212 days, 4:00:00",
   "total_cost": {
-    "dark_elixir": 8696000,
+    "dark_elixir": 8456000,
     "gold": 1696940000,
     "elixir": 403400000,
     "shiny_ore": 537360,
     "glowy_ore": 40980,
     "starry_ore": 3590
   },
-  "total_cost_text": "1,696,940,000 gold, 403,400,000 elixir, 8,696,000 DE, 537,360 shiny, 40,980 glowy, 3,590 starry",
+  "total_cost_text": "1,696,940,000 gold, 403,400,000 elixir, 8,456,000 DE, 537,360 shiny, 40,980 glowy, 3,590 starry",
   "items": [
     {
       "rank": 1,
@@ -576,20 +576,6 @@
     },
     {
       "rank": 41,
-      "category": "pets",
-      "name": "Poison Lizard",
-      "from_level": 13,
-      "to_level": 15,
-      "cost": {
-        "dark_elixir": 500000
-      },
-      "cost_text": "500,000 DE",
-      "build_time": "16 days",
-      "build_seconds": 1382400,
-      "reason": "one of your longest builds at 16 days, start early to reach max sooner"
-    },
-    {
-      "rank": 42,
       "category": "resources",
       "name": "Dark Elixir Drill",
       "from_level": 6,
@@ -603,7 +589,7 @@
       "reason": "one of your longest builds at 15 days, 6:00:00, start early to reach max sooner"
     },
     {
-      "rank": 43,
+      "rank": 42,
       "category": "traps",
       "name": "Air Bomb",
       "from_level": 11,
@@ -615,6 +601,20 @@
       "build_time": "14 days, 12:00:00",
       "build_seconds": 1252800,
       "reason": "one of your longest builds at 14 days, 12:00:00, start early to reach max sooner"
+    },
+    {
+      "rank": 43,
+      "category": "resources",
+      "name": "Dark Elixir Drill",
+      "from_level": 7,
+      "to_level": 11,
+      "cost": {
+        "elixir": 23400000
+      },
+      "cost_text": "23,400,000 elixir",
+      "build_time": "13 days, 12:00:00",
+      "build_seconds": 1166400,
+      "reason": "one of your longest builds at 13 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 44,
@@ -632,20 +632,6 @@
     },
     {
       "rank": 45,
-      "category": "resources",
-      "name": "Dark Elixir Drill",
-      "from_level": 7,
-      "to_level": 11,
-      "cost": {
-        "elixir": 23400000
-      },
-      "cost_text": "23,400,000 elixir",
-      "build_time": "13 days, 12:00:00",
-      "build_seconds": 1166400,
-      "reason": "one of your longest builds at 13 days, 12:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 46,
       "category": "troops",
       "name": "Troop Launcher",
       "from_level": 3,
@@ -657,6 +643,20 @@
       "build_time": "9 days",
       "build_seconds": 777600,
       "reason": "one of your longest builds at 9 days, start early to reach max sooner"
+    },
+    {
+      "rank": 46,
+      "category": "pets",
+      "name": "Poison Lizard",
+      "from_level": 14,
+      "to_level": 15,
+      "cost": {
+        "dark_elixir": 260000
+      },
+      "cost_text": "260,000 DE",
+      "build_time": "8 days",
+      "build_seconds": 691200,
+      "reason": "one of your longest builds at 8 days, start early to reach max sooner"
     },
     {
       "rank": 47,

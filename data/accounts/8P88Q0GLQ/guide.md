@@ -2,7 +2,7 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1220 days, 4:00:00 of build time (one builder), 1,696,940,000 gold, 403,400,000 elixir, 8,696,000 DE, 537,360 shiny, 40,980 glowy, 3,590 starry.
+Total remaining: 1212 days, 4:00:00 of build time (one builder), 1,696,940,000 gold, 403,400,000 elixir, 8,456,000 DE, 537,360 shiny, 40,980 glowy, 3,590 starry.
 
 1. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
    _one of your longest builds at 62 days, start early to reach max sooner_
@@ -84,18 +84,18 @@ Total remaining: 1220 days, 4:00:00 of build time (one builder), 1,696,940,000 g
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 40. **Bomb** (traps) 10 → 14 — 29,000,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
-41. **Poison Lizard** (pets) 13 → 15 — 500,000 DE, 16 days
-   _one of your longest builds at 16 days, start early to reach max sooner_
-42. **Dark Elixir Drill** (resources) 6 → 11 — 25,500,000 elixir, 15 days, 6:00:00
+41. **Dark Elixir Drill** (resources) 6 → 11 — 25,500,000 elixir, 15 days, 6:00:00
    _one of your longest builds at 15 days, 6:00:00, start early to reach max sooner_
-43. **Air Bomb** (traps) 11 → 13 — 24,500,000 gold, 14 days, 12:00:00
+42. **Air Bomb** (traps) 11 → 13 — 24,500,000 gold, 14 days, 12:00:00
    _one of your longest builds at 14 days, 12:00:00, start early to reach max sooner_
+43. **Dark Elixir Drill** (resources) 7 → 11 — 23,400,000 elixir, 13 days, 12:00:00
+   _one of your longest builds at 13 days, 12:00:00, start early to reach max sooner_
 44. **Dark Elixir Drill** (resources) 7 → 11 — 23,400,000 elixir, 13 days, 12:00:00
    _one of your longest builds at 13 days, 12:00:00, start early to reach max sooner_
-45. **Dark Elixir Drill** (resources) 7 → 11 — 23,400,000 elixir, 13 days, 12:00:00
-   _one of your longest builds at 13 days, 12:00:00, start early to reach max sooner_
-46. **Troop Launcher** (troops) 3 → 4 — 17,000,000 elixir, 9 days
+45. **Troop Launcher** (troops) 3 → 4 — 17,000,000 elixir, 9 days
    _one of your longest builds at 9 days, start early to reach max sooner_
+46. **Poison Lizard** (pets) 14 → 15 — 260,000 DE, 8 days
+   _one of your longest builds at 8 days, start early to reach max sooner_
 47. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
    _one of your longest builds at 7 days, start early to reach max sooner_
 48. **Skeleton Trap** (traps) 4 → 5 — 18,000,000 gold, 7 days
