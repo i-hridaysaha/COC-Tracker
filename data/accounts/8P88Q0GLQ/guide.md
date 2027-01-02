@@ -2,7 +2,7 @@
 
 **No event live.** Ranked to reach max in the least time: longest builds first.
 
-Total remaining: 1212 days, 4:00:00 of build time (one builder), 1,696,940,000 gold, 403,400,000 elixir, 8,456,000 DE, 537,360 shiny, 40,980 glowy, 3,590 starry.
+Total remaining: 1207 days, 4:00:00 of build time (one builder), 1,696,940,000 gold, 394,900,000 elixir, 8,456,000 DE, 537,360 shiny, 40,980 glowy, 3,590 starry.
 
 1. **Electro Owl** (pets) 6 → 15 — 1,485,000 DE, 62 days
    _one of your longest builds at 62 days, start early to reach max sooner_
@@ -40,20 +40,20 @@ Total remaining: 1212 days, 4:00:00 of build time (one builder), 1,696,940,000 g
    _one of your longest builds at 24 days, start early to reach max sooner_
 18. **Druid** (troops) 3 → 7 — 487,500 DE, 23 days
    _one of your longest builds at 23 days, start early to reach max sooner_
-19. **Battle Drill** (troops) 2 → 6 — 35,500,000 elixir, 22 days
-   _one of your longest builds at 22 days, start early to reach max sooner_
+19. **Spring Trap** (traps) 11 → 13 — 29,000,000 gold, 20 days, 12:00:00
+   _one of your longest builds at 20 days, 12:00:00, start early to reach max sooner_
 20. **Spring Trap** (traps) 11 → 13 — 29,000,000 gold, 20 days, 12:00:00
    _one of your longest builds at 20 days, 12:00:00, start early to reach max sooner_
 21. **Spring Trap** (traps) 11 → 13 — 29,000,000 gold, 20 days, 12:00:00
    _one of your longest builds at 20 days, 12:00:00, start early to reach max sooner_
 22. **Spring Trap** (traps) 11 → 13 — 29,000,000 gold, 20 days, 12:00:00
    _one of your longest builds at 20 days, 12:00:00, start early to reach max sooner_
-23. **Spring Trap** (traps) 11 → 13 — 29,000,000 gold, 20 days, 12:00:00
-   _one of your longest builds at 20 days, 12:00:00, start early to reach max sooner_
-24. **Air Bomb** (traps) 9 → 13 — 32,500,000 gold, 19 days, 12:00:00
+23. **Air Bomb** (traps) 9 → 13 — 32,500,000 gold, 19 days, 12:00:00
    _one of your longest builds at 19 days, 12:00:00, start early to reach max sooner_
-25. **Siege Barracks** (troops) 3 → 6 — 26,000,000 elixir, 19 days
+24. **Siege Barracks** (troops) 3 → 6 — 26,000,000 elixir, 19 days
    _one of your longest builds at 19 days, start early to reach max sooner_
+25. **Bomb** (traps) 9 → 14 — 30,300,000 gold, 18 days, 12:00:00
+   _one of your longest builds at 18 days, 12:00:00, start early to reach max sooner_
 26. **Bomb** (traps) 9 → 14 — 30,300,000 gold, 18 days, 12:00:00
    _one of your longest builds at 18 days, 12:00:00, start early to reach max sooner_
 27. **Bomb** (traps) 9 → 14 — 30,300,000 gold, 18 days, 12:00:00
@@ -62,10 +62,10 @@ Total remaining: 1212 days, 4:00:00 of build time (one builder), 1,696,940,000 g
    _one of your longest builds at 18 days, 12:00:00, start early to reach max sooner_
 29. **Bomb** (traps) 9 → 14 — 30,300,000 gold, 18 days, 12:00:00
    _one of your longest builds at 18 days, 12:00:00, start early to reach max sooner_
-30. **Bomb** (traps) 9 → 14 — 30,300,000 gold, 18 days, 12:00:00
-   _one of your longest builds at 18 days, 12:00:00, start early to reach max sooner_
-31. **Diggy** (pets) 7 → 15 — 510,000 DE, 18 days
+30. **Diggy** (pets) 7 → 15 — 510,000 DE, 18 days
    _one of your longest builds at 18 days, start early to reach max sooner_
+31. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
+   _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 32. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 33. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
@@ -76,14 +76,14 @@ Total remaining: 1212 days, 4:00:00 of build time (one builder), 1,696,940,000 g
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 36. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
-37. **Air Bomb** (traps) 10 → 13 — 29,500,000 gold, 17 days, 12:00:00
+37. **Bomb** (traps) 10 → 14 — 29,000,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 38. **Bomb** (traps) 10 → 14 — 29,000,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
 39. **Bomb** (traps) 10 → 14 — 29,000,000 gold, 17 days, 12:00:00
    _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
-40. **Bomb** (traps) 10 → 14 — 29,000,000 gold, 17 days, 12:00:00
-   _one of your longest builds at 17 days, 12:00:00, start early to reach max sooner_
+40. **Battle Drill** (troops) 3 → 6 — 27,000,000 elixir, 17 days
+   _one of your longest builds at 17 days, start early to reach max sooner_
 41. **Dark Elixir Drill** (resources) 6 → 11 — 25,500,000 elixir, 15 days, 6:00:00
    _one of your longest builds at 15 days, 6:00:00, start early to reach max sooner_
 42. **Air Bomb** (traps) 11 → 13 — 24,500,000 gold, 14 days, 12:00:00

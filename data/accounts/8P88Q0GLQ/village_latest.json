@@ -10,16 +10,16 @@
     "role": "Co-Leader"
   },
   "ladder": {
-    "trophies": 227,
+    "trophies": 252,
     "best_trophies": 4909,
     "war_stars": 762,
     "attack_wins": 0,
     "defense_wins": 0,
-    "donations": 544,
+    "donations": 604,
     "received": 170
   },
   "ranked": {
-    "trophies": 227,
+    "trophies": 252,
     "best_trophies": 4909,
     "attack_wins": 0,
     "defense_wins": 0,
@@ -31,17 +31,17 @@
   },
   "completion": {
     "heroes": 92.9,
-    "troops": 87.8,
+    "troops": 88.1,
     "spells": 78.2,
     "pets": 77.5,
     "equipment": 70.5
   },
-  "offense_completion_pct": 89.0,
-  "total_levels_remaining": 425,
+  "offense_completion_pct": 89.1,
+  "total_levels_remaining": 424,
   "rush_risk": {
-    "score": 3.6,
+    "score": 3.5,
     "band": "not rushed",
-    "levels_behind_prev_th": 32,
+    "levels_behind_prev_th": 31,
     "worst_offenders": [
       {
         "name": "Barbarian King",
@@ -65,16 +65,16 @@
         "category": "spells"
       },
       {
-        "name": "Battle Drill",
-        "level": 2,
-        "prev_th_max": 5,
-        "behind": 3,
-        "category": "troops"
-      },
-      {
         "name": "Poison Spell",
         "level": 9,
         "prev_th_max": 12,
+        "behind": 3,
+        "category": "spells"
+      },
+      {
+        "name": "Haste Spell",
+        "level": 4,
+        "prev_th_max": 7,
         "behind": 3,
         "category": "spells"
       }
@@ -124,10 +124,10 @@
     "troops": {
       "category": "troops",
       "items_counted": 47,
-      "current_total": 353,
+      "current_total": 354,
       "max_total": 402,
-      "levels_remaining": 49,
-      "completion_pct": 87.8,
+      "levels_remaining": 48,
+      "completion_pct": 88.1,
       "biggest_gaps": [
         {
           "name": "Druid",
@@ -136,13 +136,13 @@
           "remaining": 4
         },
         {
-          "name": "Battle Drill",
-          "level": 2,
+          "name": "Siege Barracks",
+          "level": 3,
           "max": 6,
-          "remaining": 4
+          "remaining": 3
         },
         {
-          "name": "Siege Barracks",
+          "name": "Battle Drill",
           "level": 3,
           "max": 6,
           "remaining": 3
@@ -282,7 +282,7 @@
       ]
     }
   },
-  "captured_at": "2027-01-01T14:31:00.112053+00:00",
+  "captured_at": "2027-01-02T13:02:21.024137+00:00",
   "upgrades": {
     "modifiers_applied": {
       "gold_pass_boost_pct": 0,
@@ -291,24 +291,24 @@
     "base": {
       "cost": {
         "dark_elixir": 8456000,
-        "elixir": 261500000,
+        "elixir": 253000000,
         "shiny_ore": 537360,
         "glowy_ore": 40980,
         "starry_ore": 3590
       },
-      "build_seconds": 41529600,
-      "build_time_one_builder": "480d 16h"
+      "build_seconds": 41097600,
+      "build_time_one_builder": "475d 16h"
     },
     "adjusted": {
       "cost": {
         "dark_elixir": 8456000,
-        "elixir": 261500000,
+        "elixir": 253000000,
         "shiny_ore": 537360,
         "glowy_ore": 40980,
         "starry_ore": 3590
       },
-      "build_seconds": 41529600,
-      "build_time_one_builder": "480d 16h"
+      "build_seconds": 41097600,
+      "build_time_one_builder": "475d 16h"
     },
     "by_category": {
       "heroes": {
@@ -321,10 +321,10 @@
       "troops": {
         "cost": {
           "dark_elixir": 487500,
-          "elixir": 78500000
+          "elixir": 70000000
         },
-        "build_seconds": 6307200,
-        "build_time": "73d"
+        "build_seconds": 5875200,
+        "build_time": "68d"
       },
       "spells": {
         "cost": {

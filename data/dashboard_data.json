@@ -1,5 +1,5 @@
 {
-  "captured_at": "2027-01-01T14:30:58.948828+00:00",
+  "captured_at": "2027-01-02T13:02:19.753161+00:00",
   "modifiers_default": {
     "gold_pass_boost_pct": 0,
     "events": []
@@ -17790,18 +17790,18 @@
       "tag": "#8P88Q0GLQ",
       "name": "the dark LORD",
       "town_hall": 19,
-      "trophies": 227,
+      "trophies": 252,
       "best_trophies": 4909,
       "war_stars": 762,
       "attack_wins": 0,
       "defense_wins": 0,
-      "donations": 544,
+      "donations": 604,
       "received": 170,
-      "offense_completion_pct": 89.0,
+      "offense_completion_pct": 89.1,
       "rush": {
-        "score": 3.6,
+        "score": 3.5,
         "band": "not rushed",
-        "levels_behind_prev_th": 32,
+        "levels_behind_prev_th": 31,
         "worst_offenders": [
           {
             "name": "Barbarian King",
@@ -17825,16 +17825,16 @@
             "category": "spells"
           },
           {
-            "name": "Battle Drill",
-            "level": 2,
-            "prev_th_max": 5,
-            "behind": 3,
-            "category": "troops"
-          },
-          {
             "name": "Poison Spell",
             "level": 9,
             "prev_th_max": 12,
+            "behind": 3,
+            "category": "spells"
+          },
+          {
+            "name": "Haste Spell",
+            "level": 4,
+            "prev_th_max": 7,
             "behind": 3,
             "category": "spells"
           }
@@ -17842,7 +17842,7 @@
       },
       "completion": {
         "heroes": 92.9,
-        "troops": 87.8,
+        "troops": 88.1,
         "spells": 78.2,
         "pets": 77.5,
         "equipment": 70.5,
@@ -18358,13 +18358,13 @@
         {
           "category": "troops",
           "name": "Battle Drill",
-          "level": 2,
+          "level": 3,
           "max": 6,
           "is_max": false,
           "cost": {
-            "elixir": 8500000
+            "elixir": 10000000
           },
-          "seconds": 432000
+          "seconds": 691200
         },
         {
           "category": "troops",
@@ -20479,7 +20479,7 @@
         }
       ],
       "ranked": {
-        "trophies": 227,
+        "trophies": 252,
         "best_trophies": 4909,
         "attack_wins": 0,
         "defense_wins": 0,
@@ -20495,7 +20495,7 @@
           "source": "api",
           "season_start": "2027-01-01 08:00:00+00:00",
           "season_end": "2027-02-01 08:00:00+00:00",
-          "ends_in": "30d 17h",
+          "ends_in": "29d 18h",
           "active": true
         },
         "scheduled": [
@@ -20503,25 +20503,25 @@
             "event": "Season reset",
             "estimate": false,
             "active": false,
-            "starts_in": "30d 17h"
+            "starts_in": "29d 18h"
           },
           {
             "event": "Clan Games",
             "estimate": true,
             "active": false,
-            "starts_in": "20d 17h"
+            "starts_in": "19d 18h"
           },
           {
             "event": "CWL",
             "estimate": true,
             "active": true,
-            "ends_in": "8d 17h"
+            "ends_in": "7d 18h"
           },
           {
             "event": "Raid Weekend",
             "estimate": true,
             "active": true,
-            "ends_in": "2d 16h"
+            "ends_in": "1d 17h"
           }
         ],
         "raid_weekend": {
@@ -20529,9 +20529,14 @@
           "state": "ongoing",
           "start": "2027-01-01 07:00:00+00:00",
           "end": "2027-01-04 07:00:00+00:00",
-          "ends_in": "2d 16h"
+          "ends_in": "1d 17h"
         },
-        "cwl": null
+        "cwl": {
+          "source": "api",
+          "state": "preparation",
+          "season": "2027-01-02",
+          "number_of_rounds": 7
+        }
       },
       "wars": [
         {

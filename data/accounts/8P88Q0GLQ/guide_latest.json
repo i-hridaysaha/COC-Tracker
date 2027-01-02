@@ -3,16 +3,16 @@
   "mode": "time_to_max",
   "active_events": null,
   "includes_defenses": true,
-  "total_build_time_one_builder": "1212 days, 4:00:00",
+  "total_build_time_one_builder": "1207 days, 4:00:00",
   "total_cost": {
     "dark_elixir": 8456000,
     "gold": 1696940000,
-    "elixir": 403400000,
+    "elixir": 394900000,
     "shiny_ore": 537360,
     "glowy_ore": 40980,
     "starry_ore": 3590
   },
-  "total_cost_text": "1,696,940,000 gold, 403,400,000 elixir, 8,456,000 DE, 537,360 shiny, 40,980 glowy, 3,590 starry",
+  "total_cost_text": "1,696,940,000 gold, 394,900,000 elixir, 8,456,000 DE, 537,360 shiny, 40,980 glowy, 3,590 starry",
   "items": [
     {
       "rank": 1,
@@ -268,17 +268,17 @@
     },
     {
       "rank": 19,
-      "category": "troops",
-      "name": "Battle Drill",
-      "from_level": 2,
-      "to_level": 6,
+      "category": "traps",
+      "name": "Spring Trap",
+      "from_level": 11,
+      "to_level": 13,
       "cost": {
-        "elixir": 35500000
+        "gold": 29000000
       },
-      "cost_text": "35,500,000 elixir",
-      "build_time": "22 days",
-      "build_seconds": 1900800,
-      "reason": "one of your longest builds at 22 days, start early to reach max sooner"
+      "cost_text": "29,000,000 gold",
+      "build_time": "20 days, 12:00:00",
+      "build_seconds": 1771200,
+      "reason": "one of your longest builds at 20 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 20,
@@ -325,20 +325,6 @@
     {
       "rank": 23,
       "category": "traps",
-      "name": "Spring Trap",
-      "from_level": 11,
-      "to_level": 13,
-      "cost": {
-        "gold": 29000000
-      },
-      "cost_text": "29,000,000 gold",
-      "build_time": "20 days, 12:00:00",
-      "build_seconds": 1771200,
-      "reason": "one of your longest builds at 20 days, 12:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 24,
-      "category": "traps",
       "name": "Air Bomb",
       "from_level": 9,
       "to_level": 13,
@@ -351,7 +337,7 @@
       "reason": "one of your longest builds at 19 days, 12:00:00, start early to reach max sooner"
     },
     {
-      "rank": 25,
+      "rank": 24,
       "category": "troops",
       "name": "Siege Barracks",
       "from_level": 3,
@@ -363,6 +349,20 @@
       "build_time": "19 days",
       "build_seconds": 1641600,
       "reason": "one of your longest builds at 19 days, start early to reach max sooner"
+    },
+    {
+      "rank": 25,
+      "category": "traps",
+      "name": "Bomb",
+      "from_level": 9,
+      "to_level": 14,
+      "cost": {
+        "gold": 30300000
+      },
+      "cost_text": "30,300,000 gold",
+      "build_time": "18 days, 12:00:00",
+      "build_seconds": 1598400,
+      "reason": "one of your longest builds at 18 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 26,
@@ -422,20 +422,6 @@
     },
     {
       "rank": 30,
-      "category": "traps",
-      "name": "Bomb",
-      "from_level": 9,
-      "to_level": 14,
-      "cost": {
-        "gold": 30300000
-      },
-      "cost_text": "30,300,000 gold",
-      "build_time": "18 days, 12:00:00",
-      "build_seconds": 1598400,
-      "reason": "one of your longest builds at 18 days, 12:00:00, start early to reach max sooner"
-    },
-    {
-      "rank": 31,
       "category": "pets",
       "name": "Diggy",
       "from_level": 7,
@@ -447,6 +433,20 @@
       "build_time": "18 days",
       "build_seconds": 1555200,
       "reason": "one of your longest builds at 18 days, start early to reach max sooner"
+    },
+    {
+      "rank": 31,
+      "category": "traps",
+      "name": "Air Bomb",
+      "from_level": 10,
+      "to_level": 13,
+      "cost": {
+        "gold": 29500000
+      },
+      "cost_text": "29,500,000 gold",
+      "build_time": "17 days, 12:00:00",
+      "build_seconds": 1512000,
+      "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
     },
     {
       "rank": 32,
@@ -521,13 +521,13 @@
     {
       "rank": 37,
       "category": "traps",
-      "name": "Air Bomb",
+      "name": "Bomb",
       "from_level": 10,
-      "to_level": 13,
+      "to_level": 14,
       "cost": {
-        "gold": 29500000
+        "gold": 29000000
       },
-      "cost_text": "29,500,000 gold",
+      "cost_text": "29,000,000 gold",
       "build_time": "17 days, 12:00:00",
       "build_seconds": 1512000,
       "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
@@ -562,17 +562,17 @@
     },
     {
       "rank": 40,
-      "category": "traps",
-      "name": "Bomb",
-      "from_level": 10,
-      "to_level": 14,
+      "category": "troops",
+      "name": "Battle Drill",
+      "from_level": 3,
+      "to_level": 6,
       "cost": {
-        "gold": 29000000
+        "elixir": 27000000
       },
-      "cost_text": "29,000,000 gold",
-      "build_time": "17 days, 12:00:00",
-      "build_seconds": 1512000,
-      "reason": "one of your longest builds at 17 days, 12:00:00, start early to reach max sooner"
+      "cost_text": "27,000,000 elixir",
+      "build_time": "17 days",
+      "build_seconds": 1468800,
+      "reason": "one of your longest builds at 17 days, start early to reach max sooner"
     },
     {
       "rank": 41,
